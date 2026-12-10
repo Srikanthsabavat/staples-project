@@ -1,0 +1,141 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Carousel renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-eldPxv bQZpwq"
+  data-sui={true}
+  id=""
+  onMouseEnter={[Function]}
+  onMouseLeave={[Function]}
+  onMouseMove={[Function]}
+  size="lg"
+  style={Object {}}
+>
+  <div
+    aria-describedby="carousel-status"
+    aria-label="Content Slider"
+    aria-roledescription="carousel"
+    className="sc-fPXMVe fiWGKB"
+    role="region"
+    tabIndex={-1}
+  >
+    <div
+      aria-atomic="true"
+      aria-live="polite"
+      id="carousel-status"
+      style={
+        Object {
+          "border": 0,
+          "clip": "rect(0, 0, 0, 0)",
+          "height": 1,
+          "margin": -1,
+          "overflow": "hidden",
+          "padding": 0,
+          "position": "absolute",
+          "whiteSpace": "nowrap",
+          "width": 1,
+        }
+      }
+    >
+      Page 
+      1
+       of 
+      1
+    </div>
+    <button
+      aria-controls="carousel-list"
+      aria-disabled={true}
+      aria-label="Previous page of slider"
+      disabled={true}
+      id="carousel-sr-prev"
+      onBlur={[Function]}
+      onClick={[Function]}
+      onFocus={[Function]}
+      style={
+        Object {
+          "border": 0,
+          "clip": "rect(0, 0, 0, 0)",
+          "height": 1,
+          "margin": -1,
+          "overflow": "hidden",
+          "padding": 0,
+          "position": "absolute",
+          "whiteSpace": "nowrap",
+          "width": 1,
+        }
+      }
+      tabIndex={-1}
+      type="button"
+    />
+    <div
+      aria-label="Content Slider"
+      className="sc-gFqAkR jLGTYl"
+      id="carousel-viewport"
+      onMouseDown={[Function]}
+      onMouseEnter={[Function]}
+      onMouseMove={[Function]}
+      onPointerCancel={[Function]}
+      onPointerDown={[Function]}
+      onPointerMove={[Function]}
+      onPointerUp={[Function]}
+      role="group"
+    >
+      <div
+        aria-label="Content Slider - 1 items total"
+        className="sc-ikkxIA inpmke"
+        data-movepx={0}
+        data-scrubbing="false"
+        id="carousel-list"
+        role="group"
+        style={
+          Object {
+            "left": "0px",
+            "transform": "none",
+            "transition": "left 250ms ease",
+          }
+        }
+      >
+        <div
+          aria-label="Item 1 of 1"
+          className="sc-dAbbOL kgNLpC"
+          id="carousel-item-0"
+          role="group"
+          style={
+            Object {
+              "pointerEvents": "auto",
+            }
+          }
+          tabIndex={0}
+        >
+          Carousel text content
+        </div>
+      </div>
+    </div>
+    <button
+      aria-controls="carousel-list"
+      aria-disabled={true}
+      aria-label="Next page of slider"
+      disabled={true}
+      id="carousel-sr-next"
+      onBlur={[Function]}
+      onClick={[Function]}
+      onFocus={[Function]}
+      style={
+        Object {
+          "border": 0,
+          "clip": "rect(0, 0, 0, 0)",
+          "height": 1,
+          "margin": -1,
+          "overflow": "hidden",
+          "padding": 0,
+          "position": "absolute",
+          "whiteSpace": "nowrap",
+          "width": 1,
+        }
+      }
+      tabIndex={-1}
+      type="button"
+    />
+  </div>
+</div>
+`;

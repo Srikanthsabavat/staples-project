@@ -1,0 +1,283 @@
+@import 'node_modules/staples-ui/dist/styles/staplesui.scss';
+
+
+.sku_steps {
+    background-color: $light_gray_2;
+    position: relative;
+    padding: 15px 25px;
+}
+
+.steps_grid_container {
+    margin: 10px auto -10px auto;
+    @include breakpoint(lg){
+        width: 1290px;
+        min-height: 240px;
+    }
+    
+    .font_cn{
+        font-family:"Motiva","HelveticaNeueW01-67MdCn 692710";
+    }
+
+    .sup {
+        font-size: 9px;
+    }
+
+    .font_cnbd {
+        font-family: Motiva,HelveticaNeue-CondensedBold,"Helvetica Neue",Helvetica,Arial,sans-serif;
+        font-weight: 700;
+    }
+
+    .sel_pck{
+        display: inline-block;
+        font-size: 27px;
+        color: $staples_red;
+        width: 180px;
+        text-transform: none;
+    }
+
+    .step {
+        vertical-align: top;
+        display: inline-block;
+        width: 250px;
+        margin: 5px 20px;
+    }
+    
+    .num {
+        font-size: 15px;
+        color: $staples_red;
+        font-weight: 700;
+        text-align: center;
+        border: 1px solid #999;
+        padding: 3px 8px;
+        -webkit-border-radius: 3px;
+        -moz-border-radius: 3px;
+        border-radius: 3px;
+        display: inline-block;
+    }
+
+    .desc {
+        vertical-align: top;
+        display: inline-block;
+        margin-left: 5px;
+    }
+    
+    .head {
+        font-size: 15px;
+        text-align: left;
+        color: #4d4d4d;
+    }
+    
+    .tag {
+        font-family: Motiva,"Helvetica Neue",Helvetica,Arial,sans-serif;
+        margin-top: 7px;
+    }
+    
+    .grey_arrow_down {
+        width: 0;
+        height: 0;
+        border-left: 45px solid transparent;
+        border-right: 45px solid transparent;
+        border-top: 40px solid #f3f3f3;
+        position: absolute;
+        right: 60px;
+        z-index: 9990;
+    }
+}
+
+#skus_section{
+    margin: 5px auto 10px;
+
+    .skus_grid_container{
+        display: flex;
+        flex-wrap: wrap;
+        @include breakpoint(phone) {
+            justify-content: space-around;
+        }
+        .type{
+            margin: 5px 30px 0px 30px;
+        }
+
+        // .slot{
+        //     padding-top: 25px;
+        // }
+    
+        .skus_ib{
+            @extend .slot_dimensions;
+            @extend .dotted_border;
+            margin: 10px 20px;
+        }
+
+        .dotted_border{
+            border: 1px dotted $light_earth_1;
+        }
+
+        .dashed_border{
+            border: 1px dashed $light_earth_1;
+        }
+
+        .slot_dimensions{
+            min-width: 130px;
+            min-height: 130px;
+            height: 150px;
+
+            @media all and (-ms-high-contrast: none), (-ms-high-contrast: active) {
+                /* IE10+ CSS styles go here */
+                min-width: 151px;
+            } 
+        }
+        
+        .empty_skus_ib{
+            @extend .slot_dimensions;
+            @extend .dashed_border;
+            margin: 10px 20px;
+        }
+
+        .without_badge{
+            cursor: pointer;
+            padding-top: 22px;
+        }
+    
+        .sku_present{
+            cursor: pointer;
+        }
+
+        .saved_pick_badge{
+            background: $staples_red;
+            height: 20px;
+            margin: 0px 0 0 65px;
+            text-align: center;
+
+            .slant_border{
+                border-top: 20px solid $staples_red;
+                border-left: 28px solid transparent;
+                position: relative;
+                top: 20px;
+                left: -28px;
+            }
+        
+            .saved_pick_text{
+                vertical-align: sub;
+                color: $white;
+                font-weight: bold;
+                position: relative;
+                left: -17px;
+                font-size: 11px;
+                top: -4px;
+            }
+        }
+
+        .image_center{
+            text-align: center;
+        }
+    
+        .price{
+            margin: -10px 0 5px 5px;
+    
+            .regular{
+                color: $neutral_gray;
+            }
+            
+            .custom_pick{
+                color: $staples_red;
+            }
+
+            .font_11{
+                font-size: 11px;
+            }
+
+            .float_right{
+                float: right;
+                margin: 0 5px;
+                font-size: 12px;
+                position: relative;
+            }
+        }
+
+        .empty_slot_msg{
+            margin-top: 70px;
+            text-align: center;
+            font-size: 11px;
+            @include breakpoint(phone) {
+                margin: 70px 20px 0px 20px;
+            }
+        }
+
+        .align_center{
+            text-align: center;
+        }
+        
+        .action{
+            text-decoration: underline;
+            color: $premium;
+            cursor: pointer;
+        }
+
+        .action_reset{
+            text-decoration: underline;
+            color: $premium;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            padding-top: 10px;
+            font-size: 13px;
+        }
+        
+        .submit_Btn{
+            display: flex;
+            justify-content: center;
+        }
+        
+        .skus_submit {
+            width: 180px;
+            vertical-align: bottom;
+            margin: 0 20px;
+            font-size: 11px;
+            p, button {
+                display: block;
+                a {
+                    font-size: 13px;
+                    padding: 0 5px; 
+                }
+            }
+
+            div {
+                font-size: 13px; 
+            }
+
+            p:last-child {
+                padding: 5px 0;
+            }
+        }   
+    }
+}
+
+
+.confirm_cuspcks_modal{
+    div[class*='modal__modal_main_container'][class*='modal__active']{
+        width: 650px !important;
+    }
+
+    h1 {
+        width: 100%;
+        text-align: center;
+    }
+
+    .confirm_container{
+        text-align: center;
+    
+        .confirmation_mes{
+            margin: 20px auto;
+        }
+    
+        .btn_submit{
+            margin: 15px auto;
+            @include breakpoint(phone) {
+                display: flex;
+                justify-content: center;
+            }
+        }
+        .margin_right{
+            margin-right: 15px;
+        }
+    }
+}

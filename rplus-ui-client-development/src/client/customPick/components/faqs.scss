@@ -1,0 +1,39 @@
+@import 'node_modules/staples-ui/dist/styles/staplesui.scss';
+
+#faqs_sec {
+  scroll-behavior: smooth;
+  padding-top: 350px;
+  margin-top: -350px;
+
+  .heading {
+    text-align: center;
+    padding: 20px;
+    @include font(motiva_light);
+    font-weight: bold;
+    font-size: 22px;
+  }
+
+  .description {
+    line-height: 1.4;
+    @include font(motiva_light);
+  }
+}
+
+._contact_support_Info {
+  border-top: 1px solid $light_gray_1;
+  border-bottom: 1px solid $light_gray_1;
+  padding: 20px 0;
+  text-align: center;
+  margin: 10px auto;
+
+  h5 {
+    @include font(motiva_light);
+    font-size: 20px;
+  }
+
+  h2 {
+    font-size: 16px;
+    @include font(motiva_light);
+    font-weight: normal;
+  }
+}

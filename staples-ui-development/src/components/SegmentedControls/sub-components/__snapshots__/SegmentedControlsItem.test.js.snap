@@ -1,0 +1,68 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SegmentedControlsItem snapshot: desktop and mobile item render states 1`] = `
+<div>
+  <div
+    aria-label="Shipping method Arrives by tomorrow"
+    aria-selected="true"
+    class="sc-fqkvVR kmlOKS"
+    data-sui="true"
+    role="tab"
+    tabindex="0"
+  >
+    <div
+      class="sc-imWYAI fKATSa"
+    >
+      <span
+        data-testid="desktop-icon"
+      >
+        Icon
+      </span>
+    </div>
+    <div
+      class="sc-aXZVg eTQXcT"
+    >
+      <div
+        class="sc-iGgWBj lbDsAr"
+        title="Shipping method"
+      >
+        Shipping meth…
+      </div>
+    </div>
+    <div
+      class="sc-gsFSXq kGHgoT"
+      title="Arrives by tomorrow"
+    >
+      Arrives by tomorrow
+    </div>
+  </div>
+  <div
+    aria-label="Online coupons"
+    aria-selected="false"
+    class="sc-dcJsrY fCSpEN"
+    data-sui="true"
+    role="tab"
+    tabindex="0"
+  >
+    <span
+      data-testid="snapshot-mobile-icon"
+    >
+      Icon
+    </span>
+    <div
+      class="sc-imWYAI hSGEpJ"
+    >
+      <div
+        class="sc-iGgWBj lkPvzv"
+      >
+        Online coupon…
+      </div>
+      <div
+        class="sc-gsFSXq EOQzb"
+      >
+        Use at checkout
+      </div>
+    </div>
+  </div>
+</div>
+`;

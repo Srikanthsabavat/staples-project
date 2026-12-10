@@ -1,0 +1,1830 @@
+{
+  "full": [
+    {
+      "name": "1099",
+      "file": "1099",
+      "component": "Price1099Icon"
+    },
+    {
+      "name": "quote",
+      "file": "quote"
+    },
+    {
+      "name": "technology",
+      "file": "technology"
+    },
+    {
+      "name": "print-services",
+      "file": "print-services"
+    },
+    {
+      "name": "shipping-supplies",
+      "file": "shipping-supplies"
+    },
+    {
+      "name": "paper-supplies",
+      "file": "paper-supplies"
+    },
+    {
+      "name": "branded-envelope",
+      "file": "branded-envelope"
+    },
+    {
+      "name": "business-card",
+      "file": "business-card"
+    },
+    {
+      "name": "human-resources",
+      "file": "human-resources"
+    },
+    {
+      "name": "marketing-materials",
+      "file": "marketing-materials"
+    },
+    {
+      "name": "outdoor-sign",
+      "file": "outdoor-sign"
+    },
+    {
+      "name": "office-supplies-tool",
+      "file": "office-supplies-tool"
+    },
+    {
+      "name": "chairs-furniture",
+      "file": "chairs-furniture"
+    },
+    {
+      "name": "ink-toner",
+      "file": "ink-toner"
+    },
+    {
+      "name": "food-breakroom",
+      "file": "food-breakroom"
+    },
+    {
+      "name": "cleaning-supplies-tool",
+      "file": "cleaning-supplies-tool"
+    },
+    {
+      "name": "no-image",
+      "file": "no-image"
+    },
+    {
+      "name": "image",
+      "file": "image"
+    },
+    {
+      "name": "checkout-comments",
+      "file": "checkout-comments"
+    },
+    {
+      "name": "tag-mobile",
+      "file": "tag-mobile"
+    },
+    {
+      "name": "account",
+      "file": "account"
+    },
+    {
+      "name": "cart",
+      "file": "cart"
+    },
+    {
+      "name": "closure",
+      "file": "closure"
+    },
+    {
+      "name": "arrow-left",
+      "file": "arrow-left"
+    },
+    {
+      "name": "desk",
+      "file": "desk"
+    },
+    {
+      "name": "time",
+      "file": "time"
+    },
+    {
+      "name": "circle-outline",
+      "file": "circle-outline"
+    },
+    {
+      "name": "check",
+      "file": "check"
+    },
+    {
+      "name": "help",
+      "file": "help"
+    },
+    {
+      "name": "lists",
+      "file": "lists"
+    },
+    {
+      "name": "reorder",
+      "file": "reorder"
+    },
+    {
+      "name": "sign-in",
+      "file": "sign-in"
+    },
+    {
+      "name": "sign-in or register",
+      "file": "sign-in_20_or_20_register",
+      "module": "sign-in-or-register"
+    },
+    {
+      "name": "Staples Protection & Support",
+      "file": "Staples_20_Protection_20__26__20_Support",
+      "module": "staples-protection-and-support"
+    },
+    {
+      "name": "play",
+      "file": "play"
+    },
+    {
+      "name": "pause",
+      "file": "pause"
+    },
+    {
+      "name": "pause-circle",
+      "file": "pause-circle"
+    },
+    {
+      "name": "wrench",
+      "file": "wrench"
+    },
+    {
+      "name": "back",
+      "file": "back"
+    },
+    {
+      "name": "star",
+      "file": "star"
+    },
+    {
+      "name": "star-empty",
+      "file": "star-empty"
+    },
+    {
+      "name": "thumbs-up",
+      "file": "thumbs-up"
+    },
+    {
+      "name": "arrow-top-left",
+      "file": "arrow-top-left"
+    },
+    {
+      "name": "download",
+      "file": "download"
+    },
+    {
+      "name": "upload",
+      "file": "upload"
+    },
+    {
+      "name": "logo-staple-only",
+      "file": "logo-staple-only"
+    },
+    {
+      "name": "droplet",
+      "file": "droplet"
+    },
+    {
+      "name": "droplet-border",
+      "file": "droplet-border"
+    },
+    {
+      "name": "droplet-dashed",
+      "file": "droplet-dashed"
+    },
+    {
+      "name": "caret-right",
+      "file": "caret-right"
+    },
+    {
+      "name": "mini-caret-left",
+      "file": "mini-caret-left"
+    },
+    {
+      "name": "location",
+      "file": "location"
+    },
+    {
+      "name": "location-outline",
+      "file": "location-outline"
+    },
+    {
+      "name": "share",
+      "file": "share"
+    },
+    {
+      "name": "new-share",
+      "file": "new-share"
+    },
+    {
+      "name": "share-forward",
+      "file": "share-forward"
+    },
+    {
+      "name": "coupon-dollar",
+      "file": "coupon-dollar"
+    },
+    {
+      "name": "coupon-percentage",
+      "file": "coupon-percentage"
+    },
+    {
+      "name": "design-tool",
+      "file": "design-tool"
+    },
+    {
+      "name": "edit",
+      "file": "edit"
+    },
+    {
+      "name": "mini-close",
+      "file": "mini-close"
+    },
+    {
+      "name": "facebook",
+      "file": "facebook"
+    },
+    {
+      "name": "instagram",
+      "file": "instagram"
+    },
+    {
+      "name": "accounting",
+      "file": "accounting"
+    },
+    {
+      "name": "accounting-invoice-mail",
+      "file": "accounting-invoice-mail"
+    },
+    {
+      "name": "add-to-list",
+      "file": "add-to-list"
+    },
+    {
+      "name": "added-to-list",
+      "file": "added-to-list"
+    },
+    {
+      "name": "added-check",
+      "file": "added-check"
+    },
+    {
+      "name": "added-list",
+      "file": "added-list"
+    },
+    {
+      "name": "calendar",
+      "file": "calendar"
+    },
+    {
+      "name": "list-open",
+      "file": "list-open"
+    },
+    {
+      "name": "chat",
+      "file": "chat"
+    },
+    {
+      "name": "cleaning-supplies",
+      "file": "cleaning-supplies"
+    },
+    {
+      "name": "close",
+      "file": "close"
+    },
+    {
+      "name": "contact",
+      "file": "contact"
+    },
+    {
+      "name": "copy",
+      "file": "copy"
+    },
+    {
+      "name": "barcode",
+      "file": "barcode"
+    },
+    {
+      "name": "pallet",
+      "file": "pallet"
+    },
+    {
+      "name": "more-top",
+      "file": "more-top"
+    },
+    {
+      "name": "duplex",
+      "file": "duplex"
+    },
+    {
+      "name": "cartridge",
+      "file": "cartridge"
+    },
+    {
+      "name": "ar-chair",
+      "file": "ar-chair"
+    },
+    {
+      "name": "bar-graph",
+      "file": "bar-graph"
+    },
+    {
+      "name": "electronics",
+      "file": "electronics"
+    },
+    {
+      "name": "view-on",
+      "file": "view-on"
+    },
+    {
+      "name": "lightbulb",
+      "file": "lightbulb"
+    },
+    {
+      "name": "flag",
+      "file": "flag"
+    },
+    {
+      "name": "error-square",
+      "file": "error-square"
+    },
+    {
+      "name": "error-square-outline",
+      "file": "error-square-outline"
+    },
+    {
+      "name": "facilities-maintenance",
+      "file": "facilities-maintenance"
+    },
+    {
+      "name": "flag-plain",
+      "file": "flag-plain"
+    },
+    {
+      "name": "food-and-breakroom",
+      "file": "food-and-breakroom"
+    },
+    {
+      "name": "furniture",
+      "file": "furniture"
+    },
+    {
+      "name": "home",
+      "file": "home"
+    },
+    {
+      "name": "search",
+      "file": "search"
+    },
+    {
+      "name": "search-with-BG",
+      "file": "search-with-BG"
+    },
+    {
+      "name": "ink-and-toner",
+      "file": "ink-and-toner"
+    },
+    {
+      "name": "linkedin",
+      "file": "linkedin"
+    },
+    {
+      "name": "lock",
+      "file": "lock"
+    },
+    {
+      "name": "love-heart-arrow",
+      "file": "love-heart-arrow"
+    },
+    {
+      "name": "merge",
+      "file": "merge"
+    },
+    {
+      "name": "mail-and-ship",
+      "file": "mail-and-ship"
+    },
+    {
+      "name": "minus",
+      "file": "minus"
+    },
+    {
+      "name": "user-group-check",
+      "file": "user-group-check"
+    },
+    {
+      "name": "user-group-add",
+      "file": "user-group-add"
+    },
+    {
+      "name": "office-supplies",
+      "file": "office-supplies"
+    },
+    {
+      "name": "paper",
+      "file": "paper"
+    },
+    {
+      "name": "pdf",
+      "file": "pdf"
+    },
+    {
+      "name": "pin",
+      "file": "pin"
+    },
+    {
+      "name": "pinterest",
+      "file": "pinterest"
+    },
+    {
+      "name": "plus",
+      "file": "plus"
+    },
+    {
+      "name": "positive-filled",
+      "file": "positive-filled"
+    },
+    {
+      "name": "print",
+      "file": "print"
+    },
+    {
+      "name": "print-and-marketing",
+      "file": "print-and-marketing"
+    },
+    {
+      "name": "information-circle",
+      "file": "information-circle"
+    },
+    {
+      "name": "rewards",
+      "file": "rewards"
+    },
+    {
+      "name": "safety-supplies",
+      "file": "safety-supplies"
+    },
+    {
+      "name": "shield-check",
+      "file": "shield-check"
+    },
+    {
+      "name": "box",
+      "file": "box"
+    },
+    {
+      "name": "twitter",
+      "file": "twitter"
+    },
+    {
+      "name": "email",
+      "file": "email"
+    },
+    {
+      "name": "warning-triangle",
+      "file": "warning-triangle"
+    },
+    {
+      "name": "warning-triangle-filled",
+      "file": "warning-triangle-filled"
+    },
+    {
+      "name": "delete",
+      "file": "delete"
+    },
+    {
+      "name": "3d",
+      "file": "3d"
+    },
+    {
+      "name": "3percentoff",
+      "file": "3percentoff"
+    },
+    {
+      "name": "15percentoff",
+      "file": "15percentoff"
+    },
+    {
+      "name": "android",
+      "file": "android"
+    },
+    {
+      "name": "apple",
+      "file": "apple"
+    },
+    {
+      "name": "ecoid",
+      "file": "ecoid"
+    },
+    {
+      "name": "check-circle",
+      "file": "check-circle"
+    },
+    {
+      "name": "computers-and-accessories",
+      "file": "computers-and-accessories"
+    },
+    {
+      "name": "coupon-cut",
+      "file": "coupon-cut"
+    },
+    {
+      "name": "discount-square",
+      "file": "discount-square"
+    },
+    {
+      "name": "shirt",
+      "file": "shirt"
+    },
+    {
+      "name": "industry",
+      "file": "industry"
+    },
+    {
+      "name": "location-staples",
+      "file": "location-staples"
+    },
+    {
+      "name": "info-bubble",
+      "file": "info-bubble"
+    },
+    {
+      "name": "info-bubble-filled",
+      "file": "info-bubble-filled"
+    },
+    {
+      "name": "recycle",
+      "file": "recycle"
+    },
+    {
+      "name": "live-chat",
+      "file": "live-chat"
+    },
+    {
+      "name": "order",
+      "file": "order"
+    },
+    {
+      "name": "sourcing-specialist",
+      "file": "sourcing-specialist"
+    },
+    {
+      "name": "video",
+      "file": "video"
+    },
+    {
+      "name": "instacart",
+      "file": "instacart"
+    },
+    {
+      "name": "next-day-delivery",
+      "file": "next-day-delivery"
+    },
+    {
+      "name": "fireworks",
+      "file": "fireworks"
+    },
+    {
+      "name": "weight",
+      "file": "weight"
+    },
+    {
+      "name": "sheets",
+      "file": "sheets"
+    },
+    {
+      "name": "reams",
+      "file": "reams"
+    },
+    {
+      "name": "brightness",
+      "file": "brightness"
+    },
+    {
+      "name": "credit-card",
+      "file": "credit-card"
+    },
+    {
+      "name": "filters",
+      "file": "filters"
+    },
+    {
+      "name": "ink-drops",
+      "file": "ink-drops"
+    },
+    {
+      "name": "ink-packages-black",
+      "file": "ink-packages-black"
+    },
+    {
+      "name": "ink-packages-black-tricolor",
+      "file": "ink-packages-black-tricolor"
+    },
+    {
+      "name": "ink-packages-CMYK",
+      "file": "ink-packages-CMYK"
+    },
+    {
+      "name": "return",
+      "file": "return"
+    },
+    {
+      "name": "weekly-ad",
+      "file": "weekly-ad"
+    },
+    {
+      "name": "local-store",
+      "file": "local-store"
+    },
+    {
+      "name": "approval-promotion",
+      "file": "approval-promotion"
+    },
+    {
+      "name": "approval",
+      "file": "approval"
+    },
+    {
+      "name": "decline",
+      "file": "decline"
+    },
+    {
+      "name": "promotion-pen",
+      "file": "promotion-pen"
+    },
+    {
+      "name": "promotion-list",
+      "file": "promotion-list"
+    },
+    {
+      "name": "membership-badge",
+      "file": "membership-badge"
+    },
+    {
+      "name": "no-orders",
+      "file": "no-orders"
+    },
+    {
+      "name": "calculator",
+      "file": "calculator"
+    },
+    {
+      "name": "government",
+      "file": "government"
+    },
+    {
+      "name": "delivery",
+      "file": "delivery"
+    },
+    {
+      "name": "design",
+      "file": "design"
+    },
+    {
+      "name": "consultant",
+      "file": "consultant"
+    },
+    {
+      "name": "experts",
+      "file": "experts"
+    },
+    {
+      "name": "powerful",
+      "file": "powerful"
+    },
+    {
+      "name": "partnership",
+      "file": "partnership"
+    },
+    {
+      "name": "banking",
+      "file": "banking"
+    },
+    {
+      "name": "healthcare",
+      "file": "healthcare"
+    },
+    {
+      "name": "higher-education",
+      "file": "higher-education"
+    },
+    {
+      "name": "education",
+      "file": "education"
+    },
+    {
+      "name": "retail",
+      "file": "retail"
+    },
+    {
+      "name": "display",
+      "file": "display"
+    },
+    {
+      "name": "graphics-card",
+      "file": "graphics-card"
+    },
+    {
+      "name": "hard-drive",
+      "file": "hard-drive"
+    },
+    {
+      "name": "memory",
+      "file": "memory"
+    },
+    {
+      "name": "operating-system",
+      "file": "operating-system"
+    },
+    {
+      "name": "processor",
+      "file": "processor"
+    },
+    {
+      "name": "tech-services",
+      "file": "tech-services"
+    },
+    {
+      "name": "thumbs-up-selected",
+      "file": "thumbs-up-selected"
+    },
+    {
+      "name": "staples-logo-delivery-truck",
+      "file": "staples-logo-delivery-truck"
+    },
+    {
+      "name": "blank-delivery-truck",
+      "file": "blank-delivery-truck"
+    },
+    {
+      "name": "blank-delivery-truck-new",
+      "file": "blank-delivery-truck-new"
+    },
+    {
+      "name": "staples-branded-delivery-truck",
+      "file": "staples-branded-delivery-truck"
+    },
+    {
+      "name": "tag",
+      "file": "tag"
+    },
+    {
+      "name": "sales-event",
+      "file": "sales-event"
+    },
+    {
+      "name": "mkt-returns",
+      "file": "mkt-returns"
+    },
+    {
+      "name": "mkt-print",
+      "file": "mkt-print"
+    },
+    {
+      "name": "gift",
+      "file": "gift"
+    },
+    {
+      "name": "disability",
+      "file": "disability"
+    },
+    {
+      "name": "eco-id",
+      "file": "eco-id"
+    },
+    {
+      "name": "lgbtq",
+      "file": "lgbtq"
+    },
+    {
+      "name": "minority",
+      "file": "minority"
+    },
+    {
+      "name": "small-biz",
+      "file": "small-biz"
+    },
+    {
+      "name": "veteran",
+      "file": "veteran"
+    },
+    {
+      "name": "women",
+      "file": "women"
+    },
+    {
+      "name": "diversity",
+      "file": "diversity"
+    },
+    {
+      "name": "diversity-black",
+      "file": "diversity-black"
+    },
+    {
+      "name": "amex",
+      "file": "amex"
+    },
+    {
+      "name": "visa-cvv",
+      "file": "visa-cvv"
+    },
+    {
+      "name": "amex-cvv",
+      "file": "amex-cvv"
+    },
+    {
+      "name": "eco-feature",
+      "file": "eco-feature"
+    },
+    {
+      "name": "discover",
+      "file": "discover"
+    },
+    {
+      "name": "master-card",
+      "file": "master-card"
+    },
+    {
+      "name": "visa",
+      "file": "visa"
+    },
+    {
+      "name": "cancel-order",
+      "file": "cancel-order"
+    },
+    {
+      "name": "shipment-box",
+      "file": "shipment-box"
+    },
+    {
+      "name": "acorn",
+      "file": "acorn"
+    },
+    {
+      "name": "campfire",
+      "file": "campfire"
+    },
+    {
+      "name": "capacity",
+      "file": "capacity"
+    },
+    {
+      "name": "flower",
+      "file": "flower"
+    },
+    {
+      "name": "heart",
+      "file": "heart"
+    },
+    {
+      "name": "leaf",
+      "file": "leaf"
+    },
+    {
+      "name": "material",
+      "file": "material"
+    },
+    {
+      "name": "pack-quantity",
+      "file": "pack-quantity"
+    },
+    {
+      "name": "popsicle",
+      "file": "popsicle"
+    },
+    {
+      "name": "pumpkin",
+      "file": "pumpkin"
+    },
+    {
+      "name": "size",
+      "file": "size"
+    },
+    {
+      "name": "umbrella",
+      "file": "umbrella"
+    },
+    {
+      "name": "xmas-tree",
+      "file": "xmas-tree"
+    },
+    {
+      "name": "trifold",
+      "file": "trifold"
+    },
+    {
+      "name": "snowflake",
+      "file": "snowflake"
+    },
+    {
+      "name": "spangled-star",
+      "file": "spangled-star"
+    },
+    {
+      "name": "snowman",
+      "file": "snowman"
+    },
+    {
+      "name": "flash-drive",
+      "file": "flash-drive"
+    },
+    {
+      "name": "keyboard",
+      "file": "keyboard"
+    },
+    {
+      "name": "mouse",
+      "file": "mouse"
+    },
+    {
+      "name": "globe",
+      "file": "globe"
+    },
+    {
+      "name": "announcement",
+      "file": "announcement"
+    },
+    {
+      "name": "link",
+      "file": "link"
+    },
+    {
+      "name": "notification-bell",
+      "file": "notification-bell"
+    },
+    {
+      "name": "view-off",
+      "file": "view-off"
+    },
+    {
+      "name": "shipment-disabled",
+      "file": "shipment-disabled"
+    },
+    {
+      "name": "made-in-america",
+      "file": "made-in-america"
+    },
+    {
+      "name": "email-read",
+      "file": "email-read"
+    },
+    {
+      "name": "clockwise",
+      "file": "clockwise"
+    },
+    {
+      "name": "counter-clockwise",
+      "file": "counter-clockwise"
+    },
+    {
+      "name": "cog",
+      "file": "cog"
+    },
+    {
+      "name": "compare",
+      "file": "compare"
+    },
+    {
+      "name": "lists-info",
+      "file": "lists-info"
+    },
+    {
+      "name": "autorestock-logo-bottom",
+      "file": "autorestock-logo-bottom"
+    },
+    {
+      "name": "autorestock-logo-top",
+      "file": "autorestock-logo-top"
+    },
+    {
+      "name": "counter-clockwise-thin",
+      "file": "counter-clockwise-thin"
+    },
+    {
+      "name": "ergonomic",
+      "file": "ergonomic"
+    },
+    {
+      "name": "clock",
+      "file": "clock"
+    },
+    {
+      "name": "hamburger",
+      "file": "hamburger"
+    },
+    {
+      "name": "network",
+      "file": "network"
+    },
+    {
+      "name": "recently-viewed",
+      "file": "recently-viewed"
+    },
+    {
+      "name": "binding",
+      "file": "binding"
+    },
+    {
+      "name": "save",
+      "file": "save"
+    },
+    {
+      "name": "recline",
+      "file": "recline"
+    },
+    {
+      "name": "visualize",
+      "file": "visualize"
+    },
+    {
+      "name": "cancel",
+      "file": "cancel"
+    },
+    {
+      "name": "resume",
+      "file": "resume"
+    },
+    {
+      "name": "skip",
+      "file": "skip"
+    },
+    {
+      "name": "delivery-frequency",
+      "file": "delivery-frequency"
+    },
+    {
+      "name": "shared-user",
+      "file": "shared-user"
+    },
+    {
+      "name": "caret-thin-right",
+      "file": "caret-thin-right"
+    },
+    {
+      "name": "folder",
+      "file": "folder"
+    },
+    {
+      "name": "round-corner",
+      "file": "round-corner"
+    },
+    {
+      "name": "total-coffee",
+      "file": "total-coffee"
+    },
+    {
+      "name": "coffee-bean",
+      "file": "coffee-bean"
+    },
+    {
+      "name": "circle",
+      "file": "circle"
+    },
+    {
+      "name": "business-products",
+      "file": "business-products"
+    },
+    {
+      "name": "check-filled",
+      "file": "check-filled"
+    },
+    {
+      "name": "check-outline",
+      "file": "check-outline"
+    },
+    {
+      "name": "square-corner",
+      "file": "square-corner"
+    },
+    {
+      "name": "single-side",
+      "file": "single-side"
+    },
+    {
+      "name": "not-found",
+      "file": "not-found"
+    },
+    {
+      "name": "added-plus",
+      "file": "added-plus"
+    },
+    {
+      "name": "view-details",
+      "file": "view-details"
+    },
+    {
+      "name": "grid",
+      "file": "grid"
+    },
+    {
+      "name": "relax",
+      "file": "relax"
+    },
+    {
+      "name": "zoom",
+      "file": "zoom"
+    },
+    {
+      "name": "add-to-calendar",
+      "file": "add-to-calendar"
+    },
+    {
+      "name": "design-approval",
+      "file": "design-approval"
+    },
+    {
+      "name": "join-video-call",
+      "file": "join-video-call"
+    },
+    {
+      "name": "online-meeting",
+      "file": "online-meeting"
+    },
+    {
+      "name": "dollar-sign",
+      "file": "dollar-sign"
+    },
+    {
+      "name": "phone-icon",
+      "file": "phone-icon"
+    },
+    {
+      "name": "satisfaction-guaranteed",
+      "file": "satisfaction-guaranteed"
+    },
+    {
+      "name": "gpo-savings",
+      "file": "gpo-savings"
+    },
+    {
+      "name": "experts-default",
+      "file": "experts-default"
+    },
+    {
+      "name": "digital-products",
+      "file": "digital-products"
+    },
+    {
+      "name": "all-the-right-products",
+      "file": "all-the-right-products"
+    },
+    {
+      "name": "deals",
+      "file": "deals"
+    },
+    {
+      "name": "shop",
+      "file": "shop"
+    },
+    {
+      "name": "services",
+      "file": "services"
+    },
+    {
+      "name": "staples-store",
+      "file": "staples-store"
+    },
+    {
+      "name": "pay-at-pickup",
+      "file": "pay-at-pickup"
+    },
+    {
+      "name": "add-ons",
+      "file": "add-ons"
+    },
+    {
+      "name": "backward-icon",
+      "file": "backward-icon"
+    },
+    {
+      "name": "forward-icon",
+      "file": "forward-icon"
+    },
+    {
+      "name": "trend",
+      "file": "trend"
+    },
+    {
+      "name": "design-file",
+      "file": "design-file"
+    },
+    {
+      "name": "design-request",
+      "file": "design-request"
+    },
+    {
+      "name": "premium",
+      "file": "premium"
+    },
+    {
+      "name": "recommended",
+      "file": "recommended"
+    },
+    {
+      "name": "single-user-check",
+      "file": "single-user-check"
+    },
+    {
+      "name": "single-user-check-color",
+      "file": "single-user-check-color"
+    },
+    {
+      "name": "app-store",
+      "file": "app-store"
+    },
+    {
+      "name": "google-play",
+      "file": "google-play"
+    },
+    {
+      "name": "audio-off",
+      "file": "audio-off"
+    },
+    {
+      "name": "audio-on",
+      "file": "audio-on"
+    },
+    {
+      "name": "closed-caption-off",
+      "file": "closed-caption-off"
+    },
+    {
+      "name": "closed-caption-on",
+      "file": "closed-caption-on"
+    },
+    {
+      "name": "image-warning",
+      "file": "image-warning"
+    },
+    {
+      "name": "easy-rewards-plus",
+      "file": "easy-rewards-plus"
+    },
+    {
+      "name": "easy-rewards-plus-white",
+      "file": "easy-rewards-plus-white"
+    },
+    {
+      "name": "catalog",
+      "file": "catalog",
+      "legacyRegistry": false
+    },
+    {
+      "name": "custom-dashboard",
+      "file": "custom-dashboard",
+      "legacyRegistry": false
+    },
+    {
+      "name": "dashboard",
+      "file": "dashboard",
+      "legacyRegistry": false
+    },
+    {
+      "name": "manage-widgets",
+      "file": "manage-widgets",
+      "legacyRegistry": false
+    },
+    {
+      "name": "my-files",
+      "file": "my-files",
+      "legacyRegistry": false
+    },
+    {
+      "name": "my-projects",
+      "file": "my-projects",
+      "legacyRegistry": false
+    },
+    {
+      "name": "reposition",
+      "file": "reposition",
+      "legacyRegistry": false
+    }
+  ],
+  "rotated": [
+    {
+      "name": "arrow-right",
+      "file": "arrow-right"
+    },
+    {
+      "name": "arrow-up",
+      "file": "arrow-up"
+    },
+    {
+      "name": "arrow-down",
+      "file": "arrow-down"
+    },
+    {
+      "name": "caret-left",
+      "file": "caret-left"
+    },
+    {
+      "name": "caret-up",
+      "file": "caret-up"
+    },
+    {
+      "name": "caret-down",
+      "file": "caret-down"
+    },
+    {
+      "name": "caret_left",
+      "file": "caret_left"
+    },
+    {
+      "name": "caret_up",
+      "file": "caret_up"
+    },
+    {
+      "name": "caret_down",
+      "file": "caret_down"
+    },
+    {
+      "name": "caret-thin-left",
+      "file": "caret-thin-left"
+    },
+    {
+      "name": "caret-thin-up",
+      "file": "caret-thin-up"
+    },
+    {
+      "name": "caret-thin-down",
+      "file": "caret-thin-down"
+    },
+    {
+      "name": "mini-caret-right",
+      "file": "mini-caret-right"
+    },
+    {
+      "name": "mini-caret-up",
+      "file": "mini-caret-up"
+    },
+    {
+      "name": "mini-caret-down",
+      "file": "mini-caret-down"
+    },
+    {
+      "name": "thumbs-down",
+      "file": "thumbs-down"
+    },
+    {
+      "name": "thumbs-down-selected",
+      "file": "thumbs-down-selected"
+    },
+    {
+      "name": "clockwise-thin",
+      "file": "clockwise-thin"
+    },
+    {
+      "name": "email-scaled",
+      "file": "email-scaled"
+    },
+    {
+      "name": "more",
+      "file": "more"
+    }
+  ],
+  "oversize": [
+    {
+      "name": "staple",
+      "file": "staple"
+    },
+    {
+      "name": "apple-pay",
+      "file": "apple-pay"
+    },
+    {
+      "name": "staples-logo",
+      "file": "staples-logo"
+    },
+    {
+      "name": "header-desktop-sa-logo",
+      "file": "header-desktop-sa-logo"
+    },
+    {
+      "name": "staples-business-advantage-logo",
+      "file": "staples-business-advantage-logo"
+    },
+    {
+      "name": "easy-rewards",
+      "file": "easy-rewards"
+    },
+    {
+      "name": "easy-rewards-card",
+      "file": "easy-rewards-card"
+    },
+    {
+      "name": "paypal",
+      "file": "paypal"
+    },
+    {
+      "name": "easy-rewards-logo",
+      "file": "easy-rewards-logo"
+    },
+    {
+      "name": "illustrated-truck",
+      "file": "illustrated-truck"
+    },
+    {
+      "name": "illustrated-store",
+      "file": "illustrated-store"
+    },
+    {
+      "name": "reward-points",
+      "file": "reward-points"
+    },
+    {
+      "name": "points-celebration",
+      "file": "points-celebration"
+    },
+    {
+      "name": "shopping-rewards",
+      "file": "shopping-rewards"
+    },
+    {
+      "name": "sa-logo",
+      "file": "sa-logo"
+    },
+    {
+      "name": "klarna",
+      "file": "klarna"
+    },
+    {
+      "name": "staples-easy-rewards",
+      "file": "staples-easy-rewards"
+    },
+    {
+      "name": "staples-easy-rewards-plus",
+      "file": "staples-easy-rewards-plus"
+    },
+    {
+      "name": "easy-rewards-plus-stacked",
+      "file": "easy-rewards-plus-stacked"
+    },
+    {
+      "name": "easy-rewards-plus",
+      "file": "easy-rewards-plus"
+    }
+  ],
+  "renamed": [
+    {
+      "name": "scales",
+      "file": "scales"
+    },
+    {
+      "name": "eco-feature-gray",
+      "file": "eco-feature-gray"
+    },
+    {
+      "name": "women-gray",
+      "file": "women-gray"
+    },
+    {
+      "name": "veteran-gray",
+      "file": "veteran-gray"
+    },
+    {
+      "name": "small-biz-gray",
+      "file": "small-biz-gray"
+    },
+    {
+      "name": "minority-gray",
+      "file": "minority-gray"
+    },
+    {
+      "name": "lgbtq-gray",
+      "file": "lgbtq-gray"
+    },
+    {
+      "name": "eco-id-gray",
+      "file": "eco-id-gray"
+    },
+    {
+      "name": "disability-gray",
+      "file": "disability-gray"
+    },
+    {
+      "name": "billing",
+      "file": "billing"
+    },
+    {
+      "name": "clear",
+      "file": "clear"
+    },
+    {
+      "name": "bundler",
+      "file": "bundler"
+    },
+    {
+      "name": "question-circle",
+      "file": "question-circle"
+    },
+    {
+      "name": "shield",
+      "file": "shield"
+    },
+    {
+      "name": "trash",
+      "file": "trash"
+    },
+    {
+      "name": "conversation-chat-text",
+      "file": "conversation-chat-text"
+    },
+    {
+      "name": "papersize",
+      "file": "papersize"
+    },
+    {
+      "name": "reams-alt",
+      "file": "reams-alt"
+    },
+    {
+      "name": "sheets-alt",
+      "file": "sheets-alt"
+    },
+    {
+      "name": "brightness-alt",
+      "file": "brightness-alt"
+    },
+    {
+      "name": "weight-alt",
+      "file": "weight-alt"
+    },
+    {
+      "name": "tags-cash",
+      "file": "tags-cash"
+    },
+    {
+      "name": "paper-alt",
+      "file": "paper-alt"
+    },
+    {
+      "name": "grid-outline",
+      "file": "grid-outline"
+    },
+    {
+      "name": "caret_right",
+      "file": "caret_right"
+    },
+    {
+      "name": "mkt-account-manager",
+      "file": "mkt-account-manager"
+    },
+    {
+      "name": "mkt-bopis-1-hour",
+      "file": "mkt-bopis-1-hour"
+    },
+    {
+      "name": "mkt-breakroom",
+      "file": "mkt-breakroom"
+    },
+    {
+      "name": "mkt-bulk",
+      "file": "mkt-bulk"
+    },
+    {
+      "name": "mkt-cash-back-rewards",
+      "file": "mkt-cash-back-rewards"
+    },
+    {
+      "name": "mkt-chat",
+      "file": "mkt-chat"
+    },
+    {
+      "name": "mkt-complete-selection",
+      "file": "mkt-complete-selection"
+    },
+    {
+      "name": "mkt-ink",
+      "file": "mkt-ink"
+    },
+    {
+      "name": "mkt-ink-and-toner",
+      "file": "mkt-ink-and-toner"
+    },
+    {
+      "name": "mkt-invoicing-order-requests",
+      "file": "mkt-invoicing-order-requests"
+    },
+    {
+      "name": "mkt-location",
+      "file": "mkt-location"
+    },
+    {
+      "name": "mkt-location-2",
+      "file": "mkt-location-2"
+    },
+    {
+      "name": "mkt-monthly-deals",
+      "file": "mkt-monthly-deals"
+    },
+    {
+      "name": "mkt-my-account",
+      "file": "mkt-my-account"
+    },
+    {
+      "name": "mkt-notification-alert-update",
+      "file": "mkt-notification-alert-update"
+    },
+    {
+      "name": "mkt-online",
+      "file": "mkt-online"
+    },
+    {
+      "name": "mkt-pack-and-ship",
+      "file": "mkt-pack-and-ship"
+    },
+    {
+      "name": "mkt-paper",
+      "file": "mkt-paper"
+    },
+    {
+      "name": "mkt-print",
+      "file": "mkt-print"
+    },
+    {
+      "name": "mkt-print-promo",
+      "file": "mkt-print-promo"
+    },
+    {
+      "name": "mkt-productivity",
+      "file": "mkt-productivity"
+    },
+    {
+      "name": "mkt-reorder",
+      "file": "mkt-reorder"
+    },
+    {
+      "name": "mkt-returns",
+      "file": "mkt-returns"
+    },
+    {
+      "name": "mkt-savings",
+      "file": "mkt-savings"
+    },
+    {
+      "name": "mkt-shopping-cart",
+      "file": "mkt-shopping-cart"
+    },
+    {
+      "name": "mkt-store-orders",
+      "file": "mkt-store-orders"
+    },
+    {
+      "name": "mkt-team",
+      "file": "mkt-team"
+    },
+    {
+      "name": "mkt-technology",
+      "file": "mkt-technology"
+    },
+    {
+      "name": "money-back-guarentee",
+      "file": "money-back-guarentee"
+    },
+    {
+      "name": "sales-event",
+      "file": "sales-event"
+    },
+    {
+      "name": "account-manager",
+      "file": "account-manager"
+    },
+    {
+      "name": "history",
+      "file": "history"
+    },
+    {
+      "name": "ink-level",
+      "file": "ink-level"
+    },
+    {
+      "name": "membership",
+      "file": "membership"
+    },
+    {
+      "name": "mmx-chat",
+      "file": "mmx-chat"
+    },
+    {
+      "name": "call-us",
+      "file": "call-us"
+    },
+    {
+      "name": "move-to",
+      "file": "move-to"
+    },
+    {
+      "name": "get-it-today",
+      "file": "get-it-today"
+    },
+    {
+      "name": "settings",
+      "file": "settings"
+    },
+    {
+      "name": "cog-outline",
+      "file": "cog-outline"
+    },
+    {
+      "name": "discount-bubble",
+      "file": "discount-bubble"
+    },
+    {
+      "name": "mkt-customer-service",
+      "file": "mkt-customer-service"
+    },
+    {
+      "name": "mkt-delivery",
+      "file": "mkt-delivery"
+    },
+    {
+      "name": "mkt-furniture",
+      "file": "mkt-furniture"
+    },
+    {
+      "name": "navigate",
+      "file": "navigate"
+    },
+    {
+      "name": "list",
+      "file": "list"
+    },
+    {
+      "name": "organization",
+      "file": "organization"
+    },
+    {
+      "name": "promotion-membership",
+      "file": "promotion-membership"
+    },
+    {
+      "name": "speedy-email",
+      "file": "speedy-email"
+    },
+    {
+      "name": "sun",
+      "file": "sun"
+    },
+    {
+      "name": "time",
+      "file": "time"
+    },
+    {
+      "name": "union",
+      "file": "union"
+    },
+    {
+      "name": "update-cart",
+      "file": "update-cart"
+    }
+  ],
+  "special": [
+    {
+      "name": "delivery-truck",
+      "file": "delivery-truck"
+    },
+    {
+      "name": "delivery-vehicle",
+      "file": "delivery-vehicle"
+    },
+    {
+      "name": "saved-printer",
+      "file": "saved-printer"
+    },
+    {
+      "name": "saved-printer-white",
+      "file": "saved-printer-white"
+    },
+    {
+      "name": "added-printer",
+      "file": "added-printer"
+    },
+    {
+      "name": "added-printer-white",
+      "file": "added-printer-white"
+    },
+    {
+      "name": "ars",
+      "file": "ars"
+    },
+    {
+      "name": "ars-gray",
+      "file": "ars-gray"
+    },
+    {
+      "name": "added-to-list-color",
+      "file": "added-to-list-color"
+    },
+    {
+      "name": "positive-check",
+      "file": "positive-check"
+    }
+  ]
+}

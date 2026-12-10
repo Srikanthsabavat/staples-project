@@ -1,0 +1,303 @@
+@import 'node_modules/staples-ui/dist/styles/staplesui.scss';
+
+@mixin dropdown_active {
+  color: $black;
+  font-weight: 700;
+}
+
+.dropdown_item {
+  height: 32px;
+  display: flex;
+  align-items: center;
+
+  // Override the link text appearance to be consistent with dropdown menu items:
+  color: $black;
+  a {
+    color: $black;
+
+    &:hover {
+      text-decoration: none;
+    }
+  }
+
+  &:hover {
+    a, & {
+      @include dropdown_active();
+    }
+  }
+}
+
+.dropdown_outer {
+  position: relative;
+  width: 247px;
+  height: 43px;
+  z-index: 4;
+}
+
+.dropdown_inner {
+  // Must float above the sku carousel tiles, but below the header:
+  z-index: 10;
+  // position: absolute;
+}
+
+.sticksec_forIE{
+  @mixin sticky_forIE{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: $white;
+    z-index: 3;
+  }
+  @include breakpoint(lg){
+    @include sticky_forIE();
+  }
+
+  @include breakpoint(md){
+    @include sticky_forIE();
+  }
+}
+
+.sticky_sec{
+  @mixin sticky{
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    background: $white;
+    z-index: 4;
+  }
+  @include breakpoint(lg){
+    @include sticky();
+  }
+
+  @include breakpoint(md){
+    @include sticky();
+  }
+}
+
+#sticky_section{
+  display: flex;
+  flex-direction: column;
+
+  .searchBarContainer {
+    background-color: $light_gray_2;
+  
+    .subSearch {
+      width: 402px;
+    }
+  }
+
+  .sticky_section{
+    @extend .searchBarContainer;
+
+    @include breakpoint(lg){
+      position: relative;
+      // top: -30px;
+    }
+
+    @include breakpoint(md){
+      position: relative;
+      top: -50px;
+    }
+  }
+  
+  .searchBar_inner {
+    min-height: 60px;
+    padding: 0 100px;
+    display: flex;
+    flex-wrap: wrap;
+    /*for ie*/ justify-content: space-around; 
+    /*for moz & chrome*/ -webkit-justify-content: space-between !important;
+    @include breakpoint(phone) {
+      padding: 0 10px;
+      justify-content: space-around !important;
+    }
+  }
+  
+   // Uniform tab conent height:
+  .searchBarTab {
+    height: 60px;
+    padding: 0 25px;
+    font-size: 14px;
+    font-weight: 700;
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-bottom: 4px solid transparent;
+    cursor: pointer;
+    @include breakpoint(phone) {
+      padding: 0px;
+    }
+
+    &:hover {
+      border-bottom: 4px solid $light_gray_1;
+    }
+  
+    &.selected {
+      border-bottom: 4px solid $black;
+    }
+  }
+  
+   // Wraps around link children
+  .categoryDropdown_item {
+    @extend .dropdown_item;
+  }
+  
+  .categoryDropdown_outer {
+    @extend .dropdown_outer;
+  }
+  
+  .categoryDropdown_inner {
+    @extend .dropdown_inner;
+  }
+}
+ 
+.searchContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+
+  .skus_container{
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .load_more_button{
+    text-align: center;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+  }
+
+  .product_tile{
+    border: 1px solid lightgray;
+  }
+
+  .sort_dropdown_inner{
+    @extend .dropdown_inner;
+  }
+
+  .sort_dropdown_item{
+    @extend .dropdown_item;
+  }
+
+  .sort_dropdown_outer {
+    @extend .dropdown_outer;
+    z-index: 3;
+  }
+
+  .sort_component {
+    display: flex;
+    align-items: center;
+  }
+
+  .sortby_label { 
+    font-weight: bold;
+    white-space: nowrap;
+    margin-right: $half_spacing;
+  } 
+
+  .sort_select_icon {
+    margin-right: 4px;
+  }
+
+  .sort_dropdown_active {
+    @include dropdown_active();
+  }
+
+  .pick_options_header { 
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .empty_error {
+    text-align: center;
+    padding: $grid_spacing;
+  }
+
+  .empty_error_term {
+    color: $staples_red;
+  }
+
+  .empty_error_bubble {
+    display: inline-block;
+  }
+
+  .filter_field {
+    // border-top: 1px solid $dark_gray_1;
+    border-bottom: 1px solid $neutral_gray;
+    display: flex;
+    padding: $grid_spacing - 2 0; // minus child's padding
+    align-items: center;
+    justify-content: space-between;
+    // margin-bottom: $grid_spacing;
+  }
+
+  .filter_field_inner {
+    display:flex;
+    margin-right: $half_spacing;
+    align-items: center;
+    padding: 2px; // for smooth focus outline
+  }
+
+  .filter_field_label {
+    margin-left: $grid_spacing;
+    margin-right: $grid_spacing;
+    font-size: 13px !important;
+  }
+
+  .filter_facets { 
+    background-color: $light_gray_3;
+    border-bottom: 1px solid $neutral_gray;
+    padding-left: $half_spacing;// indent
+  }
+
+  .filter_facet {
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .hidden { 
+    display: none;
+  }
+
+  .search_filter_heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $neutral_gray;
+    padding-bottom: $half_spacing;
+  }
+  
+  .blank_icon { 
+    height: 20px;
+    width: 20px;
+  }
+
+  .search_title_recommend {
+    font-weight: 700;
+    font-size: 18px;
+    color: $dark_gray_1;
+  }
+
+  .search_title_search {
+    font-weight: 700;
+    font-size: 36px;
+    color: $dark_gray_1;
+  }
+
+  .search_title_search_count {
+    @include font(base);
+    font-size: 13px;
+    color: $ink_light_black;
+  }
+}
+
+.err_msg {
+  display: flex;
+  justify-content: center;
+  margin: 100px;
+  padding: 20px 12px 20px 12px;
+  @include breakpoint(phone) {
+      margin: 0px;
+  }
+}

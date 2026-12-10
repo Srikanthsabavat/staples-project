@@ -1,0 +1,78 @@
+/* eslint-disable quotes */
+/* eslint-disable no-unused-vars */
+import { requestors, authors, changeTypes, components, releaseTypes, ticketTypes } from '../constants'
+
+export default {
+  version: '1.107.0-beta.1',
+  releaseDate: '12/07/2026',
+  type: releaseTypes.beta,
+  description: '2026 Q4 Sprints 2 and 3',
+  released: releaseTypes.beta,
+  breakingBeta: '',
+  breakingChanges: [],
+  changes: [
+    {
+      type: ticketTypes.bug,
+      componentId: components.breakpoint.id,
+      jira: ['PLATTEAM-5365'],
+      summary: 'Breakpoint initializes its first resize comparison from `staplesInitialBreakpoint` and retains the previous resize callback behavior.',
+      developer: authors.richard,
+      requestor: requestors.lpd,
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.chore,
+      componentId: components.storybook.id,
+      jira: ['PLATTEAM-5409'],
+      summary: 'Added accessible names to Storybook controls and hid decorative Docs icons from assistive technology.',
+      developer: authors.richard,
+      requestor: requestors.richard,
+      change: changeTypes.internal,
+    },
+    {
+      type: ticketTypes.chore,
+      componentId: components.storybook.id,
+      jira: ['PLATTEAM-5435'],
+      summary: 'Migrated Storybook from the Webpack builder and Test Runner to Vite and Vitest with blocking accessibility checks.',
+      developer: authors.richard,
+      requestor: requestors.richard,
+      change: changeTypes.internal,
+    },
+    {
+      type: ticketTypes.chore,
+      componentId: components.build.id,
+      jira: ['PLATTEAM-5435'],
+      summary: 'Migrated SCSS entry points from deprecated @import rules to @use and @forward, preserving Sass symbols exposed to consumers.',
+      developer: authors.richard,
+      requestor: requestors.richard,
+      change: changeTypes.internal,
+    },
+    {
+      type: ticketTypes.bug,
+      componentId: components.card.id,
+      jira: ['PLATTEAM-5409'],
+      summary: 'Clickable Cards expose button semantics and respond to Enter and Space keyboard activation.',
+      developer: authors.richard,
+      requestor: requestors.richard,
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.bug,
+      componentId: components.dropdown.id,
+      jira: ['PLATTEAM-5436'],
+      summary: 'Delivery Dropdown triggers expose button semantics, identify their option list, and regain focus after selection or dismissal.',
+      developer: authors.richard,
+      requestor: requestors.richard,
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.bug,
+      componentId: components.textarea.id,
+      jira: ['PLATTEAM-5436'],
+      summary: 'TextArea character counts are announced as status updates when the value changes.',
+      developer: authors.richard,
+      requestor: requestors.richard,
+      change: changeTypes.backwards,
+    },
+  ],
+}

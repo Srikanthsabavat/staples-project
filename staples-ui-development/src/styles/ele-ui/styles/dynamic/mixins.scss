@@ -1,0 +1,75 @@
+/* stylelint-disable scss/at-mixin-pattern */
+/* stylelint-disable scss/dollar-variable-pattern */
+@use "colors" as *;
+
+@mixin mmx_border_radius() {
+  border-radius: 3px;
+}
+
+@mixin mmx_dynamic_border_radius($radius) {
+  border-radius: $radius;
+}
+
+@mixin mmx_overlay_background() {
+  background-color: rgb(0 0 0 / 50%);
+}
+
+@mixin mmx_white_mask($opacity) {
+  background-color: rgba(255, 255, 255, $opacity);
+}
+
+@mixin mmx_box_shadow() {
+  box-shadow: 0 0 6px rgb(155 155 155 / 70%);
+}
+
+@mixin mmx_light_border() {
+  border: 1px solid $color_light_gray_2;
+}
+
+@mixin mmx_light_thick_border() {
+  border: 2px solid $color_light_gray_2;
+}
+
+@mixin mmx_dark_border() {
+  border: 1px solid $color_dark_gray;
+}
+
+@mixin mmx_medium_border() {
+  border: 1px solid $color_medium_gray;
+}
+
+@mixin mmx_gray_gradient() {
+  background: linear-gradient(to bottom, $color_white 85%, $color_light_gray_2 100%);
+}
+
+@mixin ada_hidden() {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+@mixin borderColor($color) {
+  border-color: $color;
+  border-style: solid;
+  border-width: 1px 1px 1px 12px;
+}
+
+// Shadows
+
+@mixin Shadow-default() {
+  box-shadow: 0 4px 16px 0 rgb(0 0 0 / 15%);
+}
+
+@mixin Shadow-hover() {
+  box-shadow: 0 4px 16px 4px rgb(0 0 0 / 15%);
+}
+
+// Borders
+
+@mixin Border() {
+  border: 1px solid $Light-gray;
+  background: transparent;
+}

@@ -1,0 +1,6 @@
+{
+  "source": "counter-clockwise-thin",
+  "style": {
+    "transform": "scale(-1, 1)"
+  }
+}

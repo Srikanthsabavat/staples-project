@@ -1,0 +1,90 @@
+@import 'node_modules/staples-ui/dist/styles/staplesui.scss';
+
+.overlayLayout {
+  a {
+    @include font(base);
+    font-size: 18px;
+    color: $black;
+    text-decoration: underline;
+    padding-bottom: 10px;
+  }
+
+  label {
+    width: auto;
+    line-height: 10px;
+    font-size: 16px;
+    font-weight: bold;
+  }
+
+  .sku_item_units {
+    @include font(base);
+    font-size: 13px;
+    padding: 5px;
+  }
+
+  ._customPickPrice {
+    color: $staples_red;
+  }
+
+  ._originalPrice {
+    margin-top: 10px;
+  }
+
+  ._itemnumber {
+    @include font(base);
+    color: $dark_gray_1;
+    font-size: 14px;
+    font-weight: normal;
+  }
+
+  ._bullets {
+    padding-left: 20px;
+
+    ._bullet {
+      @include font(base);
+      font-size: 15px;
+      padding: 5px 20px;
+      a {
+        font-size: 15px;
+      }
+    }
+  }
+
+  ._changeLink {
+    text-align: center;
+    font-size: 14px;
+    cursor: pointer;
+    color: blue;
+    margin: 10px;
+    padding: 10px;
+  }
+
+  ._atpbutton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+  }
+  
+  ._atcbutton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    span {
+      padding: 0 10px;
+    }
+  }
+
+  .savedControls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    > a {
+      width: 100%;
+      text-align: right;
+      padding-right: 20px;
+    }
+  }
+}

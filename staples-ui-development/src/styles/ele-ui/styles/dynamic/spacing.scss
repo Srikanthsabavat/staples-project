@@ -1,0 +1,42 @@
+// Grid
+/* stylelint-disable scss/dollar-variable-pattern */
+$grid_spacing: 12px;
+$horizontal_grid_spacing: 5px;
+$half_spacing: 6px;
+$breakpoint_sm_phone: 600px;
+$breakpoint_sm_tablet: 820px;
+$breakpoint_sm: 820px;
+$breakpoint_md: 1024px;
+$breakpoint_lg: 1440px;
+$max_container_width: 1440px;
+
+@mixin breakpoint($size) {
+  @if $size == sm_phone {
+    @media all and (max-width: $breakpoint_sm_phone) {
+      @content;
+    }
+  } @else if $size == sm_tablet {
+    @media all and (min-width: $breakpoint_sm_phone + 1) and (max-width: $breakpoint_sm_tablet) {
+      @content;
+    }
+  } @else if $size == sm {
+    @media all and (max-width: $breakpoint_sm) {
+      @content;
+    }
+  } @else if $size == md {
+    @media all and (min-width: $breakpoint_sm + 1) and (max-width: $breakpoint_md) {
+      @content;
+    }
+  } @else if $size == lg {
+    @media all and (min-width: $breakpoint_md + 1) {
+      @content;
+    }
+  } @else if $size == gtmd {
+    @media all and (min-width: $breakpoint_sm + 1) {
+      @content;
+    }
+  }
+}
+
+// Lists
+$ul_offset: $grid_spacing;

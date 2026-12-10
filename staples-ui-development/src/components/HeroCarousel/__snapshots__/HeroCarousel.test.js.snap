@@ -1,0 +1,438 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`HeroCarousel renders as expected, matching snapshot 1`] = `
+<div
+  aria-label="List, 10 items"
+  className="sc-jEACwC WTZOx"
+  data-sui={true}
+  height=""
+  id={null}
+  role="region"
+>
+  <div
+    className="sc-cPiKLX hZbjPa"
+    size="lg"
+  >
+    <div
+      className="left"
+    >
+      <div>
+        <div
+          aria-label="Previous button"
+          className="sc-jlZhew jVHPeD"
+          data-sui={true}
+          direction="left"
+          id={null}
+          onClick={[Function]}
+          onKeyDown={[Function]}
+          role="button"
+          size="lg"
+          tabIndex={0}
+        >
+          <svg
+            aria-hidden={true}
+            className="sc-eqUAAy dQRjHc"
+            color="medium_gray"
+            data-sui={true}
+            focusable={false}
+            height="16px"
+            size={16}
+            style={
+              Object {
+                "transform": "rotate(180deg)",
+              }
+            }
+            viewBox="0 0 40 40"
+            width="16px"
+          >
+            <g
+              fillRule="evenodd"
+            >
+              <path
+                d="M13.75 40a2.25 2.25 0 0 1-1.591-3.841L28.318 20 12.159 3.841A2.25 2.25 0 1 1 15.341.659l16.938 16.938c.71.71 1.087 1.665 1.034 2.619a3.25 3.25 0 0 1-1.097 2.249L15.341 39.341A2.24 2.24 0 0 1 13.75 40m15.347-19.222"
+                fill="inherit"
+              />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div
+      aria-atomic="false"
+      className="sc-dLMFU gYYFho"
+      style={
+        Object {
+          "marginLeft": "0px",
+          "transition": "margin 0ms",
+          "width": "0px",
+        }
+      }
+    >
+      <div
+        aria-label=""
+        aria-live="off"
+        className="sc-eDPEul udpTP"
+        onBlur={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseLeave={[Function]}
+        onMouseOver={[Function]}
+        role="group"
+        tabIndex="0"
+      >
+        <img
+          alt=""
+          src=""
+        />
+      </div>
+      <div
+        aria-label=""
+        aria-live="off"
+        className="sc-eDPEul ihVaEJ"
+        onBlur={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseLeave={[Function]}
+        onMouseOver={[Function]}
+        role="group"
+        tabIndex="-1"
+      >
+        <img
+          alt=""
+          src=""
+        />
+      </div>
+      <div
+        aria-label=""
+        aria-live="off"
+        className="sc-eDPEul ihVaEJ"
+        onBlur={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseLeave={[Function]}
+        onMouseOver={[Function]}
+        role="group"
+        tabIndex="-1"
+      >
+        <img
+          alt=""
+          src=""
+        />
+      </div>
+      <div
+        aria-label=""
+        aria-live="off"
+        className="sc-eDPEul ihVaEJ"
+        onBlur={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseLeave={[Function]}
+        onMouseOver={[Function]}
+        role="group"
+        tabIndex="-1"
+      >
+        <img
+          alt=""
+          src=""
+        />
+      </div>
+      <div
+        aria-label=""
+        aria-live="off"
+        className="sc-eDPEul ihVaEJ"
+        onBlur={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseLeave={[Function]}
+        onMouseOver={[Function]}
+        role="group"
+        tabIndex="-1"
+      >
+        <img
+          alt=""
+          src=""
+        />
+      </div>
+      <div
+        aria-label=""
+        aria-live="off"
+        className="sc-eDPEul ihVaEJ"
+        onBlur={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseLeave={[Function]}
+        onMouseOver={[Function]}
+        role="group"
+        tabIndex="-1"
+      >
+        <img
+          alt=""
+          src=""
+        />
+      </div>
+      <div
+        aria-label=""
+        aria-live="off"
+        className="sc-eDPEul ihVaEJ"
+        onBlur={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseLeave={[Function]}
+        onMouseOver={[Function]}
+        role="group"
+        tabIndex="-1"
+      >
+        <img
+          alt=""
+          src=""
+        />
+      </div>
+      <div
+        aria-label=""
+        aria-live="off"
+        className="sc-eDPEul ihVaEJ"
+        onBlur={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseLeave={[Function]}
+        onMouseOver={[Function]}
+        role="group"
+        tabIndex="-1"
+      >
+        <img
+          alt=""
+          src=""
+        />
+      </div>
+      <div
+        aria-label=""
+        aria-live="off"
+        className="sc-eDPEul ihVaEJ"
+        onBlur={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseLeave={[Function]}
+        onMouseOver={[Function]}
+        role="group"
+        tabIndex="-1"
+      >
+        <img
+          alt=""
+          src=""
+        />
+      </div>
+      <div
+        aria-label=""
+        aria-live="off"
+        className="sc-eDPEul ihVaEJ"
+        onBlur={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseLeave={[Function]}
+        onMouseOver={[Function]}
+        role="group"
+        tabIndex="-1"
+      >
+        <img
+          alt=""
+          src=""
+        />
+      </div>
+      <div
+        aria-hidden={true}
+        className="sc-eDPEul ihVaEJ"
+        tabIndex="-1"
+      >
+        <img
+          alt=""
+          src=""
+        />
+      </div>
+    </div>
+    <div
+      className="right"
+    >
+      <div>
+        <div
+          aria-label="Next button"
+          className="sc-jlZhew jVHPeD"
+          data-sui={true}
+          direction="right"
+          id={null}
+          onClick={[Function]}
+          onKeyDown={[Function]}
+          role="button"
+          size="lg"
+          tabIndex={0}
+        >
+          <svg
+            aria-hidden={true}
+            className="sc-eqUAAy bdwZHO"
+            color="medium_gray"
+            data-sui={true}
+            focusable={false}
+            height="16px"
+            size={16}
+            style={null}
+            viewBox="0 0 40 40"
+            width="16px"
+          >
+            <g
+              fillRule="evenodd"
+            >
+              <path
+                d="M13.75 40a2.25 2.25 0 0 1-1.591-3.841L28.318 20 12.159 3.841A2.25 2.25 0 1 1 15.341.659l16.938 16.938c.71.71 1.087 1.665 1.034 2.619a3.25 3.25 0 0 1-1.097 2.249L15.341 39.341A2.24 2.24 0 0 1 13.75 40m15.347-19.222"
+                fill="inherit"
+              />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div
+    aria-hidden={true}
+    className="sc-eldPxv dRiCja"
+  >
+    <div
+      aria-label="Panel group"
+      className="sc-fPXMVe fefHTV"
+    >
+      <div
+        aria-label="Play slide animation, Button"
+        className="sc-ikkxIA hUdTCh"
+        onClick={[Function]}
+        onKeyDown={[Function]}
+        role="button"
+        tabIndex="0"
+      >
+        <svg
+          aria-hidden={true}
+          className="sc-eqUAAy bWojqF"
+          color="color_white"
+          data-sui={true}
+          focusable={false}
+          height="12px"
+          size={12}
+          style={null}
+          viewBox="0 0 40 40"
+          width="12px"
+        >
+          <g
+            fillRule="evenodd"
+          >
+            <path
+              d="M38.804 17.68 11.463.272C10.392-.367 9.092.157 8.56 1.442a3.036 3.036 0 0 0-.226 1.153v34.813c.001 1.434.972 2.594 2.167 2.592.333 0 .663-.093.962-.272l27.341-17.406c1.069-.642 1.502-2.2.967-3.482-.21-.502-.548-.909-.967-1.16Z"
+              fill="inherit"
+            />
+          </g>
+        </svg>
+      </div>
+      <div
+        aria-label="Slide 1 of 10, button"
+        className="sc-gFqAkR VEwgo"
+        onClick={[Function]}
+        onKeyDown={[Function]}
+        role="button"
+        tabIndex="0"
+      >
+        <div
+          className="sc-dAbbOL fgPokF"
+        >
+          <svg
+            className="sc-cwHptR bJLVMJ"
+            data-sui={true}
+            id=""
+            size={0}
+          >
+            <circle
+              cx={0}
+              cy={0}
+              r={0}
+              strokeDasharray="0 0"
+              strokeWidth={0}
+              style={
+                Object {
+                  "strokeDashoffset": 0,
+                }
+              }
+            />
+          </svg>
+        </div>
+      </div>
+      <div
+        aria-label="Slide 2 of 10, button"
+        className="sc-gFqAkR HZZnl"
+        onClick={[Function]}
+        onKeyDown={[Function]}
+        role="button"
+        tabIndex="0"
+      />
+      <div
+        aria-label="Slide 3 of 10, button"
+        className="sc-gFqAkR HZZnl"
+        onClick={[Function]}
+        onKeyDown={[Function]}
+        role="button"
+        tabIndex="0"
+      />
+      <div
+        aria-label="Slide 4 of 10, button"
+        className="sc-gFqAkR HZZnl"
+        onClick={[Function]}
+        onKeyDown={[Function]}
+        role="button"
+        tabIndex="0"
+      />
+      <div
+        aria-label="Slide 5 of 10, button"
+        className="sc-gFqAkR HZZnl"
+        onClick={[Function]}
+        onKeyDown={[Function]}
+        role="button"
+        tabIndex="0"
+      />
+      <div
+        aria-label="Slide 6 of 10, button"
+        className="sc-gFqAkR HZZnl"
+        onClick={[Function]}
+        onKeyDown={[Function]}
+        role="button"
+        tabIndex="0"
+      />
+      <div
+        aria-label="Slide 7 of 10, button"
+        className="sc-gFqAkR HZZnl"
+        onClick={[Function]}
+        onKeyDown={[Function]}
+        role="button"
+        tabIndex="0"
+      />
+      <div
+        aria-label="Slide 8 of 10, button"
+        className="sc-gFqAkR HZZnl"
+        onClick={[Function]}
+        onKeyDown={[Function]}
+        role="button"
+        tabIndex="0"
+      />
+      <div
+        aria-label="Slide 9 of 10, button"
+        className="sc-gFqAkR HZZnl"
+        onClick={[Function]}
+        onKeyDown={[Function]}
+        role="button"
+        tabIndex="0"
+      />
+      <div
+        aria-label="Slide 10 of 10, button"
+        className="sc-gFqAkR HZZnl"
+        onClick={[Function]}
+        onKeyDown={[Function]}
+        role="button"
+        tabIndex="0"
+      />
+    </div>
+  </div>
+</div>
+`;

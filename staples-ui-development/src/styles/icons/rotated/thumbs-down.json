@@ -1,0 +1,6 @@
+{
+  "source": "thumbs-up",
+  "style": {
+    "transform": "rotate(180deg)  scale(-1, 1)"
+  }
+}

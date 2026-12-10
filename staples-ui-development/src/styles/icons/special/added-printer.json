@@ -1,0 +1,18 @@
+{
+  "type": "double",
+  "middle": {
+    "type": "circle",
+    "size": 0.6,
+    "top": 0.5,
+    "left": 0.55,
+    "background": "color_white"
+  },
+  "colors": [
+    "color_black",
+    "color_black"
+  ],
+  "icons": [
+    "print",
+    "added-plus"
+  ]
+}

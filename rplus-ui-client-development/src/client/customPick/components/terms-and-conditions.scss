@@ -1,0 +1,14 @@
+@import 'node_modules/staples-ui/dist/styles/staplesui.scss';
+
+.termsConditionsLayout {
+    padding: 40px 35px;
+    border-top: 1px solid $light_gray_1;
+    @include font(base);
+    font-size: 11px;
+    color: $dark_gray_1;
+
+    .termsConditionsTitle {
+        @include font(motiva_bold);
+        padding-bottom: 7px;
+    }
+}

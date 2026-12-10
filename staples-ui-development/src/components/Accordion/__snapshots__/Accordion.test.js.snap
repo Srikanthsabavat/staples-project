@@ -1,0 +1,111 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Accordion renders as expected, matching snapshot 1`] = `
+<ul
+  aria-label="accordion"
+  className="sc-aXZVg gzttIZ"
+  data-sui={true}
+  data-testid="accordion-container"
+  id="accordion-r0"
+>
+  <li
+    className="sc-gEvEer fOYXPI"
+    data-sui={true}
+    data-testid="accordion-item"
+    id="accordion-item-0"
+  >
+    <div
+      aria-level={3}
+      className="sc-eqUAAy ezejYT"
+      data-sui={true}
+      role="heading"
+    >
+      <div
+        className="sc-fqkvVR BXUrF"
+        data-testid="accordion-header"
+        id=":r0:-accordion-button-0"
+        onClick={[Function]}
+      >
+        <div
+          className="sc-dcJsrY cEPpic"
+        >
+          <span>
+            Header Title #1
+          </span>
+          <button
+            aria-controls=":r0:-accordion-content-0"
+            aria-disabled={false}
+            aria-expanded={false}
+            aria-label="Expand accordion section"
+            data-testid="accordion-header-trigger"
+            onClick={[Function]}
+            onKeyDown={[Function]}
+            style={
+              Object {
+                "background": "transparent",
+                "border": 0,
+                "cursor": "pointer",
+                "padding": 0,
+              }
+            }
+            type="button"
+          >
+            <div
+              className="sc-iGgWBj gkXZVb"
+            >
+              <svg
+                aria-hidden={true}
+                className="sc-cwHptR hRSEgp"
+                color="color_icon_primary"
+                data-sui={true}
+                focusable={false}
+                height="14px"
+                size={14}
+                style={
+                  Object {
+                    "transform": "rotate(90deg)",
+                  }
+                }
+                viewBox="0 0 40 40"
+                width="14px"
+              >
+                <g
+                  fillRule="evenodd"
+                >
+                  <path
+                    d="M13.75 40a2.25 2.25 0 0 1-1.591-3.841L28.318 20 12.159 3.841A2.25 2.25 0 1 1 15.341.659l16.938 16.938c.71.71 1.087 1.665 1.034 2.619a3.25 3.25 0 0 1-1.097 2.249L15.341 39.341A2.24 2.24 0 0 1 13.75 40m15.347-19.222"
+                    fill="inherit"
+                  />
+                </g>
+              </svg>
+            </div>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div
+      aria-hidden={true}
+      aria-labelledby=":r0:-accordion-button-0"
+      className="sc-gsFSXq bJqLew"
+      data-sui={true}
+      data-testid="accordion-body"
+      hidden={true}
+      id=":r0:-accordion-content-0"
+      open={false}
+      role="region"
+    >
+      <div
+        className="sc-imWYAI gifXLd"
+        data-testid="accordion-body-container"
+        open={false}
+      >
+        Body string 1
+      </div>
+    </div>
+    <div
+      className="sc-kAyceB bhfEBV"
+      data-sui={true}
+    />
+  </li>
+</ul>
+`;

@@ -1,0 +1,44 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ToastBar Renders as expected, matching snapshot 1`] = `
+<div
+  aria-label=""
+  className="sc-jlZhew euoMYB"
+  data-sui={true}
+  data-testid="toastBar"
+  id=""
+  role="alert"
+>
+  <div
+    className="sc-jEACwC jrfDBW"
+  >
+    <svg
+      aria-hidden={true}
+      className="sc-eqUAAy fDjYmF"
+      color="color_icon_primary"
+      data-sui={true}
+      focusable={false}
+      height="20px"
+      size={20}
+      style={null}
+      viewBox="0 0 40 40"
+      width="20px"
+    >
+      <g
+        fillRule="evenodd"
+      >
+        <path
+          d="M20 0c11.05 0 20 8.95 20 20s-8.95 20-20 20S0 31.05 0 20 8.95 0 20 0m0 2.2C10.17 2.2 2.2 10.17 2.2 20S10.17 37.8 20 37.8 37.8 29.83 37.8 20 29.83 2.2 20 2.2m9.61 8.63-.16.16-13 15.3-3.63-3.82c-.49-.52-1.31-.54-1.83-.05l-.06.06c-.51.57-.5 1.41.01 1.95L15 28.76c.68.8 1.91.9 2.73.21l.1-.09.11-.12 13.37-15.79c.47-.56.48-1.38.02-1.95-.42-.53-1.19-.61-1.72-.19"
+          fill="inherit"
+        />
+      </g>
+    </svg>
+  </div>
+  <span>
+    Toast Bar Example
+  </span>
+  <div
+    className="sc-dLMFU gEnNcq"
+  />
+</div>
+`;

@@ -1,0 +1,11 @@
+.storybook
+build/**/*
+coverage/**/*
+node_modules/**/*
+public/**/*
+src/components/**/__snapshots__/*
+src/components/**/*.test.js
+src/doc-components/**/*
+src/doc-components/**/*
+src/stories/**/*
+src/styles/**/*

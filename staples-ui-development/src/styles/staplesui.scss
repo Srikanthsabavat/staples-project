@@ -1,0 +1,317 @@
+//@use 'sass:color';
+
+/* stylelint-disable scss/dollar-variable-pattern */
+
+// Colors
+@use './legacy-colors' as legacy;
+@forward './tokens/tokens';
+@forward './legacy-colors' hide $ink_black, $ink_blue, $ink_cyan, $ink_gray, $ink_green, $ink_light_black, $ink_light_cyan, $ink_light_gray, $ink_light_magenta, $ink_light_yellow, $ink_magenta, $ink_orange, $ink_red, $ink_violet, $ink_yellow;
+
+/* stylelint-disable-next-line scss/at-function-pattern */
+@function textColorByBackground($color) {
+  /* stylelint-disable-next-line scss/no-global-function-names */
+  @if lightness($color) > 50 {
+    @return black;
+  } @else {
+    @return white;
+  }
+}
+
+// Breakpoints and Spacing
+
+$breakpoint_xxs: 359;
+$breakpoint_xs: 600;
+$breakpoint_sm: 820;
+$breakpoint_md: 1024;
+$breakpoint_lg: 1440;
+$max_container_width: 1440px;
+$grid_spacing: 12px;
+$half_spacing: 6px;
+
+@mixin breakpoint($size) {
+  @if $size == xxs {
+  @media all and (max-width: 359px) {
+      @content;
+    }
+  } @else if $size == xs {
+  @media all and (min-width: 360px) and (max-width: 600px) {
+      @content;
+    }
+  } @else if $size == phone {
+  @media all and (max-width: 600px) {
+      @content;
+    }
+  } @else if $size == sm {
+  @media all and (min-width: 601px) and (max-width: 820px) {
+      @content;
+    }
+  } @else if $size == tablet {
+  @media all and (max-width: 820px) {
+      @content;
+    }
+  } @else if $size == md {
+  @media all and (min-width: 821px) and (max-width: 1024px) {
+      @content;
+    }
+  } @else if $size == desktop {
+  @media all and (max-width: 1024px) {
+      @content;
+    }
+  } @else if $size == lg {
+  @media all and (min-width: 1025px) {
+      @content;
+    }
+  }
+}
+
+// Fonts
+
+@mixin fontsize($size) {
+  @if $size == sm {
+    font-size: 12px;
+  } @else if $size == md {
+    font-size: 14px;
+  } @else if $size == lg {
+    font-size: 16px;
+  }
+}
+
+@mixin font($font) {
+  @if $font == base {
+    font-family: Motiva, Helvetica, Arial, sans-serif;
+    color: legacy.$black;
+
+    @include fontsize(md);
+  } @else if $font == motiva {
+    font-family: Motiva, Helvetica, Arial, sans-serif;
+  } @else if $font == motiva_italic {
+    font-family: Motiva, Helvetica, Arial, sans-serif;
+    font-style: italic;
+  } @else if $font == motiva_bold {
+    font-family: Motiva-Bold, Helvetica, Arial, sans-serif;
+  } @else if $font == motiva_bold_italic {
+    font-family: Motiva-Bold, Helvetica, Arial, sans-serif;
+    font-style: italic;
+  } @else if $font == motiva_black {
+    font-family: Motiva-Black, Helvetica, Arial, sans-serif;
+  } @else if $font == motiva_black_italic {
+    font-family: Motiva-Extra-Bold, Helvetica, Arial, sans-serif;
+    font-style: italic;
+  } @else if $font == motiva_medium {
+    font-family: Motiva-Medium, Helvetica, Arial, sans-serif;
+  } @else if $font == motiva_medium_italic {
+    font-family: Motiva, Helvetica, Arial, sans-serif;
+    font-weight: bold;
+    font-style: italic;
+  } @else if $font == motiva_extra_bold {
+    font-family: Motiva-Extra-Bold, Helvetica, Arial, sans-serif;
+  } @else if $font == motiva_extra_bold_italic {
+    font-family: Motiva-Extra-Bold, Helvetica, Arial, sans-serif;
+    font-style: italic;
+  } @else if $font == motiva_light {
+    font-family: Motiva-Light, Helvetica, Arial, sans-serif;
+  } @else if $font == motiva_light_italic {
+    font-family: Motiva, Helvetica, Arial, sans-serif;
+    font-style: italic;
+  } @else if $font == handwriting {
+    font-family: 'Brush Script MT', cursive;
+  } @else if $font == handwriting_italic {
+    font-family: 'Brush Script MT', cursive;
+    font-style: italic;
+  } @else if $font == code {
+    font-family: 'Courier New', monospace;
+  } @else {
+    font-family: Motiva, Helvetica, Arial, sans-serif;
+    color: legacy.$black;
+
+    @include fontsize(md);
+  }
+}
+
+// Common Variables & Mixins
+
+@mixin box-shadow {
+  box-shadow: 0 0 6px rgb(155 155 155 / 70%);
+}
+
+@mixin border-radius {
+  border-radius: 16px;
+}
+
+// Animations
+
+// Easing variables
+$rubber_easing: cubic-bezier(0.175, 0.885, 0.335, 1.05);
+$standard_easing: ease-in-out;
+
+
+@mixin slide($start, $end) {
+  @keyframes slide {
+    0% {
+      transform: translateX($start);
+    }
+
+    100% {
+      transform: translateX($end);
+    }
+  }
+}
+
+@mixin rotate($degrees) {
+  @keyframes rotate {
+    from {
+      transform: rotate(0deg);
+    }
+
+    to {
+      transform: rotate($degrees);
+    }
+  }
+}
+
+@mixin glow {
+  @keyframes glow {
+    0%,
+    100% {
+      opacity: 1;
+    }
+
+    50% {
+      opacity: 0.4;
+    }
+  }
+}
+
+
+@mixin float {
+  @keyframes float {
+    0% {
+      transform: translateY(1px);
+    }
+
+    25% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-3px);
+    }
+
+    100% {
+      transform: translateY(1px);
+    }
+  }
+}
+
+@mixin ripple {
+  @keyframes ripple {
+    from {
+      opacity: 0.4;
+      transform: scale(0);
+    }
+
+    to {
+      opacity: 0;
+      transform: scale(10);
+    }
+  }
+}
+
+@mixin jiggle {
+  @keyframes jiggle {
+    0%,
+    100% {
+      transform: translate3d(0, 0, 0);
+    }
+
+    12.5%,
+    62.5% {
+      transform: translate3d(-4px, 0, 0);
+    }
+
+    37.5%,
+    87.5% {
+      transform: translate3d(4px, 0, 0);
+    }
+  }
+}
+
+@mixin shake {
+  @keyframes shake {
+    0% {
+      transform: rotate(-3deg);
+    }
+
+    1.68421% {
+      transform: rotate(3deg);
+    }
+
+    2.10526% {
+      transform: rotate(6deg);
+    }
+
+    3.78947% {
+      transform: rotate(-6deg);
+    }
+
+    4.21053% {
+      transform: rotate(-6deg);
+    }
+
+    5.89474% {
+      transform: rotate(6deg);
+    }
+
+    6.31579% {
+      transform: rotate(6deg);
+    }
+
+    8% {
+      transform: rotate(-6deg);
+    }
+
+    8.42105% {
+      transform: rotate(-6deg);
+    }
+
+    10.10526% {
+      transform: rotate(6deg);
+    }
+
+    10.52632% {
+      transform: rotate(6deg);
+    }
+
+    12.21053% {
+      transform: rotate(-6deg);
+    }
+
+    12.63158% {
+      transform: rotate(-6deg);
+    }
+
+    14.31579% {
+      transform: rotate(6deg);
+    }
+
+    15.78947% {
+      transform: rotate(0deg);
+    }
+
+    100% {
+      transform: rotate(0deg);
+    }
+  }
+}
+
+@mixin spin {
+  @keyframes spin {
+    0% {
+      transform: rotate(360deg);
+    }
+
+    100% {
+      transform: rotate(0deg);
+    }
+  }
+}

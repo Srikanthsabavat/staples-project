@@ -1,0 +1,11 @@
+{
+  "type": "double",
+  "colors": [
+    "color_black",
+    "color_green_600"
+  ],
+  "icons": [
+    "added-list",
+    "added-check"
+  ]
+}

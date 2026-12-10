@@ -1,0 +1,42 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`OptionPicker renders as expected, matching snapshot 1`] = `
+<ul
+  aria-label="Options"
+  className="sc-cPiKLX evZJMX"
+  data-sui={true}
+  id="option-picker-:r0:"
+  role="radiogroup"
+>
+  <li
+    className="sc-jEACwC cIqvRb"
+    data-sui={true}
+    data-sui-option-picker-title={true}
+    id="option-picker-title-:r1:"
+    role="presentation"
+  >
+    OptionPicker without Tooltips
+  </li>
+  <li
+    aria-checked={false}
+    aria-disabled={false}
+    className="sc-dLMFU iXimTG"
+    data-sui={true}
+    disabled={false}
+    id="option-:r2:"
+    onClick={[Function]}
+    onKeyDown={[Function]}
+    role="radio"
+    tabIndex={-1}
+    type="selected"
+  >
+    <div
+      className="sc-eDPEul fFqZHm deselected"
+      data-sui={true}
+      size="md"
+    >
+      Option label
+    </div>
+  </li>
+</ul>
+`;

@@ -1,0 +1,1827 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`RangeDatePicker renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-fHjqPf cDfiUY"
+  data-sui={true}
+  id=""
+  size="lg"
+>
+  <div
+    className="sc-hzhJZQ btfUUb"
+    data-sui={true}
+    size="lg"
+  >
+    <div
+      aria-label="Today  Selected"
+      className="sc-feUZmu ebNFOH"
+      onClick={[Function]}
+      onKeyDown={[Function]}
+      role="button"
+      selected={true}
+      size="lg"
+      tabIndex="0"
+    >
+      Today
+    </div>
+    <div
+      aria-label="Last 7 Days  "
+      className="sc-feUZmu bWXcFB"
+      onClick={[Function]}
+      onKeyDown={[Function]}
+      role="button"
+      selected={false}
+      size="lg"
+      tabIndex="0"
+    >
+      Last 7 Days
+    </div>
+    <div
+      aria-label="Last 30 Days  "
+      className="sc-feUZmu bWXcFB"
+      onClick={[Function]}
+      onKeyDown={[Function]}
+      role="button"
+      selected={false}
+      size="lg"
+      tabIndex="0"
+    >
+      Last 30 Days
+    </div>
+    <div
+      aria-label="Last 3 Months  "
+      className="sc-feUZmu bWXcFB"
+      onClick={[Function]}
+      onKeyDown={[Function]}
+      role="button"
+      selected={false}
+      size="lg"
+      tabIndex="0"
+    >
+      Last 3 Months
+    </div>
+    <div
+      aria-label="Last 6 Months  "
+      className="sc-feUZmu bWXcFB"
+      onClick={[Function]}
+      onKeyDown={[Function]}
+      role="button"
+      selected={false}
+      size="lg"
+      tabIndex="0"
+    >
+      Last 6 Months
+    </div>
+    <div
+      aria-label="Last 1 Year  "
+      className="sc-feUZmu bWXcFB"
+      onClick={[Function]}
+      onKeyDown={[Function]}
+      role="button"
+      selected={false}
+      size="lg"
+      tabIndex="0"
+    >
+      Last 1 Year
+    </div>
+    <div
+      aria-label="Last 18 Months  "
+      className="sc-feUZmu bWXcFB"
+      onClick={[Function]}
+      onKeyDown={[Function]}
+      role="button"
+      selected={false}
+      size="lg"
+      tabIndex="0"
+    >
+      Last 18 Months
+    </div>
+    <div
+      aria-label="Last 2 Years  "
+      className="sc-feUZmu bWXcFB"
+      onClick={[Function]}
+      onKeyDown={[Function]}
+      role="button"
+      selected={false}
+      size="lg"
+      tabIndex="0"
+    >
+      Last 2 Years
+    </div>
+    <div
+      aria-label="Custom  "
+      className="sc-feUZmu bWXcFB"
+      onClick={[Function]}
+      onKeyDown={[Function]}
+      role="button"
+      selected={false}
+      size="lg"
+      tabIndex="0"
+    >
+      Custom
+    </div>
+  </div>
+  <div
+    className="sc-hmdomO eOWbfS"
+    size="lg"
+  >
+    <label
+      className="sc-eeDRCY fsmRAi"
+    >
+      From
+    </label>
+    <input
+      aria-disabled={false}
+      aria-label="from date"
+      className="sc-koXPp esVLXj"
+      disabled={false}
+      maxLength={10}
+      onBlur={[Function]}
+      onChange={[Function]}
+      onClick={[Function]}
+      onFocus={[Function]}
+      onKeyDown={[Function]}
+      placeholder="mm/dd/yyyy"
+      size="lg"
+      tabIndex={0}
+      value="03/17/2024"
+    />
+  </div>
+  <div
+    className="sc-hmdomO eOWbfS"
+    size="lg"
+  >
+    <label
+      className="sc-eeDRCY fsmRAi"
+    >
+      To
+    </label>
+    <input
+      aria-disabled={false}
+      aria-label="to date"
+      className="sc-koXPp esVLXj"
+      disabled={false}
+      maxLength={10}
+      onBlur={[Function]}
+      onChange={[Function]}
+      onClick={[Function]}
+      onFocus={[Function]}
+      onKeyDown={[Function]}
+      placeholder="mm/dd/yyyy"
+      size="lg"
+      tabIndex={0}
+      value="03/17/2024"
+    />
+  </div>
+  <label
+    className="sc-bXCLTC rxFyT"
+    size="lg"
+  >
+    <svg
+      aria-hidden={true}
+      className="sc-eqUAAy iSAMfq"
+      color="color_red_600"
+      data-sui={true}
+      focusable={false}
+      height="18px"
+      size={18}
+      style={null}
+      viewBox="0 0 40 40"
+      width="18px"
+    >
+      <g
+        fillRule="evenodd"
+      >
+        <path
+          d="M0 36.2C0 38.4 1.8 40 3.8 40h32.4c2.2 0 3.8-1.8 3.8-3.8V3.8C40 1.6 38.2 0 36.2 0H3.8C1.6 0 0 1.6 0 3.6zM20.166 26H20c-1.167 0-2 .833-2 2s.833 2 2 2c1.166 0 2-.833 2-2 0-1-.834-1.833-1.834-2m1.334-3.167v-11.5C21.5 10.5 20.833 10 20 10c-.834 0-1.5.5-1.5 1.333v11.5c0 .834.666 1.5 1.5 1.5.833 0 1.5-.666 1.5-1.5"
+          fill="inherit"
+        />
+      </g>
+    </svg>
+    <label
+      className="sc-jsJBEP izlYlg"
+    />
+  </label>
+  <div
+    className="sc-jEACwC BExUt"
+    data-sui={true}
+    size="lg"
+  >
+    <div
+      className="sc-cPiKLX HZCmd"
+    >
+      <div
+        aria-label="Previous month"
+        className="sc-cwHptR ifMmgF"
+        data-testid="previous"
+        onClick={[Function]}
+        onKeyDown={[Function]}
+        role="button"
+        tabIndex="0"
+        type="left"
+      >
+        <svg
+          aria-hidden={true}
+          className="sc-eqUAAy dQRjHc"
+          color="dark_gray"
+          data-sui={true}
+          focusable={false}
+          height="16px"
+          size={16}
+          style={
+            Object {
+              "transform": "rotate(180deg)",
+            }
+          }
+          viewBox="0 0 40 40"
+          width="16px"
+        >
+          <g
+            fillRule="evenodd"
+          >
+            <path
+              d="M13.75 40a2.25 2.25 0 0 1-1.591-3.841L28.318 20 12.159 3.841A2.25 2.25 0 1 1 15.341.659l16.938 16.938c.71.71 1.087 1.665 1.034 2.619a3.25 3.25 0 0 1-1.097 2.249L15.341 39.341A2.24 2.24 0 0 1 13.75 40m15.347-19.222"
+              fill="inherit"
+            />
+          </g>
+        </svg>
+      </div>
+      <div>
+        <div
+          className="sc-dLMFU itrNtX"
+          data-testid="monthsDropDown"
+          onClick={[Function]}
+          onKeyDown={[Function]}
+          selected={false}
+          tabIndex="0"
+        >
+          <span>
+            August
+          </span>
+          <svg
+            aria-hidden={true}
+            className="sc-eqUAAy ijzdHY"
+            color="dark_gray"
+            data-sui={true}
+            focusable={false}
+            height="16px"
+            size={16}
+            style={
+              Object {
+                "transform": "rotate(90deg)",
+              }
+            }
+            viewBox="0 0 40 40"
+            width="16px"
+          >
+            <g
+              fillRule="evenodd"
+            >
+              <path
+                d="M13.75 40a2.25 2.25 0 0 1-1.591-3.841L28.318 20 12.159 3.841A2.25 2.25 0 1 1 15.341.659l16.938 16.938c.71.71 1.087 1.665 1.034 2.619a3.25 3.25 0 0 1-1.097 2.249L15.341 39.341A2.24 2.24 0 0 1 13.75 40m15.347-19.222"
+                fill="inherit"
+              />
+            </g>
+          </svg>
+        </div>
+        <div
+          className="sc-dLMFU itrNtX"
+          data-testid="yearsDropDown"
+          onClick={[Function]}
+          onKeyDown={[Function]}
+          selected={false}
+          tabIndex="0"
+        >
+          <span>
+            2026
+          </span>
+          <svg
+            aria-hidden={true}
+            className="sc-eqUAAy ijzdHY"
+            color="dark_gray"
+            data-sui={true}
+            focusable={false}
+            height="16px"
+            size={16}
+            style={
+              Object {
+                "transform": "rotate(90deg)",
+              }
+            }
+            viewBox="0 0 40 40"
+            width="16px"
+          >
+            <g
+              fillRule="evenodd"
+            >
+              <path
+                d="M13.75 40a2.25 2.25 0 0 1-1.591-3.841L28.318 20 12.159 3.841A2.25 2.25 0 1 1 15.341.659l16.938 16.938c.71.71 1.087 1.665 1.034 2.619a3.25 3.25 0 0 1-1.097 2.249L15.341 39.341A2.24 2.24 0 0 1 13.75 40m15.347-19.222"
+                fill="inherit"
+              />
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div
+        aria-label="Next month"
+        className="sc-cwHptR ifMmgF"
+        data-testid="next"
+        onClick={[Function]}
+        onKeyDown={[Function]}
+        role="button"
+        tabIndex="0"
+        type="right"
+      >
+        <svg
+          aria-hidden={true}
+          className="sc-eqUAAy bdwZHO"
+          color="dark_gray"
+          data-sui={true}
+          focusable={false}
+          height="16px"
+          size={16}
+          style={null}
+          viewBox="0 0 40 40"
+          width="16px"
+        >
+          <g
+            fillRule="evenodd"
+          >
+            <path
+              d="M13.75 40a2.25 2.25 0 0 1-1.591-3.841L28.318 20 12.159 3.841A2.25 2.25 0 1 1 15.341.659l16.938 16.938c.71.71 1.087 1.665 1.034 2.619a3.25 3.25 0 0 1-1.097 2.249L15.341 39.341A2.24 2.24 0 0 1 13.75 40m15.347-19.222"
+              fill="inherit"
+            />
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div>
+      <div
+        className="sc-eldPxv iquCPq"
+        id="month-year-dropdown"
+        onKeyDown={[Function]}
+        size="lg"
+        tabIndex="0"
+      >
+        <button
+          aria-label="2024  "
+          className="sc-eDPEul qjiq"
+          data-testid="year-0"
+          id="year-0"
+          onClick={[Function]}
+          onKeyDown={[Function]}
+          selected={false}
+          size="lg"
+          tabIndex="0"
+          type="button"
+        >
+          2024
+        </button>
+      </div>
+      <div
+        className="sc-fPXMVe fTuTyK"
+      >
+        <span>
+          Su
+        </span>
+        <span>
+          M
+        </span>
+        <span>
+          Tu
+        </span>
+        <span>
+          W
+        </span>
+        <span>
+          Th
+        </span>
+        <span>
+          F
+        </span>
+        <span>
+          Sa
+        </span>
+      </div>
+      <div>
+        <div
+          className="sc-gFqAkR diCvZG"
+        >
+          <div
+            className="sc-ikkxIA cplGBX"
+          >
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-label="1 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_1_126"
+              id="day_6_1_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              1
+            </div>
+            <div
+              aria-label="2 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_2_126"
+              id="day_6_2_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              2
+            </div>
+            <div
+              aria-label="3 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_3_126"
+              id="day_6_3_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              3
+            </div>
+            <div
+              aria-label="4 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_4_126"
+              id="day_6_4_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              4
+            </div>
+            <div
+              aria-label="5 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_5_126"
+              id="day_6_5_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              5
+            </div>
+            <div
+              aria-label="6 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_6_126"
+              id="day_6_6_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              6
+            </div>
+            <div
+              aria-label="7 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_7_126"
+              id="day_6_7_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              7
+            </div>
+            <div
+              aria-label="8 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_8_126"
+              id="day_6_8_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              8
+            </div>
+            <div
+              aria-label="9 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_9_126"
+              id="day_6_9_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              9
+            </div>
+            <div
+              aria-label="10 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_10_126"
+              id="day_6_10_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              10
+            </div>
+            <div
+              aria-label="11 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_11_126"
+              id="day_6_11_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              11
+            </div>
+            <div
+              aria-label="12 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_12_126"
+              id="day_6_12_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              12
+            </div>
+            <div
+              aria-label="13 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_13_126"
+              id="day_6_13_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              13
+            </div>
+            <div
+              aria-label="14 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_14_126"
+              id="day_6_14_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              14
+            </div>
+            <div
+              aria-label="15 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_15_126"
+              id="day_6_15_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              15
+            </div>
+            <div
+              aria-label="16 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_16_126"
+              id="day_6_16_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              16
+            </div>
+            <div
+              aria-label="17 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_17_126"
+              id="day_6_17_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              17
+            </div>
+            <div
+              aria-label="18 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_18_126"
+              id="day_6_18_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              18
+            </div>
+            <div
+              aria-label="19 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_19_126"
+              id="day_6_19_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              19
+            </div>
+            <div
+              aria-label="20 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_20_126"
+              id="day_6_20_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              20
+            </div>
+            <div
+              aria-label="21 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_21_126"
+              id="day_6_21_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              21
+            </div>
+            <div
+              aria-label="22 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_22_126"
+              id="day_6_22_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              22
+            </div>
+            <div
+              aria-label="23 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_23_126"
+              id="day_6_23_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              23
+            </div>
+            <div
+              aria-label="24 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_24_126"
+              id="day_6_24_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              24
+            </div>
+            <div
+              aria-label="25 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_25_126"
+              id="day_6_25_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              25
+            </div>
+            <div
+              aria-label="26 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_26_126"
+              id="day_6_26_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              26
+            </div>
+            <div
+              aria-label="27 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_27_126"
+              id="day_6_27_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              27
+            </div>
+            <div
+              aria-label="28 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_28_126"
+              id="day_6_28_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              28
+            </div>
+            <div
+              aria-label="29 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_29_126"
+              id="day_6_29_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              29
+            </div>
+            <div
+              aria-label="30 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_30_126"
+              id="day_6_30_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              30
+            </div>
+            <div
+              aria-label="31 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_6_31_126"
+              id="day_6_31_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              31
+            </div>
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+          </div>
+          <div
+            className="sc-ikkxIA cplGBX"
+          >
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-label="1 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_1_126"
+              id="day_7_1_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              1
+            </div>
+            <div
+              aria-label="2 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_2_126"
+              id="day_7_2_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              2
+            </div>
+            <div
+              aria-label="3 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_3_126"
+              id="day_7_3_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              3
+            </div>
+            <div
+              aria-label="4 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_4_126"
+              id="day_7_4_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              4
+            </div>
+            <div
+              aria-label="5 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_5_126"
+              id="day_7_5_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              5
+            </div>
+            <div
+              aria-label="6 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_6_126"
+              id="day_7_6_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              6
+            </div>
+            <div
+              aria-label="7 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_7_126"
+              id="day_7_7_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              7
+            </div>
+            <div
+              aria-label="8 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_8_126"
+              id="day_7_8_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              8
+            </div>
+            <div
+              aria-label="9 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_9_126"
+              id="day_7_9_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              9
+            </div>
+            <div
+              aria-label="10 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_10_126"
+              id="day_7_10_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              10
+            </div>
+            <div
+              aria-label="11 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_11_126"
+              id="day_7_11_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              11
+            </div>
+            <div
+              aria-label="12 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_12_126"
+              id="day_7_12_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              12
+            </div>
+            <div
+              aria-label="13 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_13_126"
+              id="day_7_13_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              13
+            </div>
+            <div
+              aria-label="14 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_14_126"
+              id="day_7_14_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              14
+            </div>
+            <div
+              aria-label="15 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_15_126"
+              id="day_7_15_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              15
+            </div>
+            <div
+              aria-label="16 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_16_126"
+              id="day_7_16_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              16
+            </div>
+            <div
+              aria-label="17 "
+              className="sc-jlZhew cOCPct"
+              data-testid="day_7_17_126"
+              id="day_7_17_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              17
+            </div>
+            <div
+              aria-label="18 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_18_126"
+              id="day_7_18_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              18
+            </div>
+            <div
+              aria-label="19 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_19_126"
+              id="day_7_19_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              19
+            </div>
+            <div
+              aria-label="20 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_20_126"
+              id="day_7_20_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              20
+            </div>
+            <div
+              aria-label="21 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_21_126"
+              id="day_7_21_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              21
+            </div>
+            <div
+              aria-label="22 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_22_126"
+              id="day_7_22_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              22
+            </div>
+            <div
+              aria-label="23 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_23_126"
+              id="day_7_23_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              23
+            </div>
+            <div
+              aria-label="24 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_24_126"
+              id="day_7_24_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              24
+            </div>
+            <div
+              aria-label="25 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_25_126"
+              id="day_7_25_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              25
+            </div>
+            <div
+              aria-label="26 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_26_126"
+              id="day_7_26_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              26
+            </div>
+            <div
+              aria-label="27 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_27_126"
+              id="day_7_27_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              27
+            </div>
+            <div
+              aria-label="28 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_28_126"
+              id="day_7_28_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              28
+            </div>
+            <div
+              aria-label="29 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_29_126"
+              id="day_7_29_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              29
+            </div>
+            <div
+              aria-label="30 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_30_126"
+              id="day_7_30_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              30
+            </div>
+            <div
+              aria-label="31 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_7_31_126"
+              id="day_7_31_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="0"
+            >
+              31
+            </div>
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+          </div>
+          <div
+            className="sc-ikkxIA cplGBX"
+          >
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-label="1 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_1_126"
+              id="day_8_1_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              1
+            </div>
+            <div
+              aria-label="2 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_2_126"
+              id="day_8_2_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              2
+            </div>
+            <div
+              aria-label="3 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_3_126"
+              id="day_8_3_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              3
+            </div>
+            <div
+              aria-label="4 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_4_126"
+              id="day_8_4_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              4
+            </div>
+            <div
+              aria-label="5 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_5_126"
+              id="day_8_5_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              5
+            </div>
+            <div
+              aria-label="6 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_6_126"
+              id="day_8_6_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              6
+            </div>
+            <div
+              aria-label="7 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_7_126"
+              id="day_8_7_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              7
+            </div>
+            <div
+              aria-label="8 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_8_126"
+              id="day_8_8_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              8
+            </div>
+            <div
+              aria-label="9 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_9_126"
+              id="day_8_9_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              9
+            </div>
+            <div
+              aria-label="10 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_10_126"
+              id="day_8_10_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              10
+            </div>
+            <div
+              aria-label="11 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_11_126"
+              id="day_8_11_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              11
+            </div>
+            <div
+              aria-label="12 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_12_126"
+              id="day_8_12_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              12
+            </div>
+            <div
+              aria-label="13 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_13_126"
+              id="day_8_13_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              13
+            </div>
+            <div
+              aria-label="14 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_14_126"
+              id="day_8_14_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              14
+            </div>
+            <div
+              aria-label="15 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_15_126"
+              id="day_8_15_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              15
+            </div>
+            <div
+              aria-label="16 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_16_126"
+              id="day_8_16_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              16
+            </div>
+            <div
+              aria-label="17 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_17_126"
+              id="day_8_17_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              17
+            </div>
+            <div
+              aria-label="18 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_18_126"
+              id="day_8_18_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              18
+            </div>
+            <div
+              aria-label="19 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_19_126"
+              id="day_8_19_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              19
+            </div>
+            <div
+              aria-label="20 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_20_126"
+              id="day_8_20_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              20
+            </div>
+            <div
+              aria-label="21 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_21_126"
+              id="day_8_21_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              21
+            </div>
+            <div
+              aria-label="22 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_22_126"
+              id="day_8_22_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              22
+            </div>
+            <div
+              aria-label="23 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_23_126"
+              id="day_8_23_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              23
+            </div>
+            <div
+              aria-label="24 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_24_126"
+              id="day_8_24_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              24
+            </div>
+            <div
+              aria-label="25 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_25_126"
+              id="day_8_25_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              25
+            </div>
+            <div
+              aria-label="26 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_26_126"
+              id="day_8_26_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              26
+            </div>
+            <div
+              aria-label="27 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_27_126"
+              id="day_8_27_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              27
+            </div>
+            <div
+              aria-label="28 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_28_126"
+              id="day_8_28_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              28
+            </div>
+            <div
+              aria-label="29 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_29_126"
+              id="day_8_29_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              29
+            </div>
+            <div
+              aria-label="30 "
+              className="sc-jlZhew drcAgx"
+              data-testid="day_8_30_126"
+              id="day_8_30_126"
+              onClick={[Function]}
+              onKeyDown={[Function]}
+              role="button"
+              size="lg"
+              tabIndex="-1"
+            >
+              30
+            </div>
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+            <div
+              aria-hidden={true}
+              className="sc-jlZhew gpzKTU"
+              size="lg"
+              tabIndex="-1"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

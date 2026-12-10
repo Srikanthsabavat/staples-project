@@ -1,0 +1,14 @@
+{
+    "presets": [
+        ["@babel/preset-env", { "sourceType": "module" }]
+    ],
+    "plugins": [
+        [
+            "babel-plugin-styled-components",
+            {
+                "displayName": false,
+                "fileName": false
+            }
+        ]
+    ]
+}

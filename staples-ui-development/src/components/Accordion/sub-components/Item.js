@@ -1,0 +1,46 @@
+import PropTypes from 'prop-types'
+import React from 'react'
+import {
+  useCustomContext,
+  AccordionContext,
+  AccordionItemContext,
+} from '../../../utility/useCustomContext'
+import { AccordionItemWrapper } from '../Accordion.styles'
+
+export const Item = ({
+  eventKey,
+  children = null,
+  subTitle = '',
+  customCSS = null,
+  showNotificationError = false,
+}) => {
+  const { variant } = useCustomContext(AccordionContext)
+  return (
+    <AccordionItemContext.Provider
+      value={{ eventKey, subTitle, showNotificationError }}
+    >
+      <AccordionItemWrapper
+        data-sui
+        customCSS={customCSS}
+        data-testid="accordion-item"
+        id={`accordion-item-${eventKey}`}
+        variant={variant}
+      >
+        {children}
+      </AccordionItemWrapper>
+    </AccordionItemContext.Provider>
+  )
+}
+
+Item.propTypes = {
+  eventKey: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
+    .isRequired,
+  children: PropTypes.oneOfType([
+    PropTypes.arrayOf(PropTypes.node),
+    PropTypes.node,
+    PropTypes.string,
+  ]),
+  subTitle: PropTypes.string,
+  customCSS: PropTypes.string,
+  showNotificationError: PropTypes.bool,
+}

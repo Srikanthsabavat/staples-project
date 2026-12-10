@@ -1,0 +1,3138 @@
+[
+  {
+    "name": "1099",
+    "component": "Price1099Icon",
+    "importPath": "staples-ui/dist/icons/1099",
+    "kind": "icon",
+    "source": "1099"
+  },
+  {
+    "name": "quote",
+    "component": "QuoteIcon",
+    "importPath": "staples-ui/dist/icons/quote",
+    "kind": "icon",
+    "source": "quote"
+  },
+  {
+    "name": "technology",
+    "component": "TechnologyIcon",
+    "importPath": "staples-ui/dist/icons/technology",
+    "kind": "icon",
+    "source": "technology"
+  },
+  {
+    "name": "print-services",
+    "component": "PrintServicesIcon",
+    "importPath": "staples-ui/dist/icons/print-services",
+    "kind": "icon",
+    "source": "print-services"
+  },
+  {
+    "name": "shipping-supplies",
+    "component": "ShippingSuppliesIcon",
+    "importPath": "staples-ui/dist/icons/shipping-supplies",
+    "kind": "icon",
+    "source": "shipping-supplies"
+  },
+  {
+    "name": "paper-supplies",
+    "component": "PaperSuppliesIcon",
+    "importPath": "staples-ui/dist/icons/paper-supplies",
+    "kind": "icon",
+    "source": "paper-supplies"
+  },
+  {
+    "name": "branded-envelope",
+    "component": "BrandedEnvelopeIcon",
+    "importPath": "staples-ui/dist/icons/branded-envelope",
+    "kind": "icon",
+    "source": "branded-envelope"
+  },
+  {
+    "name": "business-card",
+    "component": "BusinessCardIcon",
+    "importPath": "staples-ui/dist/icons/business-card",
+    "kind": "icon",
+    "source": "business-card"
+  },
+  {
+    "name": "human-resources",
+    "component": "HumanResourcesIcon",
+    "importPath": "staples-ui/dist/icons/human-resources",
+    "kind": "icon",
+    "source": "human-resources"
+  },
+  {
+    "name": "marketing-materials",
+    "component": "MarketingMaterialsIcon",
+    "importPath": "staples-ui/dist/icons/marketing-materials",
+    "kind": "icon",
+    "source": "marketing-materials"
+  },
+  {
+    "name": "outdoor-sign",
+    "component": "OutdoorSignIcon",
+    "importPath": "staples-ui/dist/icons/outdoor-sign",
+    "kind": "icon",
+    "source": "outdoor-sign"
+  },
+  {
+    "name": "office-supplies-tool",
+    "component": "OfficeSuppliesToolIcon",
+    "importPath": "staples-ui/dist/icons/office-supplies-tool",
+    "kind": "icon",
+    "source": "office-supplies-tool"
+  },
+  {
+    "name": "chairs-furniture",
+    "component": "ChairsFurnitureIcon",
+    "importPath": "staples-ui/dist/icons/chairs-furniture",
+    "kind": "icon",
+    "source": "chairs-furniture"
+  },
+  {
+    "name": "ink-toner",
+    "component": "InkTonerIcon",
+    "importPath": "staples-ui/dist/icons/ink-toner",
+    "kind": "icon",
+    "source": "ink-toner"
+  },
+  {
+    "name": "food-breakroom",
+    "component": "FoodBreakroomIcon",
+    "importPath": "staples-ui/dist/icons/food-breakroom",
+    "kind": "icon",
+    "source": "food-breakroom"
+  },
+  {
+    "name": "cleaning-supplies-tool",
+    "component": "CleaningSuppliesToolIcon",
+    "importPath": "staples-ui/dist/icons/cleaning-supplies-tool",
+    "kind": "icon",
+    "source": "cleaning-supplies-tool"
+  },
+  {
+    "name": "no-image",
+    "component": "NoImageIcon",
+    "importPath": "staples-ui/dist/icons/no-image",
+    "kind": "icon",
+    "source": "no-image"
+  },
+  {
+    "name": "image",
+    "component": "ImageIcon",
+    "importPath": "staples-ui/dist/icons/image",
+    "kind": "icon",
+    "source": "image"
+  },
+  {
+    "name": "checkout-comments",
+    "component": "CheckoutCommentsIcon",
+    "importPath": "staples-ui/dist/icons/checkout-comments",
+    "kind": "icon",
+    "source": "checkout-comments"
+  },
+  {
+    "name": "tag-mobile",
+    "component": "TagMobileIcon",
+    "importPath": "staples-ui/dist/icons/tag-mobile",
+    "kind": "icon",
+    "source": "tag-mobile"
+  },
+  {
+    "name": "account",
+    "component": "AccountIcon",
+    "importPath": "staples-ui/dist/icons/account",
+    "kind": "icon",
+    "source": "account"
+  },
+  {
+    "name": "cart",
+    "component": "CartIcon",
+    "importPath": "staples-ui/dist/icons/cart",
+    "kind": "icon",
+    "source": "cart"
+  },
+  {
+    "name": "closure",
+    "component": "ClosureIcon",
+    "importPath": "staples-ui/dist/icons/closure",
+    "kind": "icon",
+    "source": "closure"
+  },
+  {
+    "name": "arrow-left",
+    "component": "ArrowLeftIcon",
+    "importPath": "staples-ui/dist/icons/arrow-left",
+    "kind": "icon",
+    "source": "arrow-left"
+  },
+  {
+    "name": "desk",
+    "component": "DeskIcon",
+    "importPath": "staples-ui/dist/icons/desk",
+    "kind": "icon",
+    "source": "desk"
+  },
+  {
+    "name": "time",
+    "component": "TimeIcon",
+    "importPath": "staples-ui/dist/icons/time",
+    "kind": "icon",
+    "source": "time"
+  },
+  {
+    "name": "circle-outline",
+    "component": "CircleOutlineIcon",
+    "importPath": "staples-ui/dist/icons/circle-outline",
+    "kind": "icon",
+    "source": "circle-outline"
+  },
+  {
+    "name": "check",
+    "component": "CheckIcon",
+    "importPath": "staples-ui/dist/icons/check",
+    "kind": "icon",
+    "source": "check"
+  },
+  {
+    "name": "help",
+    "component": "HelpIcon",
+    "importPath": "staples-ui/dist/icons/help",
+    "kind": "icon",
+    "source": "help"
+  },
+  {
+    "name": "lists",
+    "component": "ListsIcon",
+    "importPath": "staples-ui/dist/icons/lists",
+    "kind": "icon",
+    "source": "lists"
+  },
+  {
+    "name": "reorder",
+    "component": "ReorderIcon",
+    "importPath": "staples-ui/dist/icons/reorder",
+    "kind": "icon",
+    "source": "reorder"
+  },
+  {
+    "name": "sign-in",
+    "component": "SignInIcon",
+    "importPath": "staples-ui/dist/icons/sign-in",
+    "kind": "icon",
+    "source": "sign-in"
+  },
+  {
+    "name": "sign-in or register",
+    "component": "SignInOrRegisterIcon",
+    "importPath": "staples-ui/dist/icons/sign-in-or-register",
+    "kind": "icon",
+    "source": "sign-in or register"
+  },
+  {
+    "name": "Staples Protection & Support",
+    "component": "StaplesProtectionSupportIcon",
+    "importPath": "staples-ui/dist/icons/staples-protection-and-support",
+    "kind": "icon",
+    "source": "Staples Protection & Support"
+  },
+  {
+    "name": "play",
+    "component": "PlayIcon",
+    "importPath": "staples-ui/dist/icons/play",
+    "kind": "icon",
+    "source": "play"
+  },
+  {
+    "name": "pause",
+    "component": "PauseIcon",
+    "importPath": "staples-ui/dist/icons/pause",
+    "kind": "icon",
+    "source": "pause"
+  },
+  {
+    "name": "pause-circle",
+    "component": "PauseCircleIcon",
+    "importPath": "staples-ui/dist/icons/pause-circle",
+    "kind": "icon",
+    "source": "pause-circle"
+  },
+  {
+    "name": "wrench",
+    "component": "WrenchIcon",
+    "importPath": "staples-ui/dist/icons/wrench",
+    "kind": "icon",
+    "source": "wrench"
+  },
+  {
+    "name": "back",
+    "component": "BackIcon",
+    "importPath": "staples-ui/dist/icons/back",
+    "kind": "icon",
+    "source": "back"
+  },
+  {
+    "name": "star",
+    "component": "StarIcon",
+    "importPath": "staples-ui/dist/icons/star",
+    "kind": "icon",
+    "source": "star"
+  },
+  {
+    "name": "star-empty",
+    "component": "StarEmptyIcon",
+    "importPath": "staples-ui/dist/icons/star-empty",
+    "kind": "icon",
+    "source": "star-empty"
+  },
+  {
+    "name": "thumbs-up",
+    "component": "ThumbsUpIcon",
+    "importPath": "staples-ui/dist/icons/thumbs-up",
+    "kind": "icon",
+    "source": "thumbs-up"
+  },
+  {
+    "name": "arrow-top-left",
+    "component": "ArrowTopLeftIcon",
+    "importPath": "staples-ui/dist/icons/arrow-top-left",
+    "kind": "icon",
+    "source": "arrow-top-left"
+  },
+  {
+    "name": "download",
+    "component": "DownloadIcon",
+    "importPath": "staples-ui/dist/icons/download",
+    "kind": "icon",
+    "source": "download"
+  },
+  {
+    "name": "upload",
+    "component": "UploadIcon",
+    "importPath": "staples-ui/dist/icons/upload",
+    "kind": "icon",
+    "source": "upload"
+  },
+  {
+    "name": "logo-staple-only",
+    "component": "LogoStapleOnlyIcon",
+    "importPath": "staples-ui/dist/icons/logo-staple-only",
+    "kind": "icon",
+    "source": "logo-staple-only"
+  },
+  {
+    "name": "droplet",
+    "component": "DropletIcon",
+    "importPath": "staples-ui/dist/icons/droplet",
+    "kind": "icon",
+    "source": "droplet"
+  },
+  {
+    "name": "droplet-border",
+    "component": "DropletBorderIcon",
+    "importPath": "staples-ui/dist/icons/droplet-border",
+    "kind": "icon",
+    "source": "droplet-border"
+  },
+  {
+    "name": "droplet-dashed",
+    "component": "DropletDashedIcon",
+    "importPath": "staples-ui/dist/icons/droplet-dashed",
+    "kind": "icon",
+    "source": "droplet-dashed"
+  },
+  {
+    "name": "caret-right",
+    "component": "CaretRightIcon",
+    "importPath": "staples-ui/dist/icons/caret-right",
+    "kind": "icon",
+    "source": "caret-right"
+  },
+  {
+    "name": "mini-caret-left",
+    "component": "MiniCaretLeftIcon",
+    "importPath": "staples-ui/dist/icons/mini-caret-left",
+    "kind": "icon",
+    "source": "mini-caret-left"
+  },
+  {
+    "name": "location",
+    "component": "LocationIcon",
+    "importPath": "staples-ui/dist/icons/location",
+    "kind": "icon",
+    "source": "location"
+  },
+  {
+    "name": "location-outline",
+    "component": "LocationOutlineIcon",
+    "importPath": "staples-ui/dist/icons/location-outline",
+    "kind": "icon",
+    "source": "location-outline"
+  },
+  {
+    "name": "share",
+    "component": "ShareIcon",
+    "importPath": "staples-ui/dist/icons/share",
+    "kind": "icon",
+    "source": "share"
+  },
+  {
+    "name": "new-share",
+    "component": "NewShareIcon",
+    "importPath": "staples-ui/dist/icons/new-share",
+    "kind": "icon",
+    "source": "new-share"
+  },
+  {
+    "name": "share-forward",
+    "component": "ShareForwardIcon",
+    "importPath": "staples-ui/dist/icons/share-forward",
+    "kind": "icon",
+    "source": "share-forward"
+  },
+  {
+    "name": "coupon-dollar",
+    "component": "CouponDollarIcon",
+    "importPath": "staples-ui/dist/icons/coupon-dollar",
+    "kind": "icon",
+    "source": "coupon-dollar"
+  },
+  {
+    "name": "coupon-percentage",
+    "component": "CouponPercentageIcon",
+    "importPath": "staples-ui/dist/icons/coupon-percentage",
+    "kind": "icon",
+    "source": "coupon-percentage"
+  },
+  {
+    "name": "design-tool",
+    "component": "DesignToolIcon",
+    "importPath": "staples-ui/dist/icons/design-tool",
+    "kind": "icon",
+    "source": "design-tool"
+  },
+  {
+    "name": "edit",
+    "component": "EditIcon",
+    "importPath": "staples-ui/dist/icons/edit",
+    "kind": "icon",
+    "source": "edit"
+  },
+  {
+    "name": "mini-close",
+    "component": "MiniCloseIcon",
+    "importPath": "staples-ui/dist/icons/mini-close",
+    "kind": "icon",
+    "source": "mini-close"
+  },
+  {
+    "name": "facebook",
+    "component": "FacebookIcon",
+    "importPath": "staples-ui/dist/icons/facebook",
+    "kind": "icon",
+    "source": "facebook"
+  },
+  {
+    "name": "instagram",
+    "component": "InstagramIcon",
+    "importPath": "staples-ui/dist/icons/instagram",
+    "kind": "icon",
+    "source": "instagram"
+  },
+  {
+    "name": "accounting",
+    "component": "AccountingIcon",
+    "importPath": "staples-ui/dist/icons/accounting",
+    "kind": "icon",
+    "source": "accounting"
+  },
+  {
+    "name": "accounting-invoice-mail",
+    "component": "AccountingInvoiceMailIcon",
+    "importPath": "staples-ui/dist/icons/accounting-invoice-mail",
+    "kind": "icon",
+    "source": "accounting-invoice-mail"
+  },
+  {
+    "name": "add-to-list",
+    "component": "AddToListIcon",
+    "importPath": "staples-ui/dist/icons/add-to-list",
+    "kind": "icon",
+    "source": "add-to-list"
+  },
+  {
+    "name": "added-to-list",
+    "component": "AddedToListIcon",
+    "importPath": "staples-ui/dist/icons/added-to-list",
+    "kind": "icon",
+    "source": "added-to-list"
+  },
+  {
+    "name": "added-check",
+    "component": "AddedCheckIcon",
+    "importPath": "staples-ui/dist/icons/added-check",
+    "kind": "icon",
+    "source": "added-check"
+  },
+  {
+    "name": "added-list",
+    "component": "AddedListIcon",
+    "importPath": "staples-ui/dist/icons/added-list",
+    "kind": "icon",
+    "source": "added-list"
+  },
+  {
+    "name": "calendar",
+    "component": "CalendarIcon",
+    "importPath": "staples-ui/dist/icons/calendar",
+    "kind": "icon",
+    "source": "calendar"
+  },
+  {
+    "name": "list-open",
+    "component": "ListOpenIcon",
+    "importPath": "staples-ui/dist/icons/list-open",
+    "kind": "icon",
+    "source": "list-open"
+  },
+  {
+    "name": "chat",
+    "component": "ChatIcon",
+    "importPath": "staples-ui/dist/icons/chat",
+    "kind": "icon",
+    "source": "chat"
+  },
+  {
+    "name": "cleaning-supplies",
+    "component": "CleaningSuppliesIcon",
+    "importPath": "staples-ui/dist/icons/cleaning-supplies",
+    "kind": "icon",
+    "source": "cleaning-supplies"
+  },
+  {
+    "name": "close",
+    "component": "CloseIcon",
+    "importPath": "staples-ui/dist/icons/close",
+    "kind": "icon",
+    "source": "close"
+  },
+  {
+    "name": "contact",
+    "component": "ContactIcon",
+    "importPath": "staples-ui/dist/icons/contact",
+    "kind": "icon",
+    "source": "contact"
+  },
+  {
+    "name": "copy",
+    "component": "CopyIcon",
+    "importPath": "staples-ui/dist/icons/copy",
+    "kind": "icon",
+    "source": "copy"
+  },
+  {
+    "name": "barcode",
+    "component": "BarcodeIcon",
+    "importPath": "staples-ui/dist/icons/barcode",
+    "kind": "icon",
+    "source": "barcode"
+  },
+  {
+    "name": "pallet",
+    "component": "PalletIcon",
+    "importPath": "staples-ui/dist/icons/pallet",
+    "kind": "icon",
+    "source": "pallet"
+  },
+  {
+    "name": "more-top",
+    "component": "MoreTopIcon",
+    "importPath": "staples-ui/dist/icons/more-top",
+    "kind": "icon",
+    "source": "more-top"
+  },
+  {
+    "name": "duplex",
+    "component": "DuplexIcon",
+    "importPath": "staples-ui/dist/icons/duplex",
+    "kind": "icon",
+    "source": "duplex"
+  },
+  {
+    "name": "cartridge",
+    "component": "CartridgeIcon",
+    "importPath": "staples-ui/dist/icons/cartridge",
+    "kind": "icon",
+    "source": "cartridge"
+  },
+  {
+    "name": "ar-chair",
+    "component": "ArChairIcon",
+    "importPath": "staples-ui/dist/icons/ar-chair",
+    "kind": "icon",
+    "source": "ar-chair"
+  },
+  {
+    "name": "bar-graph",
+    "component": "BarGraphIcon",
+    "importPath": "staples-ui/dist/icons/bar-graph",
+    "kind": "icon",
+    "source": "bar-graph"
+  },
+  {
+    "name": "electronics",
+    "component": "ElectronicsIcon",
+    "importPath": "staples-ui/dist/icons/electronics",
+    "kind": "icon",
+    "source": "electronics"
+  },
+  {
+    "name": "view-on",
+    "component": "ViewOnIcon",
+    "importPath": "staples-ui/dist/icons/view-on",
+    "kind": "icon",
+    "source": "view-on"
+  },
+  {
+    "name": "lightbulb",
+    "component": "LightbulbIcon",
+    "importPath": "staples-ui/dist/icons/lightbulb",
+    "kind": "icon",
+    "source": "lightbulb"
+  },
+  {
+    "name": "flag",
+    "component": "FlagIcon",
+    "importPath": "staples-ui/dist/icons/flag",
+    "kind": "icon",
+    "source": "flag"
+  },
+  {
+    "name": "error-square",
+    "component": "ErrorSquareIcon",
+    "importPath": "staples-ui/dist/icons/error-square",
+    "kind": "icon",
+    "source": "error-square"
+  },
+  {
+    "name": "error-square-outline",
+    "component": "ErrorSquareOutlineIcon",
+    "importPath": "staples-ui/dist/icons/error-square-outline",
+    "kind": "icon",
+    "source": "error-square-outline"
+  },
+  {
+    "name": "facilities-maintenance",
+    "component": "FacilitiesMaintenanceIcon",
+    "importPath": "staples-ui/dist/icons/facilities-maintenance",
+    "kind": "icon",
+    "source": "facilities-maintenance"
+  },
+  {
+    "name": "flag-plain",
+    "component": "FlagPlainIcon",
+    "importPath": "staples-ui/dist/icons/flag-plain",
+    "kind": "icon",
+    "source": "flag-plain"
+  },
+  {
+    "name": "food-and-breakroom",
+    "component": "FoodAndBreakroomIcon",
+    "importPath": "staples-ui/dist/icons/food-and-breakroom",
+    "kind": "icon",
+    "source": "food-and-breakroom"
+  },
+  {
+    "name": "furniture",
+    "component": "FurnitureIcon",
+    "importPath": "staples-ui/dist/icons/furniture",
+    "kind": "icon",
+    "source": "furniture"
+  },
+  {
+    "name": "home",
+    "component": "HomeIcon",
+    "importPath": "staples-ui/dist/icons/home",
+    "kind": "icon",
+    "source": "home"
+  },
+  {
+    "name": "search",
+    "component": "SearchIcon",
+    "importPath": "staples-ui/dist/icons/search",
+    "kind": "icon",
+    "source": "search"
+  },
+  {
+    "name": "search-with-BG",
+    "component": "SearchWithBGIcon",
+    "importPath": "staples-ui/dist/icons/search-with-BG",
+    "kind": "icon",
+    "source": "search-with-BG"
+  },
+  {
+    "name": "ink-and-toner",
+    "component": "InkAndTonerIcon",
+    "importPath": "staples-ui/dist/icons/ink-and-toner",
+    "kind": "icon",
+    "source": "ink-and-toner"
+  },
+  {
+    "name": "linkedin",
+    "component": "LinkedinIcon",
+    "importPath": "staples-ui/dist/icons/linkedin",
+    "kind": "icon",
+    "source": "linkedin"
+  },
+  {
+    "name": "lock",
+    "component": "LockIcon",
+    "importPath": "staples-ui/dist/icons/lock",
+    "kind": "icon",
+    "source": "lock"
+  },
+  {
+    "name": "love-heart-arrow",
+    "component": "LoveHeartArrowIcon",
+    "importPath": "staples-ui/dist/icons/love-heart-arrow",
+    "kind": "icon",
+    "source": "love-heart-arrow"
+  },
+  {
+    "name": "merge",
+    "component": "MergeIcon",
+    "importPath": "staples-ui/dist/icons/merge",
+    "kind": "icon",
+    "source": "merge"
+  },
+  {
+    "name": "mail-and-ship",
+    "component": "MailAndShipIcon",
+    "importPath": "staples-ui/dist/icons/mail-and-ship",
+    "kind": "icon",
+    "source": "mail-and-ship"
+  },
+  {
+    "name": "minus",
+    "component": "MinusIcon",
+    "importPath": "staples-ui/dist/icons/minus",
+    "kind": "icon",
+    "source": "minus"
+  },
+  {
+    "name": "user-group-check",
+    "component": "UserGroupCheckIcon",
+    "importPath": "staples-ui/dist/icons/user-group-check",
+    "kind": "icon",
+    "source": "user-group-check"
+  },
+  {
+    "name": "user-group-add",
+    "component": "UserGroupAddIcon",
+    "importPath": "staples-ui/dist/icons/user-group-add",
+    "kind": "icon",
+    "source": "user-group-add"
+  },
+  {
+    "name": "office-supplies",
+    "component": "OfficeSuppliesIcon",
+    "importPath": "staples-ui/dist/icons/office-supplies",
+    "kind": "icon",
+    "source": "office-supplies"
+  },
+  {
+    "name": "paper",
+    "component": "PaperIcon",
+    "importPath": "staples-ui/dist/icons/paper",
+    "kind": "icon",
+    "source": "paper"
+  },
+  {
+    "name": "pdf",
+    "component": "PdfIcon",
+    "importPath": "staples-ui/dist/icons/pdf",
+    "kind": "icon",
+    "source": "pdf"
+  },
+  {
+    "name": "pin",
+    "component": "PinIcon",
+    "importPath": "staples-ui/dist/icons/pin",
+    "kind": "icon",
+    "source": "pin"
+  },
+  {
+    "name": "pinterest",
+    "component": "PinterestIcon",
+    "importPath": "staples-ui/dist/icons/pinterest",
+    "kind": "icon",
+    "source": "pinterest"
+  },
+  {
+    "name": "plus",
+    "component": "PlusIcon",
+    "importPath": "staples-ui/dist/icons/plus",
+    "kind": "icon",
+    "source": "plus"
+  },
+  {
+    "name": "positive-filled",
+    "component": "PositiveFilledIcon",
+    "importPath": "staples-ui/dist/icons/positive-filled",
+    "kind": "icon",
+    "source": "positive-filled"
+  },
+  {
+    "name": "print",
+    "component": "PrintIcon",
+    "importPath": "staples-ui/dist/icons/print",
+    "kind": "icon",
+    "source": "print"
+  },
+  {
+    "name": "print-and-marketing",
+    "component": "PrintAndMarketingIcon",
+    "importPath": "staples-ui/dist/icons/print-and-marketing",
+    "kind": "icon",
+    "source": "print-and-marketing"
+  },
+  {
+    "name": "information-circle",
+    "component": "InformationCircleIcon",
+    "importPath": "staples-ui/dist/icons/information-circle",
+    "kind": "icon",
+    "source": "information-circle"
+  },
+  {
+    "name": "rewards",
+    "component": "RewardsIcon",
+    "importPath": "staples-ui/dist/icons/rewards",
+    "kind": "icon",
+    "source": "rewards"
+  },
+  {
+    "name": "safety-supplies",
+    "component": "SafetySuppliesIcon",
+    "importPath": "staples-ui/dist/icons/safety-supplies",
+    "kind": "icon",
+    "source": "safety-supplies"
+  },
+  {
+    "name": "shield-check",
+    "component": "ShieldCheckIcon",
+    "importPath": "staples-ui/dist/icons/shield-check",
+    "kind": "icon",
+    "source": "shield-check"
+  },
+  {
+    "name": "box",
+    "component": "BoxIcon",
+    "importPath": "staples-ui/dist/icons/box",
+    "kind": "icon",
+    "source": "box"
+  },
+  {
+    "name": "twitter",
+    "component": "TwitterIcon",
+    "importPath": "staples-ui/dist/icons/twitter",
+    "kind": "icon",
+    "source": "twitter"
+  },
+  {
+    "name": "email",
+    "component": "EmailIcon",
+    "importPath": "staples-ui/dist/icons/email",
+    "kind": "icon",
+    "source": "email"
+  },
+  {
+    "name": "warning-triangle",
+    "component": "WarningTriangleIcon",
+    "importPath": "staples-ui/dist/icons/warning-triangle",
+    "kind": "icon",
+    "source": "warning-triangle"
+  },
+  {
+    "name": "warning-triangle-filled",
+    "component": "WarningTriangleFilledIcon",
+    "importPath": "staples-ui/dist/icons/warning-triangle-filled",
+    "kind": "icon",
+    "source": "warning-triangle-filled"
+  },
+  {
+    "name": "delete",
+    "component": "DeleteIcon",
+    "importPath": "staples-ui/dist/icons/delete",
+    "kind": "icon",
+    "source": "delete"
+  },
+  {
+    "name": "3d",
+    "component": "Icon3d",
+    "importPath": "staples-ui/dist/icons/3d",
+    "kind": "icon",
+    "source": "3d"
+  },
+  {
+    "name": "3percentoff",
+    "component": "Icon3percentoff",
+    "importPath": "staples-ui/dist/icons/3percentoff",
+    "kind": "icon",
+    "source": "3percentoff"
+  },
+  {
+    "name": "15percentoff",
+    "component": "Icon15percentoff",
+    "importPath": "staples-ui/dist/icons/15percentoff",
+    "kind": "icon",
+    "source": "15percentoff"
+  },
+  {
+    "name": "android",
+    "component": "AndroidIcon",
+    "importPath": "staples-ui/dist/icons/android",
+    "kind": "icon",
+    "source": "android"
+  },
+  {
+    "name": "apple",
+    "component": "AppleIcon",
+    "importPath": "staples-ui/dist/icons/apple",
+    "kind": "icon",
+    "source": "apple"
+  },
+  {
+    "name": "ecoid",
+    "component": "EcoidIcon",
+    "importPath": "staples-ui/dist/icons/ecoid",
+    "kind": "icon",
+    "source": "ecoid"
+  },
+  {
+    "name": "check-circle",
+    "component": "CheckCircleIcon",
+    "importPath": "staples-ui/dist/icons/check-circle",
+    "kind": "icon",
+    "source": "check-circle"
+  },
+  {
+    "name": "computers-and-accessories",
+    "component": "ComputersAndAccessoriesIcon",
+    "importPath": "staples-ui/dist/icons/computers-and-accessories",
+    "kind": "icon",
+    "source": "computers-and-accessories"
+  },
+  {
+    "name": "coupon-cut",
+    "component": "CouponCutIcon",
+    "importPath": "staples-ui/dist/icons/coupon-cut",
+    "kind": "icon",
+    "source": "coupon-cut"
+  },
+  {
+    "name": "discount-square",
+    "component": "DiscountSquareIcon",
+    "importPath": "staples-ui/dist/icons/discount-square",
+    "kind": "icon",
+    "source": "discount-square"
+  },
+  {
+    "name": "shirt",
+    "component": "ShirtIcon",
+    "importPath": "staples-ui/dist/icons/shirt",
+    "kind": "icon",
+    "source": "shirt"
+  },
+  {
+    "name": "industry",
+    "component": "IndustryIcon",
+    "importPath": "staples-ui/dist/icons/industry",
+    "kind": "icon",
+    "source": "industry"
+  },
+  {
+    "name": "location-staples",
+    "component": "LocationStaplesIcon",
+    "importPath": "staples-ui/dist/icons/location-staples",
+    "kind": "icon",
+    "source": "location-staples"
+  },
+  {
+    "name": "info-bubble",
+    "component": "InfoBubbleIcon",
+    "importPath": "staples-ui/dist/icons/info-bubble",
+    "kind": "icon",
+    "source": "info-bubble"
+  },
+  {
+    "name": "info-bubble-filled",
+    "component": "InfoBubbleFilledIcon",
+    "importPath": "staples-ui/dist/icons/info-bubble-filled",
+    "kind": "icon",
+    "source": "info-bubble-filled"
+  },
+  {
+    "name": "recycle",
+    "component": "RecycleIcon",
+    "importPath": "staples-ui/dist/icons/recycle",
+    "kind": "icon",
+    "source": "recycle"
+  },
+  {
+    "name": "live-chat",
+    "component": "LiveChatIcon",
+    "importPath": "staples-ui/dist/icons/live-chat",
+    "kind": "icon",
+    "source": "live-chat"
+  },
+  {
+    "name": "order",
+    "component": "OrderIcon",
+    "importPath": "staples-ui/dist/icons/order",
+    "kind": "icon",
+    "source": "order"
+  },
+  {
+    "name": "sourcing-specialist",
+    "component": "SourcingSpecialistIcon",
+    "importPath": "staples-ui/dist/icons/sourcing-specialist",
+    "kind": "icon",
+    "source": "sourcing-specialist"
+  },
+  {
+    "name": "video",
+    "component": "VideoIcon",
+    "importPath": "staples-ui/dist/icons/video",
+    "kind": "icon",
+    "source": "video"
+  },
+  {
+    "name": "instacart",
+    "component": "InstacartIcon",
+    "importPath": "staples-ui/dist/icons/instacart",
+    "kind": "icon",
+    "source": "instacart"
+  },
+  {
+    "name": "next-day-delivery",
+    "component": "NextDayDeliveryIcon",
+    "importPath": "staples-ui/dist/icons/next-day-delivery",
+    "kind": "icon",
+    "source": "next-day-delivery"
+  },
+  {
+    "name": "fireworks",
+    "component": "FireworksIcon",
+    "importPath": "staples-ui/dist/icons/fireworks",
+    "kind": "icon",
+    "source": "fireworks"
+  },
+  {
+    "name": "weight",
+    "component": "WeightIcon",
+    "importPath": "staples-ui/dist/icons/weight",
+    "kind": "icon",
+    "source": "weight"
+  },
+  {
+    "name": "sheets",
+    "component": "SheetsIcon",
+    "importPath": "staples-ui/dist/icons/sheets",
+    "kind": "icon",
+    "source": "sheets"
+  },
+  {
+    "name": "reams",
+    "component": "ReamsIcon",
+    "importPath": "staples-ui/dist/icons/reams",
+    "kind": "icon",
+    "source": "reams"
+  },
+  {
+    "name": "brightness",
+    "component": "BrightnessIcon",
+    "importPath": "staples-ui/dist/icons/brightness",
+    "kind": "icon",
+    "source": "brightness"
+  },
+  {
+    "name": "credit-card",
+    "component": "CreditCardIcon",
+    "importPath": "staples-ui/dist/icons/credit-card",
+    "kind": "icon",
+    "source": "credit-card"
+  },
+  {
+    "name": "filters",
+    "component": "FiltersIcon",
+    "importPath": "staples-ui/dist/icons/filters",
+    "kind": "icon",
+    "source": "filters"
+  },
+  {
+    "name": "ink-drops",
+    "component": "InkDropsIcon",
+    "importPath": "staples-ui/dist/icons/ink-drops",
+    "kind": "icon",
+    "source": "ink-drops"
+  },
+  {
+    "name": "ink-packages-black",
+    "component": "InkPackagesBlackIcon",
+    "importPath": "staples-ui/dist/icons/ink-packages-black",
+    "kind": "icon",
+    "source": "ink-packages-black"
+  },
+  {
+    "name": "ink-packages-black-tricolor",
+    "component": "InkPackagesBlackTricolorIcon",
+    "importPath": "staples-ui/dist/icons/ink-packages-black-tricolor",
+    "kind": "icon",
+    "source": "ink-packages-black-tricolor"
+  },
+  {
+    "name": "ink-packages-CMYK",
+    "component": "InkPackagesCMYKIcon",
+    "importPath": "staples-ui/dist/icons/ink-packages-CMYK",
+    "kind": "icon",
+    "source": "ink-packages-CMYK"
+  },
+  {
+    "name": "return",
+    "component": "ReturnIcon",
+    "importPath": "staples-ui/dist/icons/return",
+    "kind": "icon",
+    "source": "return"
+  },
+  {
+    "name": "weekly-ad",
+    "component": "WeeklyAdIcon",
+    "importPath": "staples-ui/dist/icons/weekly-ad",
+    "kind": "icon",
+    "source": "weekly-ad"
+  },
+  {
+    "name": "local-store",
+    "component": "LocalStoreIcon",
+    "importPath": "staples-ui/dist/icons/local-store",
+    "kind": "icon",
+    "source": "local-store"
+  },
+  {
+    "name": "approval-promotion",
+    "component": "ApprovalPromotionIcon",
+    "importPath": "staples-ui/dist/icons/approval-promotion",
+    "kind": "icon",
+    "source": "approval-promotion"
+  },
+  {
+    "name": "approval",
+    "component": "ApprovalIcon",
+    "importPath": "staples-ui/dist/icons/approval",
+    "kind": "icon",
+    "source": "approval"
+  },
+  {
+    "name": "decline",
+    "component": "DeclineIcon",
+    "importPath": "staples-ui/dist/icons/decline",
+    "kind": "icon",
+    "source": "decline"
+  },
+  {
+    "name": "promotion-pen",
+    "component": "PromotionPenIcon",
+    "importPath": "staples-ui/dist/icons/promotion-pen",
+    "kind": "icon",
+    "source": "promotion-pen"
+  },
+  {
+    "name": "promotion-list",
+    "component": "PromotionListIcon",
+    "importPath": "staples-ui/dist/icons/promotion-list",
+    "kind": "icon",
+    "source": "promotion-list"
+  },
+  {
+    "name": "membership-badge",
+    "component": "MembershipBadgeIcon",
+    "importPath": "staples-ui/dist/icons/membership-badge",
+    "kind": "icon",
+    "source": "membership-badge"
+  },
+  {
+    "name": "no-orders",
+    "component": "NoOrdersIcon",
+    "importPath": "staples-ui/dist/icons/no-orders",
+    "kind": "icon",
+    "source": "no-orders"
+  },
+  {
+    "name": "calculator",
+    "component": "CalculatorIcon",
+    "importPath": "staples-ui/dist/icons/calculator",
+    "kind": "icon",
+    "source": "calculator"
+  },
+  {
+    "name": "government",
+    "component": "GovernmentIcon",
+    "importPath": "staples-ui/dist/icons/government",
+    "kind": "icon",
+    "source": "government"
+  },
+  {
+    "name": "delivery",
+    "component": "DeliveryIcon",
+    "importPath": "staples-ui/dist/icons/delivery",
+    "kind": "icon",
+    "source": "delivery"
+  },
+  {
+    "name": "design",
+    "component": "DesignIcon",
+    "importPath": "staples-ui/dist/icons/design",
+    "kind": "icon",
+    "source": "design"
+  },
+  {
+    "name": "consultant",
+    "component": "ConsultantIcon",
+    "importPath": "staples-ui/dist/icons/consultant",
+    "kind": "icon",
+    "source": "consultant"
+  },
+  {
+    "name": "experts",
+    "component": "ExpertsIcon",
+    "importPath": "staples-ui/dist/icons/experts",
+    "kind": "icon",
+    "source": "experts"
+  },
+  {
+    "name": "powerful",
+    "component": "PowerfulIcon",
+    "importPath": "staples-ui/dist/icons/powerful",
+    "kind": "icon",
+    "source": "powerful"
+  },
+  {
+    "name": "partnership",
+    "component": "PartnershipIcon",
+    "importPath": "staples-ui/dist/icons/partnership",
+    "kind": "icon",
+    "source": "partnership"
+  },
+  {
+    "name": "banking",
+    "component": "BankingIcon",
+    "importPath": "staples-ui/dist/icons/banking",
+    "kind": "icon",
+    "source": "banking"
+  },
+  {
+    "name": "healthcare",
+    "component": "HealthcareIcon",
+    "importPath": "staples-ui/dist/icons/healthcare",
+    "kind": "icon",
+    "source": "healthcare"
+  },
+  {
+    "name": "higher-education",
+    "component": "HigherEducationIcon",
+    "importPath": "staples-ui/dist/icons/higher-education",
+    "kind": "icon",
+    "source": "higher-education"
+  },
+  {
+    "name": "education",
+    "component": "EducationIcon",
+    "importPath": "staples-ui/dist/icons/education",
+    "kind": "icon",
+    "source": "education"
+  },
+  {
+    "name": "retail",
+    "component": "RetailIcon",
+    "importPath": "staples-ui/dist/icons/retail",
+    "kind": "icon",
+    "source": "retail"
+  },
+  {
+    "name": "display",
+    "component": "DisplayIcon",
+    "importPath": "staples-ui/dist/icons/display",
+    "kind": "icon",
+    "source": "display"
+  },
+  {
+    "name": "graphics-card",
+    "component": "GraphicsCardIcon",
+    "importPath": "staples-ui/dist/icons/graphics-card",
+    "kind": "icon",
+    "source": "graphics-card"
+  },
+  {
+    "name": "hard-drive",
+    "component": "HardDriveIcon",
+    "importPath": "staples-ui/dist/icons/hard-drive",
+    "kind": "icon",
+    "source": "hard-drive"
+  },
+  {
+    "name": "memory",
+    "component": "MemoryIcon",
+    "importPath": "staples-ui/dist/icons/memory",
+    "kind": "icon",
+    "source": "memory"
+  },
+  {
+    "name": "operating-system",
+    "component": "OperatingSystemIcon",
+    "importPath": "staples-ui/dist/icons/operating-system",
+    "kind": "icon",
+    "source": "operating-system"
+  },
+  {
+    "name": "processor",
+    "component": "ProcessorIcon",
+    "importPath": "staples-ui/dist/icons/processor",
+    "kind": "icon",
+    "source": "processor"
+  },
+  {
+    "name": "tech-services",
+    "component": "TechServicesIcon",
+    "importPath": "staples-ui/dist/icons/tech-services",
+    "kind": "icon",
+    "source": "tech-services"
+  },
+  {
+    "name": "thumbs-up-selected",
+    "component": "ThumbsUpSelectedIcon",
+    "importPath": "staples-ui/dist/icons/thumbs-up-selected",
+    "kind": "icon",
+    "source": "thumbs-up-selected"
+  },
+  {
+    "name": "staples-logo-delivery-truck",
+    "component": "StaplesLogoDeliveryTruckIcon",
+    "importPath": "staples-ui/dist/icons/staples-logo-delivery-truck",
+    "kind": "icon",
+    "source": "staples-logo-delivery-truck"
+  },
+  {
+    "name": "blank-delivery-truck",
+    "component": "BlankDeliveryTruckIcon",
+    "importPath": "staples-ui/dist/icons/blank-delivery-truck",
+    "kind": "icon",
+    "source": "blank-delivery-truck"
+  },
+  {
+    "name": "blank-delivery-truck-new",
+    "component": "BlankDeliveryTruckNewIcon",
+    "importPath": "staples-ui/dist/icons/blank-delivery-truck-new",
+    "kind": "icon",
+    "source": "blank-delivery-truck-new"
+  },
+  {
+    "name": "staples-branded-delivery-truck",
+    "component": "StaplesBrandedDeliveryTruckIcon",
+    "importPath": "staples-ui/dist/icons/staples-branded-delivery-truck",
+    "kind": "icon",
+    "source": "staples-branded-delivery-truck"
+  },
+  {
+    "name": "tag",
+    "component": "TagIcon",
+    "importPath": "staples-ui/dist/icons/tag",
+    "kind": "icon",
+    "source": "tag"
+  },
+  {
+    "name": "sales-event",
+    "component": "SalesEventIcon",
+    "importPath": "staples-ui/dist/icons/sales-event",
+    "kind": "icon",
+    "source": "tag"
+  },
+  {
+    "name": "mkt-returns",
+    "component": "MktReturnsIcon",
+    "importPath": "staples-ui/dist/icons/mkt-returns",
+    "kind": "icon",
+    "source": "return"
+  },
+  {
+    "name": "mkt-print",
+    "component": "MktPrintIcon",
+    "importPath": "staples-ui/dist/icons/mkt-print",
+    "kind": "icon",
+    "source": "trifold"
+  },
+  {
+    "name": "gift",
+    "component": "GiftIcon",
+    "importPath": "staples-ui/dist/icons/gift",
+    "kind": "icon",
+    "source": "gift"
+  },
+  {
+    "name": "disability",
+    "component": "DisabilityIcon",
+    "importPath": "staples-ui/dist/icons/disability",
+    "kind": "icon",
+    "source": "disability"
+  },
+  {
+    "name": "eco-id",
+    "component": "EcoIdIcon",
+    "importPath": "staples-ui/dist/icons/eco-id",
+    "kind": "icon",
+    "source": "eco-id"
+  },
+  {
+    "name": "lgbtq",
+    "component": "LgbtqIcon",
+    "importPath": "staples-ui/dist/icons/lgbtq",
+    "kind": "icon",
+    "source": "lgbtq"
+  },
+  {
+    "name": "minority",
+    "component": "MinorityIcon",
+    "importPath": "staples-ui/dist/icons/minority",
+    "kind": "icon",
+    "source": "minority"
+  },
+  {
+    "name": "small-biz",
+    "component": "SmallBizIcon",
+    "importPath": "staples-ui/dist/icons/small-biz",
+    "kind": "icon",
+    "source": "small-biz"
+  },
+  {
+    "name": "veteran",
+    "component": "VeteranIcon",
+    "importPath": "staples-ui/dist/icons/veteran",
+    "kind": "icon",
+    "source": "veteran"
+  },
+  {
+    "name": "women",
+    "component": "WomenIcon",
+    "importPath": "staples-ui/dist/icons/women",
+    "kind": "icon",
+    "source": "women"
+  },
+  {
+    "name": "diversity",
+    "component": "DiversityIcon",
+    "importPath": "staples-ui/dist/icons/diversity",
+    "kind": "icon",
+    "source": "diversity"
+  },
+  {
+    "name": "diversity-black",
+    "component": "DiversityBlackIcon",
+    "importPath": "staples-ui/dist/icons/diversity-black",
+    "kind": "icon",
+    "source": "diversity-black"
+  },
+  {
+    "name": "amex",
+    "component": "AmexIcon",
+    "importPath": "staples-ui/dist/icons/amex",
+    "kind": "icon",
+    "source": "amex"
+  },
+  {
+    "name": "visa-cvv",
+    "component": "VisaCvvIcon",
+    "importPath": "staples-ui/dist/icons/visa-cvv",
+    "kind": "icon",
+    "source": "visa-cvv"
+  },
+  {
+    "name": "amex-cvv",
+    "component": "AmexCvvIcon",
+    "importPath": "staples-ui/dist/icons/amex-cvv",
+    "kind": "icon",
+    "source": "amex-cvv"
+  },
+  {
+    "name": "eco-feature",
+    "component": "EcoFeatureIcon",
+    "importPath": "staples-ui/dist/icons/eco-feature",
+    "kind": "icon",
+    "source": "eco-feature"
+  },
+  {
+    "name": "discover",
+    "component": "DiscoverIcon",
+    "importPath": "staples-ui/dist/icons/discover",
+    "kind": "icon",
+    "source": "discover"
+  },
+  {
+    "name": "master-card",
+    "component": "MasterCardIcon",
+    "importPath": "staples-ui/dist/icons/master-card",
+    "kind": "icon",
+    "source": "master-card"
+  },
+  {
+    "name": "visa",
+    "component": "VisaIcon",
+    "importPath": "staples-ui/dist/icons/visa",
+    "kind": "icon",
+    "source": "visa"
+  },
+  {
+    "name": "cancel-order",
+    "component": "CancelOrderIcon",
+    "importPath": "staples-ui/dist/icons/cancel-order",
+    "kind": "icon",
+    "source": "cancel-order"
+  },
+  {
+    "name": "shipment-box",
+    "component": "ShipmentBoxIcon",
+    "importPath": "staples-ui/dist/icons/shipment-box",
+    "kind": "icon",
+    "source": "shipment-box"
+  },
+  {
+    "name": "acorn",
+    "component": "AcornIcon",
+    "importPath": "staples-ui/dist/icons/acorn",
+    "kind": "icon",
+    "source": "acorn"
+  },
+  {
+    "name": "campfire",
+    "component": "CampfireIcon",
+    "importPath": "staples-ui/dist/icons/campfire",
+    "kind": "icon",
+    "source": "campfire"
+  },
+  {
+    "name": "capacity",
+    "component": "CapacityIcon",
+    "importPath": "staples-ui/dist/icons/capacity",
+    "kind": "icon",
+    "source": "capacity"
+  },
+  {
+    "name": "flower",
+    "component": "FlowerIcon",
+    "importPath": "staples-ui/dist/icons/flower",
+    "kind": "icon",
+    "source": "flower"
+  },
+  {
+    "name": "heart",
+    "component": "HeartIcon",
+    "importPath": "staples-ui/dist/icons/heart",
+    "kind": "icon",
+    "source": "heart"
+  },
+  {
+    "name": "leaf",
+    "component": "LeafIcon",
+    "importPath": "staples-ui/dist/icons/leaf",
+    "kind": "icon",
+    "source": "leaf"
+  },
+  {
+    "name": "material",
+    "component": "MaterialIcon",
+    "importPath": "staples-ui/dist/icons/material",
+    "kind": "icon",
+    "source": "material"
+  },
+  {
+    "name": "pack-quantity",
+    "component": "PackQuantityIcon",
+    "importPath": "staples-ui/dist/icons/pack-quantity",
+    "kind": "icon",
+    "source": "pack-quantity"
+  },
+  {
+    "name": "popsicle",
+    "component": "PopsicleIcon",
+    "importPath": "staples-ui/dist/icons/popsicle",
+    "kind": "icon",
+    "source": "popsicle"
+  },
+  {
+    "name": "pumpkin",
+    "component": "PumpkinIcon",
+    "importPath": "staples-ui/dist/icons/pumpkin",
+    "kind": "icon",
+    "source": "pumpkin"
+  },
+  {
+    "name": "size",
+    "component": "SizeIcon",
+    "importPath": "staples-ui/dist/icons/size",
+    "kind": "icon",
+    "source": "size"
+  },
+  {
+    "name": "umbrella",
+    "component": "UmbrellaIcon",
+    "importPath": "staples-ui/dist/icons/umbrella",
+    "kind": "icon",
+    "source": "umbrella"
+  },
+  {
+    "name": "xmas-tree",
+    "component": "XmasTreeIcon",
+    "importPath": "staples-ui/dist/icons/xmas-tree",
+    "kind": "icon",
+    "source": "xmas-tree"
+  },
+  {
+    "name": "trifold",
+    "component": "TrifoldIcon",
+    "importPath": "staples-ui/dist/icons/trifold",
+    "kind": "icon",
+    "source": "trifold"
+  },
+  {
+    "name": "snowflake",
+    "component": "SnowflakeIcon",
+    "importPath": "staples-ui/dist/icons/snowflake",
+    "kind": "icon",
+    "source": "snowflake"
+  },
+  {
+    "name": "spangled-star",
+    "component": "SpangledStarIcon",
+    "importPath": "staples-ui/dist/icons/spangled-star",
+    "kind": "icon",
+    "source": "spangled-star"
+  },
+  {
+    "name": "snowman",
+    "component": "SnowmanIcon",
+    "importPath": "staples-ui/dist/icons/snowman",
+    "kind": "icon",
+    "source": "snowman"
+  },
+  {
+    "name": "flash-drive",
+    "component": "FlashDriveIcon",
+    "importPath": "staples-ui/dist/icons/flash-drive",
+    "kind": "icon",
+    "source": "flash-drive"
+  },
+  {
+    "name": "keyboard",
+    "component": "KeyboardIcon",
+    "importPath": "staples-ui/dist/icons/keyboard",
+    "kind": "icon",
+    "source": "keyboard"
+  },
+  {
+    "name": "mouse",
+    "component": "MouseIcon",
+    "importPath": "staples-ui/dist/icons/mouse",
+    "kind": "icon",
+    "source": "mouse"
+  },
+  {
+    "name": "globe",
+    "component": "GlobeIcon",
+    "importPath": "staples-ui/dist/icons/globe",
+    "kind": "icon",
+    "source": "globe"
+  },
+  {
+    "name": "announcement",
+    "component": "AnnouncementIcon",
+    "importPath": "staples-ui/dist/icons/announcement",
+    "kind": "icon",
+    "source": "announcement"
+  },
+  {
+    "name": "link",
+    "component": "LinkIcon",
+    "importPath": "staples-ui/dist/icons/link",
+    "kind": "icon",
+    "source": "link"
+  },
+  {
+    "name": "notification-bell",
+    "component": "NotificationBellIcon",
+    "importPath": "staples-ui/dist/icons/notification-bell",
+    "kind": "icon",
+    "source": "notification-bell"
+  },
+  {
+    "name": "view-off",
+    "component": "ViewOffIcon",
+    "importPath": "staples-ui/dist/icons/view-off",
+    "kind": "icon",
+    "source": "view-off"
+  },
+  {
+    "name": "shipment-disabled",
+    "component": "ShipmentDisabledIcon",
+    "importPath": "staples-ui/dist/icons/shipment-disabled",
+    "kind": "icon",
+    "source": "shipment-disabled"
+  },
+  {
+    "name": "made-in-america",
+    "component": "MadeInAmericaIcon",
+    "importPath": "staples-ui/dist/icons/made-in-america",
+    "kind": "icon",
+    "source": "made-in-america"
+  },
+  {
+    "name": "email-read",
+    "component": "EmailReadIcon",
+    "importPath": "staples-ui/dist/icons/email-read",
+    "kind": "icon",
+    "source": "email-read"
+  },
+  {
+    "name": "clockwise",
+    "component": "ClockwiseIcon",
+    "importPath": "staples-ui/dist/icons/clockwise",
+    "kind": "icon",
+    "source": "clockwise"
+  },
+  {
+    "name": "counter-clockwise",
+    "component": "CounterClockwiseIcon",
+    "importPath": "staples-ui/dist/icons/counter-clockwise",
+    "kind": "icon",
+    "source": "counter-clockwise"
+  },
+  {
+    "name": "cog",
+    "component": "CogIcon",
+    "importPath": "staples-ui/dist/icons/cog",
+    "kind": "icon",
+    "source": "cog"
+  },
+  {
+    "name": "compare",
+    "component": "CompareIcon",
+    "importPath": "staples-ui/dist/icons/compare",
+    "kind": "icon",
+    "source": "compare"
+  },
+  {
+    "name": "lists-info",
+    "component": "ListsInfoIcon",
+    "importPath": "staples-ui/dist/icons/lists-info",
+    "kind": "icon",
+    "source": "lists-info"
+  },
+  {
+    "name": "autorestock-logo-bottom",
+    "component": "AutorestockLogoBottomIcon",
+    "importPath": "staples-ui/dist/icons/autorestock-logo-bottom",
+    "kind": "icon",
+    "source": "autorestock-logo-bottom"
+  },
+  {
+    "name": "autorestock-logo-top",
+    "component": "AutorestockLogoTopIcon",
+    "importPath": "staples-ui/dist/icons/autorestock-logo-top",
+    "kind": "icon",
+    "source": "autorestock-logo-top"
+  },
+  {
+    "name": "counter-clockwise-thin",
+    "component": "CounterClockwiseThinIcon",
+    "importPath": "staples-ui/dist/icons/counter-clockwise-thin",
+    "kind": "icon",
+    "source": "counter-clockwise-thin"
+  },
+  {
+    "name": "ergonomic",
+    "component": "ErgonomicIcon",
+    "importPath": "staples-ui/dist/icons/ergonomic",
+    "kind": "icon",
+    "source": "ergonomic"
+  },
+  {
+    "name": "clock",
+    "component": "ClockIcon",
+    "importPath": "staples-ui/dist/icons/clock",
+    "kind": "icon",
+    "source": "clock"
+  },
+  {
+    "name": "hamburger",
+    "component": "HamburgerIcon",
+    "importPath": "staples-ui/dist/icons/hamburger",
+    "kind": "icon",
+    "source": "hamburger"
+  },
+  {
+    "name": "network",
+    "component": "NetworkIcon",
+    "importPath": "staples-ui/dist/icons/network",
+    "kind": "icon",
+    "source": "network"
+  },
+  {
+    "name": "recently-viewed",
+    "component": "RecentlyViewedIcon",
+    "importPath": "staples-ui/dist/icons/recently-viewed",
+    "kind": "icon",
+    "source": "recently-viewed"
+  },
+  {
+    "name": "binding",
+    "component": "BindingIcon",
+    "importPath": "staples-ui/dist/icons/binding",
+    "kind": "icon",
+    "source": "binding"
+  },
+  {
+    "name": "save",
+    "component": "SaveIcon",
+    "importPath": "staples-ui/dist/icons/save",
+    "kind": "icon",
+    "source": "save"
+  },
+  {
+    "name": "recline",
+    "component": "ReclineIcon",
+    "importPath": "staples-ui/dist/icons/recline",
+    "kind": "icon",
+    "source": "recline"
+  },
+  {
+    "name": "visualize",
+    "component": "VisualizeIcon",
+    "importPath": "staples-ui/dist/icons/visualize",
+    "kind": "icon",
+    "source": "visualize"
+  },
+  {
+    "name": "cancel",
+    "component": "CancelIcon",
+    "importPath": "staples-ui/dist/icons/cancel",
+    "kind": "icon",
+    "source": "cancel"
+  },
+  {
+    "name": "resume",
+    "component": "ResumeIcon",
+    "importPath": "staples-ui/dist/icons/resume",
+    "kind": "icon",
+    "source": "resume"
+  },
+  {
+    "name": "skip",
+    "component": "SkipIcon",
+    "importPath": "staples-ui/dist/icons/skip",
+    "kind": "icon",
+    "source": "skip"
+  },
+  {
+    "name": "delivery-frequency",
+    "component": "DeliveryFrequencyIcon",
+    "importPath": "staples-ui/dist/icons/delivery-frequency",
+    "kind": "icon",
+    "source": "delivery-frequency"
+  },
+  {
+    "name": "shared-user",
+    "component": "SharedUserIcon",
+    "importPath": "staples-ui/dist/icons/shared-user",
+    "kind": "icon",
+    "source": "shared-user"
+  },
+  {
+    "name": "caret-thin-right",
+    "component": "CaretThinRightIcon",
+    "importPath": "staples-ui/dist/icons/caret-thin-right",
+    "kind": "icon",
+    "source": "caret-thin-right"
+  },
+  {
+    "name": "folder",
+    "component": "FolderIcon",
+    "importPath": "staples-ui/dist/icons/folder",
+    "kind": "icon",
+    "source": "folder"
+  },
+  {
+    "name": "round-corner",
+    "component": "RoundCornerIcon",
+    "importPath": "staples-ui/dist/icons/round-corner",
+    "kind": "icon",
+    "source": "round-corner"
+  },
+  {
+    "name": "total-coffee",
+    "component": "TotalCoffeeIcon",
+    "importPath": "staples-ui/dist/icons/total-coffee",
+    "kind": "icon",
+    "source": "total-coffee"
+  },
+  {
+    "name": "coffee-bean",
+    "component": "CoffeeBeanIcon",
+    "importPath": "staples-ui/dist/icons/coffee-bean",
+    "kind": "icon",
+    "source": "coffee-bean"
+  },
+  {
+    "name": "circle",
+    "component": "CircleIcon",
+    "importPath": "staples-ui/dist/icons/circle",
+    "kind": "icon",
+    "source": "circle"
+  },
+  {
+    "name": "business-products",
+    "component": "BusinessProductsIcon",
+    "importPath": "staples-ui/dist/icons/business-products",
+    "kind": "icon",
+    "source": "business-products"
+  },
+  {
+    "name": "check-filled",
+    "component": "CheckFilledIcon",
+    "importPath": "staples-ui/dist/icons/check-filled",
+    "kind": "icon",
+    "source": "check-filled"
+  },
+  {
+    "name": "check-outline",
+    "component": "CheckOutlineIcon",
+    "importPath": "staples-ui/dist/icons/check-outline",
+    "kind": "icon",
+    "source": "check-outline"
+  },
+  {
+    "name": "square-corner",
+    "component": "SquareCornerIcon",
+    "importPath": "staples-ui/dist/icons/square-corner",
+    "kind": "icon",
+    "source": "square-corner"
+  },
+  {
+    "name": "single-side",
+    "component": "SingleSideIcon",
+    "importPath": "staples-ui/dist/icons/single-side",
+    "kind": "icon",
+    "source": "single-side"
+  },
+  {
+    "name": "not-found",
+    "component": "NotFoundIcon",
+    "importPath": "staples-ui/dist/icons/not-found",
+    "kind": "icon",
+    "source": "not-found"
+  },
+  {
+    "name": "added-plus",
+    "component": "AddedPlusIcon",
+    "importPath": "staples-ui/dist/icons/added-plus",
+    "kind": "icon",
+    "source": "added-plus"
+  },
+  {
+    "name": "view-details",
+    "component": "ViewDetailsIcon",
+    "importPath": "staples-ui/dist/icons/view-details",
+    "kind": "icon",
+    "source": "view-details"
+  },
+  {
+    "name": "grid",
+    "component": "GridIcon",
+    "importPath": "staples-ui/dist/icons/grid",
+    "kind": "icon",
+    "source": "grid"
+  },
+  {
+    "name": "relax",
+    "component": "RelaxIcon",
+    "importPath": "staples-ui/dist/icons/relax",
+    "kind": "icon",
+    "source": "relax"
+  },
+  {
+    "name": "zoom",
+    "component": "ZoomIcon",
+    "importPath": "staples-ui/dist/icons/zoom",
+    "kind": "icon",
+    "source": "zoom"
+  },
+  {
+    "name": "add-to-calendar",
+    "component": "AddToCalendarIcon",
+    "importPath": "staples-ui/dist/icons/add-to-calendar",
+    "kind": "icon",
+    "source": "add-to-calendar"
+  },
+  {
+    "name": "design-approval",
+    "component": "DesignApprovalIcon",
+    "importPath": "staples-ui/dist/icons/design-approval",
+    "kind": "icon",
+    "source": "design-approval"
+  },
+  {
+    "name": "join-video-call",
+    "component": "JoinVideoCallIcon",
+    "importPath": "staples-ui/dist/icons/join-video-call",
+    "kind": "icon",
+    "source": "join-video-call"
+  },
+  {
+    "name": "online-meeting",
+    "component": "OnlineMeetingIcon",
+    "importPath": "staples-ui/dist/icons/online-meeting",
+    "kind": "icon",
+    "source": "online-meeting"
+  },
+  {
+    "name": "dollar-sign",
+    "component": "DollarSignIcon",
+    "importPath": "staples-ui/dist/icons/dollar-sign",
+    "kind": "icon",
+    "source": "dollar-sign"
+  },
+  {
+    "name": "phone-icon",
+    "component": "PhoneIconIcon",
+    "importPath": "staples-ui/dist/icons/phone-icon",
+    "kind": "icon",
+    "source": "phone-icon"
+  },
+  {
+    "name": "satisfaction-guaranteed",
+    "component": "SatisfactionGuaranteedIcon",
+    "importPath": "staples-ui/dist/icons/satisfaction-guaranteed",
+    "kind": "icon",
+    "source": "satisfaction-guaranteed"
+  },
+  {
+    "name": "gpo-savings",
+    "component": "GpoSavingsIcon",
+    "importPath": "staples-ui/dist/icons/gpo-savings",
+    "kind": "icon",
+    "source": "gpo-savings"
+  },
+  {
+    "name": "experts-default",
+    "component": "ExpertsDefaultIcon",
+    "importPath": "staples-ui/dist/icons/experts-default",
+    "kind": "icon",
+    "source": "experts-default"
+  },
+  {
+    "name": "digital-products",
+    "component": "DigitalProductsIcon",
+    "importPath": "staples-ui/dist/icons/digital-products",
+    "kind": "icon",
+    "source": "digital-products"
+  },
+  {
+    "name": "all-the-right-products",
+    "component": "AllTheRightProductsIcon",
+    "importPath": "staples-ui/dist/icons/all-the-right-products",
+    "kind": "icon",
+    "source": "all-the-right-products"
+  },
+  {
+    "name": "deals",
+    "component": "DealsIcon",
+    "importPath": "staples-ui/dist/icons/deals",
+    "kind": "icon",
+    "source": "deals"
+  },
+  {
+    "name": "shop",
+    "component": "ShopIcon",
+    "importPath": "staples-ui/dist/icons/shop",
+    "kind": "icon",
+    "source": "shop"
+  },
+  {
+    "name": "services",
+    "component": "ServicesIcon",
+    "importPath": "staples-ui/dist/icons/services",
+    "kind": "icon",
+    "source": "services"
+  },
+  {
+    "name": "staples-store",
+    "component": "StaplesStoreIcon",
+    "importPath": "staples-ui/dist/icons/staples-store",
+    "kind": "icon",
+    "source": "staples-store"
+  },
+  {
+    "name": "pay-at-pickup",
+    "component": "PayAtPickupIcon",
+    "importPath": "staples-ui/dist/icons/pay-at-pickup",
+    "kind": "icon",
+    "source": "pay-at-pickup"
+  },
+  {
+    "name": "add-ons",
+    "component": "AddOnsIcon",
+    "importPath": "staples-ui/dist/icons/add-ons",
+    "kind": "icon",
+    "source": "add-ons"
+  },
+  {
+    "name": "backward-icon",
+    "component": "BackwardIconIcon",
+    "importPath": "staples-ui/dist/icons/backward-icon",
+    "kind": "icon",
+    "source": "backward-icon"
+  },
+  {
+    "name": "forward-icon",
+    "component": "ForwardIconIcon",
+    "importPath": "staples-ui/dist/icons/forward-icon",
+    "kind": "icon",
+    "source": "forward-icon"
+  },
+  {
+    "name": "trend",
+    "component": "TrendIcon",
+    "importPath": "staples-ui/dist/icons/trend",
+    "kind": "icon",
+    "source": "trend"
+  },
+  {
+    "name": "design-file",
+    "component": "DesignFileIcon",
+    "importPath": "staples-ui/dist/icons/design-file",
+    "kind": "icon",
+    "source": "design-file"
+  },
+  {
+    "name": "design-request",
+    "component": "DesignRequestIcon",
+    "importPath": "staples-ui/dist/icons/design-request",
+    "kind": "icon",
+    "source": "design-request"
+  },
+  {
+    "name": "premium",
+    "component": "PremiumIcon",
+    "importPath": "staples-ui/dist/icons/premium",
+    "kind": "icon",
+    "source": "premium"
+  },
+  {
+    "name": "recommended",
+    "component": "RecommendedIcon",
+    "importPath": "staples-ui/dist/icons/recommended",
+    "kind": "icon",
+    "source": "recommended"
+  },
+  {
+    "name": "single-user-check",
+    "component": "SingleUserCheckIcon",
+    "importPath": "staples-ui/dist/icons/single-user-check",
+    "kind": "icon",
+    "source": "single-user-check"
+  },
+  {
+    "name": "single-user-check-color",
+    "component": "SingleUserCheckColorIcon",
+    "importPath": "staples-ui/dist/icons/single-user-check-color",
+    "kind": "icon",
+    "source": "single-user-check-color"
+  },
+  {
+    "name": "app-store",
+    "component": "AppStoreIcon",
+    "importPath": "staples-ui/dist/icons/app-store",
+    "kind": "icon",
+    "source": "app-store"
+  },
+  {
+    "name": "google-play",
+    "component": "GooglePlayIcon",
+    "importPath": "staples-ui/dist/icons/google-play",
+    "kind": "icon",
+    "source": "google-play"
+  },
+  {
+    "name": "audio-off",
+    "component": "AudioOffIcon",
+    "importPath": "staples-ui/dist/icons/audio-off",
+    "kind": "icon",
+    "source": "audio-off"
+  },
+  {
+    "name": "audio-on",
+    "component": "AudioOnIcon",
+    "importPath": "staples-ui/dist/icons/audio-on",
+    "kind": "icon",
+    "source": "audio-on"
+  },
+  {
+    "name": "closed-caption-off",
+    "component": "ClosedCaptionOffIcon",
+    "importPath": "staples-ui/dist/icons/closed-caption-off",
+    "kind": "icon",
+    "source": "closed-caption-off"
+  },
+  {
+    "name": "closed-caption-on",
+    "component": "ClosedCaptionOnIcon",
+    "importPath": "staples-ui/dist/icons/closed-caption-on",
+    "kind": "icon",
+    "source": "closed-caption-on"
+  },
+  {
+    "name": "image-warning",
+    "component": "ImageWarningIcon",
+    "importPath": "staples-ui/dist/icons/image-warning",
+    "kind": "icon",
+    "source": "image-warning"
+  },
+  {
+    "name": "easy-rewards-plus",
+    "component": "EasyRewardsPlusIcon",
+    "importPath": "staples-ui/dist/icons/easy-rewards-plus",
+    "kind": "icon",
+    "source": "easy-rewards-plus"
+  },
+  {
+    "name": "easy-rewards-plus-white",
+    "component": "EasyRewardsPlusWhiteIcon",
+    "importPath": "staples-ui/dist/icons/easy-rewards-plus-white",
+    "kind": "icon",
+    "source": "easy-rewards-plus-white"
+  },
+  {
+    "name": "catalog",
+    "component": "CatalogIcon",
+    "importPath": "staples-ui/dist/icons/catalog",
+    "kind": "icon",
+    "source": "catalog"
+  },
+  {
+    "name": "custom-dashboard",
+    "component": "CustomDashboardIcon",
+    "importPath": "staples-ui/dist/icons/custom-dashboard",
+    "kind": "icon",
+    "source": "custom-dashboard"
+  },
+  {
+    "name": "dashboard",
+    "component": "DashboardIcon",
+    "importPath": "staples-ui/dist/icons/dashboard",
+    "kind": "icon",
+    "source": "dashboard"
+  },
+  {
+    "name": "manage-widgets",
+    "component": "ManageWidgetsIcon",
+    "importPath": "staples-ui/dist/icons/manage-widgets",
+    "kind": "icon",
+    "source": "manage-widgets"
+  },
+  {
+    "name": "my-files",
+    "component": "MyFilesIcon",
+    "importPath": "staples-ui/dist/icons/my-files",
+    "kind": "icon",
+    "source": "my-files"
+  },
+  {
+    "name": "my-projects",
+    "component": "MyProjectsIcon",
+    "importPath": "staples-ui/dist/icons/my-projects",
+    "kind": "icon",
+    "source": "my-projects"
+  },
+  {
+    "name": "reposition",
+    "component": "RepositionIcon",
+    "importPath": "staples-ui/dist/icons/reposition",
+    "kind": "icon",
+    "source": "reposition"
+  },
+  {
+    "name": "arrow-right",
+    "component": "ArrowRightIcon",
+    "importPath": "staples-ui/dist/icons/arrow-right",
+    "kind": "icon",
+    "source": "arrow-left"
+  },
+  {
+    "name": "arrow-up",
+    "component": "ArrowUpIcon",
+    "importPath": "staples-ui/dist/icons/arrow-up",
+    "kind": "icon",
+    "source": "arrow-left"
+  },
+  {
+    "name": "arrow-down",
+    "component": "ArrowDownIcon",
+    "importPath": "staples-ui/dist/icons/arrow-down",
+    "kind": "icon",
+    "source": "arrow-left"
+  },
+  {
+    "name": "caret-left",
+    "component": "CaretLeftIcon",
+    "importPath": "staples-ui/dist/icons/caret-left",
+    "kind": "icon",
+    "source": "caret-right"
+  },
+  {
+    "name": "caret-up",
+    "component": "CaretUpIcon",
+    "importPath": "staples-ui/dist/icons/caret-up",
+    "kind": "icon",
+    "source": "caret-right"
+  },
+  {
+    "name": "caret-down",
+    "component": "CaretDownIcon",
+    "importPath": "staples-ui/dist/icons/caret-down",
+    "kind": "icon",
+    "source": "caret-right"
+  },
+  {
+    "name": "caret_left",
+    "component": "CaretLeftIcon",
+    "importPath": "staples-ui/dist/icons/caret_left",
+    "kind": "icon",
+    "source": "caret-right"
+  },
+  {
+    "name": "caret_up",
+    "component": "CaretUpIcon",
+    "importPath": "staples-ui/dist/icons/caret_up",
+    "kind": "icon",
+    "source": "caret-right"
+  },
+  {
+    "name": "caret_down",
+    "component": "CaretDownIcon",
+    "importPath": "staples-ui/dist/icons/caret_down",
+    "kind": "icon",
+    "source": "caret-right"
+  },
+  {
+    "name": "caret-thin-left",
+    "component": "CaretThinLeftIcon",
+    "importPath": "staples-ui/dist/icons/caret-thin-left",
+    "kind": "icon",
+    "source": "caret-thin-right"
+  },
+  {
+    "name": "caret-thin-up",
+    "component": "CaretThinUpIcon",
+    "importPath": "staples-ui/dist/icons/caret-thin-up",
+    "kind": "icon",
+    "source": "caret-thin-right"
+  },
+  {
+    "name": "caret-thin-down",
+    "component": "CaretThinDownIcon",
+    "importPath": "staples-ui/dist/icons/caret-thin-down",
+    "kind": "icon",
+    "source": "caret-thin-right"
+  },
+  {
+    "name": "mini-caret-right",
+    "component": "MiniCaretRightIcon",
+    "importPath": "staples-ui/dist/icons/mini-caret-right",
+    "kind": "icon",
+    "source": "mini-caret-left"
+  },
+  {
+    "name": "mini-caret-up",
+    "component": "MiniCaretUpIcon",
+    "importPath": "staples-ui/dist/icons/mini-caret-up",
+    "kind": "icon",
+    "source": "mini-caret-left"
+  },
+  {
+    "name": "mini-caret-down",
+    "component": "MiniCaretDownIcon",
+    "importPath": "staples-ui/dist/icons/mini-caret-down",
+    "kind": "icon",
+    "source": "mini-caret-left"
+  },
+  {
+    "name": "thumbs-down",
+    "component": "ThumbsDownIcon",
+    "importPath": "staples-ui/dist/icons/thumbs-down",
+    "kind": "icon",
+    "source": "thumbs-up"
+  },
+  {
+    "name": "thumbs-down-selected",
+    "component": "ThumbsDownSelectedIcon",
+    "importPath": "staples-ui/dist/icons/thumbs-down-selected",
+    "kind": "icon",
+    "source": "thumbs-up-selected"
+  },
+  {
+    "name": "clockwise-thin",
+    "component": "ClockwiseThinIcon",
+    "importPath": "staples-ui/dist/icons/clockwise-thin",
+    "kind": "icon",
+    "source": "counter-clockwise-thin"
+  },
+  {
+    "name": "email-scaled",
+    "component": "EmailScaledIcon",
+    "importPath": "staples-ui/dist/icons/email-scaled",
+    "kind": "icon",
+    "source": "email"
+  },
+  {
+    "name": "more",
+    "component": "MoreIcon",
+    "importPath": "staples-ui/dist/icons/more",
+    "kind": "icon",
+    "source": "more-top"
+  },
+  {
+    "name": "scales",
+    "component": "ScalesIcon",
+    "importPath": "staples-ui/dist/icons/scales",
+    "kind": "icon",
+    "source": "compare"
+  },
+  {
+    "name": "eco-feature-gray",
+    "component": "EcoFeatureGrayIcon",
+    "importPath": "staples-ui/dist/icons/eco-feature-gray",
+    "kind": "icon",
+    "source": "eco-feature"
+  },
+  {
+    "name": "women-gray",
+    "component": "WomenGrayIcon",
+    "importPath": "staples-ui/dist/icons/women-gray",
+    "kind": "icon",
+    "source": "women"
+  },
+  {
+    "name": "veteran-gray",
+    "component": "VeteranGrayIcon",
+    "importPath": "staples-ui/dist/icons/veteran-gray",
+    "kind": "icon",
+    "source": "veteran"
+  },
+  {
+    "name": "small-biz-gray",
+    "component": "SmallBizGrayIcon",
+    "importPath": "staples-ui/dist/icons/small-biz-gray",
+    "kind": "icon",
+    "source": "small-biz"
+  },
+  {
+    "name": "minority-gray",
+    "component": "MinorityGrayIcon",
+    "importPath": "staples-ui/dist/icons/minority-gray",
+    "kind": "icon",
+    "source": "minority"
+  },
+  {
+    "name": "lgbtq-gray",
+    "component": "LgbtqGrayIcon",
+    "importPath": "staples-ui/dist/icons/lgbtq-gray",
+    "kind": "icon",
+    "source": "lgbtq"
+  },
+  {
+    "name": "eco-id-gray",
+    "component": "EcoIdGrayIcon",
+    "importPath": "staples-ui/dist/icons/eco-id-gray",
+    "kind": "icon",
+    "source": "eco-id"
+  },
+  {
+    "name": "disability-gray",
+    "component": "DisabilityGrayIcon",
+    "importPath": "staples-ui/dist/icons/disability-gray",
+    "kind": "icon",
+    "source": "disability"
+  },
+  {
+    "name": "billing",
+    "component": "BillingIcon",
+    "importPath": "staples-ui/dist/icons/billing",
+    "kind": "icon",
+    "source": "coupon-dollar"
+  },
+  {
+    "name": "clear",
+    "component": "ClearIcon",
+    "importPath": "staples-ui/dist/icons/clear",
+    "kind": "icon",
+    "source": "close"
+  },
+  {
+    "name": "bundler",
+    "component": "BundlerIcon",
+    "importPath": "staples-ui/dist/icons/bundler",
+    "kind": "icon",
+    "source": "plus"
+  },
+  {
+    "name": "question-circle",
+    "component": "QuestionCircleIcon",
+    "importPath": "staples-ui/dist/icons/question-circle",
+    "kind": "icon",
+    "source": "information-circle"
+  },
+  {
+    "name": "shield",
+    "component": "ShieldIcon",
+    "importPath": "staples-ui/dist/icons/shield",
+    "kind": "icon",
+    "source": "shield-check"
+  },
+  {
+    "name": "trash",
+    "component": "TrashIcon",
+    "importPath": "staples-ui/dist/icons/trash",
+    "kind": "icon",
+    "source": "delete"
+  },
+  {
+    "name": "conversation-chat-text",
+    "component": "ConversationChatTextIcon",
+    "importPath": "staples-ui/dist/icons/conversation-chat-text",
+    "kind": "icon",
+    "source": "contact"
+  },
+  {
+    "name": "reams-alt",
+    "component": "ReamsAltIcon",
+    "importPath": "staples-ui/dist/icons/reams-alt",
+    "kind": "icon",
+    "source": "reams"
+  },
+  {
+    "name": "sheets-alt",
+    "component": "SheetsAltIcon",
+    "importPath": "staples-ui/dist/icons/sheets-alt",
+    "kind": "icon",
+    "source": "sheets"
+  },
+  {
+    "name": "brightness-alt",
+    "component": "BrightnessAltIcon",
+    "importPath": "staples-ui/dist/icons/brightness-alt",
+    "kind": "icon",
+    "source": "brightness"
+  },
+  {
+    "name": "weight-alt",
+    "component": "WeightAltIcon",
+    "importPath": "staples-ui/dist/icons/weight-alt",
+    "kind": "icon",
+    "source": "weight"
+  },
+  {
+    "name": "tags-cash",
+    "component": "TagsCashIcon",
+    "importPath": "staples-ui/dist/icons/tags-cash",
+    "kind": "icon",
+    "source": "tag"
+  },
+  {
+    "name": "paper-alt",
+    "component": "PaperAltIcon",
+    "importPath": "staples-ui/dist/icons/paper-alt",
+    "kind": "icon",
+    "source": "paper"
+  },
+  {
+    "name": "grid-outline",
+    "component": "GridOutlineIcon",
+    "importPath": "staples-ui/dist/icons/grid-outline",
+    "kind": "icon",
+    "source": "grid"
+  },
+  {
+    "name": "caret_right",
+    "component": "CaretRightIcon",
+    "importPath": "staples-ui/dist/icons/caret_right",
+    "kind": "icon",
+    "source": "caret-right"
+  },
+  {
+    "name": "mkt-account-manager",
+    "component": "MktAccountManagerIcon",
+    "importPath": "staples-ui/dist/icons/mkt-account-manager",
+    "kind": "icon",
+    "source": "consultant"
+  },
+  {
+    "name": "mkt-bopis-1-hour",
+    "component": "MktBopis1HourIcon",
+    "importPath": "staples-ui/dist/icons/mkt-bopis-1-hour",
+    "kind": "icon",
+    "source": "clock"
+  },
+  {
+    "name": "mkt-breakroom",
+    "component": "MktBreakroomIcon",
+    "importPath": "staples-ui/dist/icons/mkt-breakroom",
+    "kind": "icon",
+    "source": "food-and-breakroom"
+  },
+  {
+    "name": "mkt-bulk",
+    "component": "MktBulkIcon",
+    "importPath": "staples-ui/dist/icons/mkt-bulk",
+    "kind": "icon",
+    "source": "pallet"
+  },
+  {
+    "name": "mkt-cash-back-rewards",
+    "component": "MktCashBackRewardsIcon",
+    "importPath": "staples-ui/dist/icons/mkt-cash-back-rewards",
+    "kind": "icon",
+    "source": "coupon-dollar"
+  },
+  {
+    "name": "mkt-chat",
+    "component": "MktChatIcon",
+    "importPath": "staples-ui/dist/icons/mkt-chat",
+    "kind": "icon",
+    "source": "live-chat"
+  },
+  {
+    "name": "mkt-complete-selection",
+    "component": "MktCompleteSelectionIcon",
+    "importPath": "staples-ui/dist/icons/mkt-complete-selection",
+    "kind": "icon",
+    "source": "check-circle"
+  },
+  {
+    "name": "mkt-ink",
+    "component": "MktInkIcon",
+    "importPath": "staples-ui/dist/icons/mkt-ink",
+    "kind": "icon",
+    "source": "ink-and-toner"
+  },
+  {
+    "name": "mkt-ink-and-toner",
+    "component": "MktInkAndTonerIcon",
+    "importPath": "staples-ui/dist/icons/mkt-ink-and-toner",
+    "kind": "icon",
+    "source": "ink-and-toner"
+  },
+  {
+    "name": "mkt-invoicing-order-requests",
+    "component": "MktInvoicingOrderRequestsIcon",
+    "importPath": "staples-ui/dist/icons/mkt-invoicing-order-requests",
+    "kind": "icon",
+    "source": "accounting-invoice-mail"
+  },
+  {
+    "name": "mkt-location",
+    "component": "MktLocationIcon",
+    "importPath": "staples-ui/dist/icons/mkt-location",
+    "kind": "icon",
+    "source": "location-outline"
+  },
+  {
+    "name": "mkt-location-2",
+    "component": "MktLocation2Icon",
+    "importPath": "staples-ui/dist/icons/mkt-location-2",
+    "kind": "icon",
+    "source": "location-outline"
+  },
+  {
+    "name": "mkt-monthly-deals",
+    "component": "MktMonthlyDealsIcon",
+    "importPath": "staples-ui/dist/icons/mkt-monthly-deals",
+    "kind": "icon",
+    "source": "calendar"
+  },
+  {
+    "name": "mkt-my-account",
+    "component": "MktMyAccountIcon",
+    "importPath": "staples-ui/dist/icons/mkt-my-account",
+    "kind": "icon",
+    "source": "account"
+  },
+  {
+    "name": "mkt-notification-alert-update",
+    "component": "MktNotificationAlertUpdateIcon",
+    "importPath": "staples-ui/dist/icons/mkt-notification-alert-update",
+    "kind": "icon",
+    "source": "notification-bell"
+  },
+  {
+    "name": "mkt-online",
+    "component": "MktOnlineIcon",
+    "importPath": "staples-ui/dist/icons/mkt-online",
+    "kind": "icon",
+    "source": "computers-and-accessories"
+  },
+  {
+    "name": "mkt-pack-and-ship",
+    "component": "MktPackAndShipIcon",
+    "importPath": "staples-ui/dist/icons/mkt-pack-and-ship",
+    "kind": "icon",
+    "source": "mail-and-ship"
+  },
+  {
+    "name": "mkt-paper",
+    "component": "MktPaperIcon",
+    "importPath": "staples-ui/dist/icons/mkt-paper",
+    "kind": "icon",
+    "source": "paper"
+  },
+  {
+    "name": "mkt-print-promo",
+    "component": "MktPrintPromoIcon",
+    "importPath": "staples-ui/dist/icons/mkt-print-promo",
+    "kind": "icon",
+    "source": "trifold"
+  },
+  {
+    "name": "mkt-productivity",
+    "component": "MktProductivityIcon",
+    "importPath": "staples-ui/dist/icons/mkt-productivity",
+    "kind": "icon",
+    "source": "approval"
+  },
+  {
+    "name": "mkt-reorder",
+    "component": "MktReorderIcon",
+    "importPath": "staples-ui/dist/icons/mkt-reorder",
+    "kind": "icon",
+    "source": "reorder"
+  },
+  {
+    "name": "mkt-savings",
+    "component": "MktSavingsIcon",
+    "importPath": "staples-ui/dist/icons/mkt-savings",
+    "kind": "icon",
+    "source": "coupon-percentage"
+  },
+  {
+    "name": "mkt-shopping-cart",
+    "component": "MktShoppingCartIcon",
+    "importPath": "staples-ui/dist/icons/mkt-shopping-cart",
+    "kind": "icon",
+    "source": "cart"
+  },
+  {
+    "name": "mkt-store-orders",
+    "component": "MktStoreOrdersIcon",
+    "importPath": "staples-ui/dist/icons/mkt-store-orders",
+    "kind": "icon",
+    "source": "order"
+  },
+  {
+    "name": "mkt-team",
+    "component": "MktTeamIcon",
+    "importPath": "staples-ui/dist/icons/mkt-team",
+    "kind": "icon",
+    "source": "shared-user"
+  },
+  {
+    "name": "mkt-technology",
+    "component": "MktTechnologyIcon",
+    "importPath": "staples-ui/dist/icons/mkt-technology",
+    "kind": "icon",
+    "source": "computers-and-accessories"
+  },
+  {
+    "name": "money-back-guarentee",
+    "component": "MoneyBackGuarenteeIcon",
+    "importPath": "staples-ui/dist/icons/money-back-guarentee",
+    "kind": "icon",
+    "source": "membership-badge"
+  },
+  {
+    "name": "account-manager",
+    "component": "AccountManagerIcon",
+    "importPath": "staples-ui/dist/icons/account-manager",
+    "kind": "icon",
+    "source": "business-products"
+  },
+  {
+    "name": "history",
+    "component": "HistoryIcon",
+    "importPath": "staples-ui/dist/icons/history",
+    "kind": "icon",
+    "source": "reorder"
+  },
+  {
+    "name": "ink-level",
+    "component": "InkLevelIcon",
+    "importPath": "staples-ui/dist/icons/ink-level",
+    "kind": "icon",
+    "source": "ink-and-toner"
+  },
+  {
+    "name": "membership",
+    "component": "MembershipIcon",
+    "importPath": "staples-ui/dist/icons/membership",
+    "kind": "icon",
+    "source": "shared-user"
+  },
+  {
+    "name": "mmx-chat",
+    "component": "MmxChatIcon",
+    "importPath": "staples-ui/dist/icons/mmx-chat",
+    "kind": "icon",
+    "source": "live-chat"
+  },
+  {
+    "name": "call-us",
+    "component": "CallUsIcon",
+    "importPath": "staples-ui/dist/icons/call-us",
+    "kind": "icon",
+    "source": "consultant"
+  },
+  {
+    "name": "move-to",
+    "component": "MoveToIcon",
+    "importPath": "staples-ui/dist/icons/move-to",
+    "kind": "icon",
+    "source": "arrow-left"
+  },
+  {
+    "name": "get-it-today",
+    "component": "GetItTodayIcon",
+    "importPath": "staples-ui/dist/icons/get-it-today",
+    "kind": "icon",
+    "source": "clock"
+  },
+  {
+    "name": "settings",
+    "component": "SettingsIcon",
+    "importPath": "staples-ui/dist/icons/settings",
+    "kind": "icon",
+    "source": "cog"
+  },
+  {
+    "name": "cog-outline",
+    "component": "CogOutlineIcon",
+    "importPath": "staples-ui/dist/icons/cog-outline",
+    "kind": "icon",
+    "source": "cog"
+  },
+  {
+    "name": "discount-bubble",
+    "component": "DiscountBubbleIcon",
+    "importPath": "staples-ui/dist/icons/discount-bubble",
+    "kind": "icon",
+    "source": "discount-square"
+  },
+  {
+    "name": "mkt-customer-service",
+    "component": "MktCustomerServiceIcon",
+    "importPath": "staples-ui/dist/icons/mkt-customer-service",
+    "kind": "icon",
+    "source": "consultant"
+  },
+  {
+    "name": "mkt-delivery",
+    "component": "MktDeliveryIcon",
+    "importPath": "staples-ui/dist/icons/mkt-delivery",
+    "kind": "icon",
+    "source": "delivery-truck"
+  },
+  {
+    "name": "mkt-furniture",
+    "component": "MktFurnitureIcon",
+    "importPath": "staples-ui/dist/icons/mkt-furniture",
+    "kind": "icon",
+    "source": "furniture"
+  },
+  {
+    "name": "navigate",
+    "component": "NavigateIcon",
+    "importPath": "staples-ui/dist/icons/navigate",
+    "kind": "icon",
+    "source": "location-outline"
+  },
+  {
+    "name": "list",
+    "component": "ListIcon",
+    "importPath": "staples-ui/dist/icons/list",
+    "kind": "icon",
+    "source": "hamburger"
+  },
+  {
+    "name": "organization",
+    "component": "OrganizationIcon",
+    "importPath": "staples-ui/dist/icons/organization",
+    "kind": "icon",
+    "source": "shared-user"
+  },
+  {
+    "name": "promotion-membership",
+    "component": "PromotionMembershipIcon",
+    "importPath": "staples-ui/dist/icons/promotion-membership",
+    "kind": "icon",
+    "source": "membership-badge"
+  },
+  {
+    "name": "speedy-email",
+    "component": "SpeedyEmailIcon",
+    "importPath": "staples-ui/dist/icons/speedy-email",
+    "kind": "icon",
+    "source": "email"
+  },
+  {
+    "name": "sun",
+    "component": "SunIcon",
+    "importPath": "staples-ui/dist/icons/sun",
+    "kind": "icon",
+    "source": "brightness"
+  },
+  {
+    "name": "union",
+    "component": "UnionIcon",
+    "importPath": "staples-ui/dist/icons/union",
+    "kind": "icon",
+    "source": "delivery-frequency"
+  },
+  {
+    "name": "update-cart",
+    "component": "UpdateCartIcon",
+    "importPath": "staples-ui/dist/icons/update-cart",
+    "kind": "icon",
+    "source": "cart"
+  },
+  {
+    "name": "delivery-truck",
+    "component": "DeliveryTruckIcon",
+    "importPath": "staples-ui/dist/icons/delivery-truck",
+    "kind": "icon",
+    "source": "delivery-truck"
+  },
+  {
+    "name": "delivery-vehicle",
+    "component": "DeliveryVehicleIcon",
+    "importPath": "staples-ui/dist/icons/delivery-vehicle",
+    "kind": "icon",
+    "source": "delivery-vehicle"
+  },
+  {
+    "name": "saved-printer",
+    "component": "SavedPrinterIcon",
+    "importPath": "staples-ui/dist/icons/saved-printer",
+    "kind": "icon",
+    "source": "saved-printer"
+  },
+  {
+    "name": "saved-printer-white",
+    "component": "SavedPrinterWhiteIcon",
+    "importPath": "staples-ui/dist/icons/saved-printer-white",
+    "kind": "icon",
+    "source": "saved-printer-white"
+  },
+  {
+    "name": "added-printer",
+    "component": "AddedPrinterIcon",
+    "importPath": "staples-ui/dist/icons/added-printer",
+    "kind": "icon",
+    "source": "added-printer"
+  },
+  {
+    "name": "added-printer-white",
+    "component": "AddedPrinterWhiteIcon",
+    "importPath": "staples-ui/dist/icons/added-printer-white",
+    "kind": "icon",
+    "source": "added-printer-white"
+  },
+  {
+    "name": "ars",
+    "component": "ArsIcon",
+    "importPath": "staples-ui/dist/icons/ars",
+    "kind": "icon",
+    "source": "ars"
+  },
+  {
+    "name": "ars-gray",
+    "component": "ArsGrayIcon",
+    "importPath": "staples-ui/dist/icons/ars-gray",
+    "kind": "icon",
+    "source": "ars-gray"
+  },
+  {
+    "name": "added-to-list-color",
+    "component": "AddedToListColorIcon",
+    "importPath": "staples-ui/dist/icons/added-to-list-color",
+    "kind": "icon",
+    "source": "added-to-list-color"
+  },
+  {
+    "name": "positive-check",
+    "component": "PositiveCheckIcon",
+    "importPath": "staples-ui/dist/icons/positive-check",
+    "kind": "icon",
+    "source": "positive-check"
+  },
+  {
+    "name": "number",
+    "component": "NumberIcon",
+    "importPath": "staples-ui/dist/icons/number",
+    "kind": "icon",
+    "source": "number"
+  },
+  {
+    "name": "staple",
+    "component": "StapleLogo",
+    "importPath": "staples-ui/dist/icons/logos/staple",
+    "kind": "logo",
+    "source": "staple"
+  },
+  {
+    "name": "apple-pay",
+    "component": "ApplePayLogo",
+    "importPath": "staples-ui/dist/icons/logos/apple-pay",
+    "kind": "logo",
+    "source": "apple-pay"
+  },
+  {
+    "name": "staples-logo",
+    "component": "StaplesLogoLogo",
+    "importPath": "staples-ui/dist/icons/logos/staples-logo",
+    "kind": "logo",
+    "source": "staples-logo"
+  },
+  {
+    "name": "header-desktop-sa-logo",
+    "component": "HeaderDesktopSaLogoLogo",
+    "importPath": "staples-ui/dist/icons/logos/header-desktop-sa-logo",
+    "kind": "logo",
+    "source": "header-desktop-sa-logo"
+  },
+  {
+    "name": "staples-business-advantage-logo",
+    "component": "StaplesBusinessAdvantageLogoLogo",
+    "importPath": "staples-ui/dist/icons/logos/staples-business-advantage-logo",
+    "kind": "logo",
+    "source": "staples-business-advantage-logo"
+  },
+  {
+    "name": "easy-rewards",
+    "component": "EasyRewardsLogo",
+    "importPath": "staples-ui/dist/icons/logos/easy-rewards",
+    "kind": "logo",
+    "source": "easy-rewards"
+  },
+  {
+    "name": "easy-rewards-card",
+    "component": "EasyRewardsCardLogo",
+    "importPath": "staples-ui/dist/icons/logos/easy-rewards-card",
+    "kind": "logo",
+    "source": "easy-rewards-card"
+  },
+  {
+    "name": "paypal",
+    "component": "PaypalLogo",
+    "importPath": "staples-ui/dist/icons/logos/paypal",
+    "kind": "logo",
+    "source": "paypal"
+  },
+  {
+    "name": "easy-rewards-logo",
+    "component": "EasyRewardsLogoLogo",
+    "importPath": "staples-ui/dist/icons/logos/easy-rewards-logo",
+    "kind": "logo",
+    "source": "easy-rewards-logo"
+  },
+  {
+    "name": "illustrated-truck",
+    "component": "IllustratedTruckLogo",
+    "importPath": "staples-ui/dist/icons/logos/illustrated-truck",
+    "kind": "logo",
+    "source": "illustrated-truck"
+  },
+  {
+    "name": "illustrated-store",
+    "component": "IllustratedStoreLogo",
+    "importPath": "staples-ui/dist/icons/logos/illustrated-store",
+    "kind": "logo",
+    "source": "illustrated-store"
+  },
+  {
+    "name": "reward-points",
+    "component": "RewardPointsLogo",
+    "importPath": "staples-ui/dist/icons/logos/reward-points",
+    "kind": "logo",
+    "source": "reward-points"
+  },
+  {
+    "name": "points-celebration",
+    "component": "PointsCelebrationLogo",
+    "importPath": "staples-ui/dist/icons/logos/points-celebration",
+    "kind": "logo",
+    "source": "points-celebration"
+  },
+  {
+    "name": "shopping-rewards",
+    "component": "ShoppingRewardsLogo",
+    "importPath": "staples-ui/dist/icons/logos/shopping-rewards",
+    "kind": "logo",
+    "source": "shopping-rewards"
+  },
+  {
+    "name": "sa-logo",
+    "component": "SaLogoLogo",
+    "importPath": "staples-ui/dist/icons/logos/sa-logo",
+    "kind": "logo",
+    "source": "sa-logo"
+  },
+  {
+    "name": "klarna",
+    "component": "KlarnaLogo",
+    "importPath": "staples-ui/dist/icons/logos/klarna",
+    "kind": "logo",
+    "source": "klarna"
+  },
+  {
+    "name": "staples-easy-rewards",
+    "component": "StaplesEasyRewardsLogo",
+    "importPath": "staples-ui/dist/icons/logos/staples-easy-rewards",
+    "kind": "logo",
+    "source": "staples-easy-rewards"
+  },
+  {
+    "name": "staples-easy-rewards-plus",
+    "component": "StaplesEasyRewardsPlusLogo",
+    "importPath": "staples-ui/dist/icons/logos/staples-easy-rewards-plus",
+    "kind": "logo",
+    "source": "staples-easy-rewards-plus"
+  },
+  {
+    "name": "easy-rewards-plus-stacked",
+    "component": "EasyRewardsPlusStackedLogo",
+    "importPath": "staples-ui/dist/icons/logos/easy-rewards-plus-stacked",
+    "kind": "logo",
+    "source": "easy-rewards-plus-stacked"
+  },
+  {
+    "name": "easy-rewards-plus",
+    "component": "EasyRewardsPlusLogo",
+    "importPath": "staples-ui/dist/icons/logos/easy-rewards-plus",
+    "kind": "logo",
+    "source": "easy-rewards-plus"
+  }
+]

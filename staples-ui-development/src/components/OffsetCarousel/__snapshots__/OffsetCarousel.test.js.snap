@@ -1,0 +1,205 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`OffsetCarousel Rendering and Snapshots renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-cPiKLX srqnk"
+  data-sui={true}
+  id="test-carousel"
+  onMouseEnter={[Function]}
+  onMouseLeave={[Function]}
+  onMouseMove={[Function]}
+  size="lg"
+  style={Object {}}
+>
+  <div
+    aria-atomic="true"
+    aria-live="polite"
+    id="test-carousel-status"
+    style={
+      Object {
+        "border": 0,
+        "clip": "rect(0, 0, 0, 0)",
+        "height": 1,
+        "margin": -1,
+        "overflow": "hidden",
+        "padding": 0,
+        "position": "absolute",
+        "whiteSpace": "nowrap",
+        "width": 1,
+      }
+    }
+  >
+    Page 
+    1
+     of 
+    1
+  </div>
+  <div
+    aria-describedby="test-carousel-status"
+    aria-label="slider"
+    aria-roledescription="slider"
+    className="sc-dLMFU fopaWT"
+    role="region"
+    tabIndex={-1}
+  >
+    <button
+      aria-controls="test-carousel-list"
+      aria-disabled={true}
+      aria-label="Previous page of slider"
+      disabled={true}
+      id="test-carousel-sr-prev"
+      onBlur={[Function]}
+      onClick={[Function]}
+      onFocus={[Function]}
+      style={
+        Object {
+          "border": 0,
+          "clip": "rect(0, 0, 0, 0)",
+          "height": 1,
+          "margin": -1,
+          "overflow": "hidden",
+          "padding": 0,
+          "position": "absolute",
+          "whiteSpace": "nowrap",
+          "width": 1,
+        }
+      }
+      tabIndex={-1}
+      type="button"
+    />
+    <div
+      aria-label="slider"
+      className="sc-eDPEul iPFtmg"
+      id="test-carousel-viewport"
+      onMouseDown={[Function]}
+      onMouseEnter={[Function]}
+      onMouseLeave={[Function]}
+      onMouseMove={[Function]}
+      onPointerCancel={[Function]}
+      onPointerDown={[Function]}
+      onPointerMove={[Function]}
+      onPointerUp={[Function]}
+      role="group"
+    >
+      <div
+        aria-label="slider - 5 items total"
+        className="sc-eldPxv bJTzGw"
+        data-gliding="false"
+        data-movepx={0}
+        data-scrubbing="false"
+        id="test-carousel-list"
+        onTransitionEnd={[Function]}
+        role="list"
+        style={
+          Object {
+            "left": "0px",
+            "transform": "none",
+            "transition": "left 250ms ease",
+          }
+        }
+      >
+        <div
+          aria-hidden={true}
+          aria-label="Item 1 of 5"
+          aria-posinset={1}
+          aria-setsize={5}
+          className="sc-fPXMVe jyqqPM"
+          id="offset-carousel-item-0"
+          inert=""
+          role="listitem"
+          tabIndex={-1}
+        >
+          <div>
+            cat
+          </div>
+        </div>
+        <div
+          aria-hidden={true}
+          aria-label="Item 2 of 5"
+          aria-posinset={2}
+          aria-setsize={5}
+          className="sc-fPXMVe jyqqPM"
+          id="offset-carousel-item-1"
+          inert=""
+          role="listitem"
+          tabIndex={-1}
+        >
+          <div>
+            dog
+          </div>
+        </div>
+        <div
+          aria-hidden={true}
+          aria-label="Item 3 of 5"
+          aria-posinset={3}
+          aria-setsize={5}
+          className="sc-fPXMVe jyqqPM"
+          id="offset-carousel-item-2"
+          inert=""
+          role="listitem"
+          tabIndex={-1}
+        >
+          <div>
+            mouse
+          </div>
+        </div>
+        <div
+          aria-hidden={true}
+          aria-label="Item 4 of 5"
+          aria-posinset={4}
+          aria-setsize={5}
+          className="sc-fPXMVe jyqqPM"
+          id="offset-carousel-item-3"
+          inert=""
+          role="listitem"
+          tabIndex={-1}
+        >
+          <div>
+            deer
+          </div>
+        </div>
+        <div
+          aria-hidden={true}
+          aria-label="Item 5 of 5"
+          aria-posinset={5}
+          aria-setsize={5}
+          className="sc-fPXMVe jyqqPM"
+          id="offset-carousel-item-4"
+          inert=""
+          role="listitem"
+          tabIndex={-1}
+        >
+          <div>
+            bird
+          </div>
+        </div>
+      </div>
+    </div>
+    <button
+      aria-controls="test-carousel-list"
+      aria-disabled={true}
+      aria-label="Next page of slider"
+      disabled={true}
+      id="test-carousel-sr-next"
+      onBlur={[Function]}
+      onClick={[Function]}
+      onFocus={[Function]}
+      style={
+        Object {
+          "border": 0,
+          "clip": "rect(0, 0, 0, 0)",
+          "height": 1,
+          "margin": -1,
+          "overflow": "hidden",
+          "padding": 0,
+          "position": "absolute",
+          "whiteSpace": "nowrap",
+          "width": 1,
+        }
+      }
+      tabIndex={-1}
+      type="button"
+    />
+  </div>
+</div>
+`;

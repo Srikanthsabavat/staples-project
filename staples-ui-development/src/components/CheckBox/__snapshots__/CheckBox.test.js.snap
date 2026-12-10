@@ -1,0 +1,67 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CheckBox renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-jlZhew blbpGJ"
+  data-sui={true}
+>
+  <input
+    className="sc-cwHptR imhTfs"
+    name="checkbox"
+    type="hidden"
+    value={false}
+  />
+  <div
+    aria-checked={false}
+    aria-label=""
+    className="sc-jEACwC bGWlnE custom-checkbox"
+    disabled={false}
+    id={null}
+    onBlur={[Function]}
+    onClick={[Function]}
+    onKeyDown={[Function]}
+    role="checkbox"
+    tabIndex={0}
+  >
+    <div
+      className="sc-cPiKLX dMHTqL"
+    >
+      <div
+        className="sc-eDPEul fUsJRi"
+      >
+        <span
+          className="sc-fPXMVe cXGUJK"
+          disabled={false}
+        >
+          <svg
+            aria-hidden={true}
+            className="sc-eqUAAy bdwZHO"
+            color="dark_gray"
+            data-sui={true}
+            focusable={false}
+            height="16px"
+            size={16}
+            style={null}
+            viewBox="0 0 16 16"
+            width="16px"
+          >
+            <g
+              fillRule="evenodd"
+            >
+              <path
+                d="M12.99 0A3.003 3.003 0 0 1 16 3.01v9.98A3.003 3.003 0 0 1 12.99 16H3.01A3.003 3.003 0 0 1 0 12.99V3.01A3.003 3.003 0 0 1 3.01 0zm0 1H3.01a2 2 0 0 0-2.005 1.859L1 3.009v9.982c0 1.065.816 1.927 1.859 2.004l.15.005h9.982a2 2 0 0 0 2.004-1.859l.005-.15V3.009a2 2 0 0 0-1.859-2.004z"
+                fill="inherit"
+              />
+            </g>
+          </svg>
+        </span>
+      </div>
+    </div>
+    <div
+      className="sc-dLMFU izBuZD"
+      disabled={false}
+      size="lg"
+    />
+  </div>
+</div>
+`;

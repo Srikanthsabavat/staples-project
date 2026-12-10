@@ -1,0 +1,21 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Modal Modal with full screen expected, matching snapshot 1`] = `
+<div
+  aria-label="Modal"
+  className="sc-jEACwC bChoHA"
+  data-sui={true}
+  onClick={[Function]}
+  onKeyUp={[Function]}
+>
+  <div
+    className="sc-cPiKLX gXkZya"
+    id=""
+    role="dialog"
+  >
+    <span>
+      Lorem ipsum dolor sit amet, eu duo repudiare definiebas. Eam ad purto dolor omittam, vel ne tantas phaedrum, nec fuisset iracundia cu. Sint percipit ius ea, id eum laoreet partiendo accusamus. Eos ea quod vituperata, ne his modo mollis periculis. Aliquid philosophia vis at, eos quando eligendi ex. Mea duis volumus ei, reque minim vis at.
+    </span>
+  </div>
+</div>
+`;

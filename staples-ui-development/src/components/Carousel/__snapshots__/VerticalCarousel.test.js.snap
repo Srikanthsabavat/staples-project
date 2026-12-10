@@ -1,0 +1,614 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`VerticalCarousel renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-cwHptR cXMDsm"
+  data-sui={true}
+>
+  <div
+    className="sc-jEACwC fqIDDy"
+    data-testid="vertical-carousel-track-container"
+    onTouchMove={[Function]}
+    onTouchStart={[Function]}
+    onWheel={[Function]}
+  >
+    <div
+      aria-label="Thumbnail carousel"
+      className="sc-cPiKLX fvWJNg"
+      role="group"
+    >
+      <div
+        aria-label="View product image"
+        aria-pressed={true}
+        className="sc-dLMFU htobqN"
+        data-testid="vertical-carousel-thumb-0"
+        id="thumb0"
+        onClick={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseOver={[Function]}
+        role="button"
+        tabIndex="0"
+      >
+        <div
+          aria-hidden="true"
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "height": 70,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "width": 70,
+            }
+          }
+        >
+          <img
+            alt="alt 0"
+            aria-hidden="true"
+            src="https://www.staples-3p.com/s7/is/image/Staples/sp71196477_sc7?wid=70&hei=70"
+            style={
+              Object {
+                "height": 70,
+                "width": 70,
+              }
+            }
+            title="title 0"
+          />
+        </div>
+      </div>
+      <div
+        aria-label="View product image"
+        aria-pressed={false}
+        className="sc-dLMFU bAWvRq"
+        data-testid="vertical-carousel-thumb-1"
+        id="thumb1"
+        onClick={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseOver={[Function]}
+        role="button"
+        tabIndex="0"
+      >
+        <div
+          aria-hidden="true"
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "height": 70,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "width": 70,
+            }
+          }
+        >
+          <img
+            alt="alt 1"
+            aria-hidden="true"
+            src="https://www.staples-3p.com/s7/is/image/Staples/sp71196476_sc7?wid=70&hei=70"
+            style={
+              Object {
+                "height": 70,
+                "width": 70,
+              }
+            }
+            title="title 1"
+          />
+        </div>
+        <div
+          aria-hidden="true"
+          className="sc-fPXMVe eNUOZa"
+        >
+          <div
+            className="sc-eDPEul jloggA"
+          />
+          <div
+            className="sc-eldPxv ghKGCo"
+          >
+            <svg
+              aria-hidden={true}
+              className="sc-eqUAAy bWojqF"
+              color="color_white"
+              data-sui={true}
+              focusable={false}
+              height="28px"
+              size={28}
+              style={null}
+              viewBox="0 0 40 40"
+              width="28px"
+            >
+              <g
+                fillRule="evenodd"
+              >
+                <path
+                  d="M38.804 17.68 11.463.272C10.392-.367 9.092.157 8.56 1.442a3.036 3.036 0 0 0-.226 1.153v34.813c.001 1.434.972 2.594 2.167 2.592.333 0 .663-.093.962-.272l27.341-17.406c1.069-.642 1.502-2.2.967-3.482-.21-.502-.548-.909-.967-1.16Z"
+                  fill="inherit"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div
+        aria-label="View product image"
+        aria-pressed={false}
+        className="sc-dLMFU bAWvRq"
+        data-testid="vertical-carousel-thumb-2"
+        id="thumb2"
+        onClick={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseOver={[Function]}
+        role="button"
+        tabIndex="0"
+      >
+        <div
+          aria-hidden="true"
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "height": 70,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "width": 70,
+            }
+          }
+        >
+          <img
+            alt="alt 2"
+            aria-hidden="true"
+            src="https://www.staples-3p.com/s7/is/image/Staples/sp71196475_sc7?wid=70&hei=70"
+            style={
+              Object {
+                "height": 70,
+                "width": 70,
+              }
+            }
+            title="title 2"
+          />
+        </div>
+      </div>
+      <div
+        aria-label="View product image"
+        aria-pressed={false}
+        className="sc-dLMFU bAWvRq"
+        data-testid="vertical-carousel-thumb-3"
+        id="thumb3"
+        onClick={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseOver={[Function]}
+        role="button"
+        tabIndex="0"
+      >
+        <div
+          aria-hidden="true"
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "height": 70,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "width": 70,
+            }
+          }
+        >
+          <img
+            alt="alt 3"
+            aria-hidden="true"
+            src="https://www.staples-3p.com/s7/is/image/Staples/sp71196474_sc7?wid=70&hei=70"
+            style={
+              Object {
+                "height": 70,
+                "width": 70,
+              }
+            }
+            title="title 3"
+          />
+        </div>
+      </div>
+      <div
+        aria-label="View product image"
+        aria-pressed={false}
+        className="sc-dLMFU bAWvRq"
+        data-testid="vertical-carousel-thumb-4"
+        id="thumb4"
+        onClick={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseOver={[Function]}
+        role="button"
+        tabIndex="0"
+      >
+        <div
+          aria-hidden="true"
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "height": 70,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "width": 70,
+            }
+          }
+        >
+          <img
+            alt="alt 4"
+            aria-hidden="true"
+            src="https://www.staples-3p.com/s7/is/image/Staples/sp71196473_sc7?wid=70&hei=70"
+            style={
+              Object {
+                "height": 70,
+                "width": 70,
+              }
+            }
+            title="title 4"
+          />
+        </div>
+      </div>
+      <div
+        aria-label="View product image"
+        aria-pressed={false}
+        className="sc-dLMFU bAWvRq"
+        data-testid="vertical-carousel-thumb-5"
+        id="thumb5"
+        onClick={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseOver={[Function]}
+        role="button"
+        tabIndex="0"
+      >
+        <div
+          aria-hidden="true"
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "height": 70,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "width": 70,
+            }
+          }
+        >
+          <img
+            alt="alt 5"
+            aria-hidden="true"
+            src="https://www.staples-3p.com/s7/is/image/Staples/sp71196481_sc7?wid=70&hei=70"
+            style={
+              Object {
+                "height": 70,
+                "width": 70,
+              }
+            }
+            title="title 5"
+          />
+        </div>
+      </div>
+      <div
+        aria-label="View product image"
+        aria-pressed={false}
+        className="sc-dLMFU bAWvRq"
+        data-testid="vertical-carousel-thumb-6"
+        id="thumb6"
+        onClick={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseOver={[Function]}
+        role="button"
+        tabIndex="0"
+      >
+        <div
+          aria-hidden="true"
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "height": 70,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "width": 70,
+            }
+          }
+        >
+          <img
+            alt="alt 6"
+            aria-hidden="true"
+            src="https://www.staples-3p.com/s7/is/image/Staples/sp71196479_sc7?wid=70&hei=70"
+            style={
+              Object {
+                "height": 70,
+                "width": 70,
+              }
+            }
+            title="title 6"
+          />
+        </div>
+      </div>
+      <div
+        aria-label="View product image"
+        aria-pressed={false}
+        className="sc-dLMFU bAWvRq"
+        data-testid="vertical-carousel-thumb-7"
+        id="thumb7"
+        onClick={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseOver={[Function]}
+        role="button"
+        tabIndex="0"
+      >
+        <div
+          aria-hidden="true"
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "height": 70,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "width": 70,
+            }
+          }
+        >
+          <img
+            alt="alt 7"
+            aria-hidden="true"
+            src="https://www.staples-3p.com/s7/is/image/Staples/sp71196478_sc7?wid=70&hei=70"
+            style={
+              Object {
+                "height": 70,
+                "width": 70,
+              }
+            }
+            title="title 7"
+          />
+        </div>
+      </div>
+      <div
+        aria-label="View product image"
+        aria-pressed={false}
+        className="sc-dLMFU bAWvRq"
+        data-testid="vertical-carousel-thumb-8"
+        id="thumb8"
+        onClick={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseOver={[Function]}
+        role="button"
+        tabIndex="0"
+      >
+        <div
+          aria-hidden="true"
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "height": 70,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "width": 70,
+            }
+          }
+        >
+          <img
+            alt="alt 8"
+            aria-hidden="true"
+            src="https://www.staples-3p.com/s7/is/image/Staples/sp71196482_sc7?wid=70&hei=70"
+            style={
+              Object {
+                "height": 70,
+                "width": 70,
+              }
+            }
+            title="title 8"
+          />
+        </div>
+      </div>
+      <div
+        aria-label="View product image"
+        aria-pressed={false}
+        className="sc-dLMFU bAWvRq"
+        data-testid="vertical-carousel-thumb-9"
+        id="thumb9"
+        onClick={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseOver={[Function]}
+        role="button"
+        tabIndex="0"
+      >
+        <div
+          aria-hidden="true"
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "height": 70,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "width": 70,
+            }
+          }
+        >
+          <img
+            alt="alt 9"
+            aria-hidden="true"
+            src="https://www.staples-3p.com/s7/is/image/Staples/sp71196477_sc7?wid=70&hei=70"
+            style={
+              Object {
+                "height": 70,
+                "width": 70,
+              }
+            }
+            title="title 9"
+          />
+        </div>
+      </div>
+      <div
+        aria-label="View product image"
+        aria-pressed={false}
+        className="sc-dLMFU bAWvRq"
+        data-testid="vertical-carousel-thumb-10"
+        id="thumb10"
+        onClick={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseOver={[Function]}
+        role="button"
+        tabIndex="0"
+      >
+        <div
+          aria-hidden="true"
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "height": 70,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "width": 70,
+            }
+          }
+        >
+          <img
+            alt="alt 10"
+            aria-hidden="true"
+            src="https://www.staples-3p.com/s7/is/image/Staples/sp71196476_sc7?wid=70&hei=70"
+            style={
+              Object {
+                "height": 70,
+                "width": 70,
+              }
+            }
+            title="title 10"
+          />
+        </div>
+      </div>
+      <div
+        aria-label="View product image"
+        aria-pressed={false}
+        className="sc-dLMFU bAWvRq"
+        data-testid="vertical-carousel-thumb-11"
+        id="thumb11"
+        onClick={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseOver={[Function]}
+        role="button"
+        tabIndex="0"
+      >
+        <div
+          aria-hidden="true"
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "height": 70,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "width": 70,
+            }
+          }
+        >
+          <img
+            alt="alt 11"
+            aria-hidden="true"
+            src="https://www.staples-3p.com/s7/is/image/Staples/sp71196475_sc7?wid=70&hei=70"
+            style={
+              Object {
+                "height": 70,
+                "width": 70,
+              }
+            }
+            title="title 11"
+          />
+        </div>
+      </div>
+      <div
+        aria-label="View product image"
+        aria-pressed={false}
+        className="sc-dLMFU bAWvRq"
+        data-testid="vertical-carousel-thumb-12"
+        id="thumb12"
+        onClick={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onMouseOver={[Function]}
+        role="button"
+        tabIndex="0"
+      >
+        <div
+          aria-hidden="true"
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "height": 70,
+              "justifyContent": "center",
+              "overflow": "hidden",
+              "width": 70,
+            }
+          }
+        >
+          <img
+            alt="alt 12"
+            aria-hidden="true"
+            src="https://www.staples-3p.com/s7/is/image/Staples/sp71196474_sc7?wid=70&hei=70"
+            style={
+              Object {
+                "height": 70,
+                "width": 70,
+              }
+            }
+            title="title 12"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+  <div
+    aria-label="Next button"
+    className="sc-jlZhew kbLaqt"
+    data-sui={true}
+    direction="bottom"
+    id="Next-Button"
+    onClick={[Function]}
+    onKeyDown={[Function]}
+    role="button"
+    size="md"
+    tabIndex="0"
+  >
+    <svg
+      aria-hidden={true}
+      className="sc-eqUAAy ijzdHY"
+      color="medium_gray"
+      data-sui={true}
+      focusable={false}
+      height="16px"
+      size={16}
+      style={
+        Object {
+          "transform": "rotate(90deg)",
+        }
+      }
+      viewBox="0 0 40 40"
+      width="16px"
+    >
+      <g
+        fillRule="evenodd"
+      >
+        <path
+          d="M13.75 40a2.25 2.25 0 0 1-1.591-3.841L28.318 20 12.159 3.841A2.25 2.25 0 1 1 15.341.659l16.938 16.938c.71.71 1.087 1.665 1.034 2.619a3.25 3.25 0 0 1-1.097 2.249L15.341 39.341A2.24 2.24 0 0 1 13.75 40m15.347-19.222"
+          fill="inherit"
+        />
+      </g>
+    </svg>
+  </div>
+</div>
+`;

@@ -1,0 +1,12 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Template renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-aXZVg jeOpAB"
+  data-sui={true}
+  id=""
+  onClick={[Function]}
+>
+  template text content
+</div>
+`;

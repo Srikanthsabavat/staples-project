@@ -1,0 +1,18 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CustomBadge renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-aXZVg elbQNR"
+  color="red"
+  data-sui={true}
+  id="Badge"
+  size="lg"
+  style={
+    Object {
+      "lineHeight": "20px",
+    }
+  }
+>
+  Badges
+</div>
+`;

@@ -1,0 +1,66 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TextArea renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-jEACwC bfJfkb"
+  data-sui={true}
+  id={null}
+>
+  <label
+    className="sc-fPXMVe hCtnhk"
+    disabled={false}
+    htmlFor="Notes"
+  >
+    Notes
+  </label>
+  <textarea
+    className="sc-eldPxv kIMDrz"
+    cols={180}
+    disabled={false}
+    height={68}
+    id="Notes"
+    maxLength={null}
+    onBlur={[Function]}
+    onChange={[Function]}
+    placeholder="Hint text"
+    style={
+      Object {
+        "height": "68px",
+      }
+    }
+    value=""
+  />
+  <div
+    className="sc-dLMFU dKCRZt"
+  >
+    <button
+      aria-label="Clear text area value"
+      className="sc-eDPEul gsLSFi"
+      onClick={[Function]}
+      type="button"
+    >
+      <svg
+        aria-hidden={true}
+        className="sc-eqUAAy dvieBH"
+        color="color_icon_subtle"
+        data-sui={true}
+        focusable={false}
+        height="16px"
+        size={16}
+        style={null}
+        viewBox="0 0 40 40"
+        width="16px"
+      >
+        <g
+          fillRule="evenodd"
+        >
+          <path
+            d="M6.616 6.616a1.25 1.25 0 0 1 1.768 0L20 18.233 31.616 6.616a1.25 1.25 0 0 1 1.666-.091l.102.091a1.25 1.25 0 0 1 0 1.768L21.767 20l11.617 11.616a1.25 1.25 0 0 1 .091 1.666l-.091.102a1.25 1.25 0 0 1-1.768 0L20 21.767 8.384 33.384a1.25 1.25 0 0 1-1.666.091l-.102-.091a1.25 1.25 0 0 1 0-1.768L18.233 20 6.616 8.384a1.25 1.25 0 0 1-.091-1.666Z"
+            fill="inherit"
+          />
+        </g>
+      </svg>
+    </button>
+  </div>
+</div>
+`;

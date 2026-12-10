@@ -1,0 +1,197 @@
+@import 'node_modules/staples-ui/dist/styles/staplesui.scss';
+
+.anchorlink{
+    color: #0068df;
+    text-decoration: none;
+}
+.caretRight{
+    position: relative;
+    left: 5px;
+}
+.workwinsSection{
+    margin-top:30px;
+ 
+    @include breakpoint(sm){
+        margin-top: 10px;
+    }
+    .title{
+        @include font(motiva_medium);
+        font-size:20px;
+        line-height:20px;
+        height:63px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        margin: 0;
+        background-color: $premium;
+        color: $white;
+
+        @include breakpoint(sm){
+            font-size: 15px;
+        }
+
+
+        .totalSpend{
+            @include font(motiva_medium);
+            font-size:15px;
+            line-height:20px;
+            margin-top:5px;
+            
+        }
+        sup{
+            font-size: 10px;
+            top: -5px;
+        }
+    }
+    .workwinMeainsec{
+        padding:20px;
+        flex-wrap:wrap;
+        display:flex;
+        .wwData {
+            border-bottom:1px solid #d1d1d1;
+            display:flex;
+            flex:0 1 50%;
+            padding:20px 0 20px 0px;
+            .wwTxt a:focus{
+                outline: 1px solid #4D90FE;
+            }
+            .wwTxt{
+                @include font(motiva_light);
+                font-size:15px;
+                line-height:20px;
+                flex:0 1 50%;
+                align-self: center;
+                .registermorelink{
+                    @include font(motiva_medium);
+                }
+                &.wwsavtxt{
+                    font-size:18px;
+                    line-height:22px;
+                    @include breakpoint(sm){
+                        margin-right: 20px;
+                    }
+                    sup{
+                        font-size:12px;
+                    }
+                }
+                @include breakpoint(sm){
+                    margin-right: 20px;
+                }
+            }
+            .wwValue{
+                @include font(motiva_medium);
+                font-size:21px;
+                line-height:21px;
+                flex:0 1 50%;
+                align-self: center;
+
+                &.wwsavValue{
+                    font-size:23px;
+                    line-height:30px;
+                }
+            }
+
+            &.wwData:last-child
+             {  border-bottom:none;}
+            &.wwData:nth-last-child(2){
+                border-bottom:none;
+            }
+        }
+        .wwnotUsed{
+            border-top:1px solid #d1d1d1;
+            flex:0 1 100%;
+            padding:20px 0px 20px 0px;
+            justify-content: center;
+            display:flex;
+            .wwnotUsedTxt{
+                font-size:21px;
+                line-height:21px;
+                align-self: center;
+                @include font(motiva_bold);
+                display: inline-block;
+
+            }
+            .wwnotUsedLink a:focus{
+                outline: 1px solid #4D90FE;
+            }
+            .wwnotUsedLink{
+                @include font(motiva_light);
+                font-size:15px;
+                line-height:15px;
+                display: inline-block;
+                align-self: center;
+                margin-left:20px;
+            }
+        }
+        &.wwnotEnrolled{
+            width:100%;
+            justify-content: space-evenly;
+            .wwdesc{
+                @include font(motiva_light);
+                margin-right:5px;
+                font-size:15px;
+                margin-top:30px;
+                margin-bottom:30px;
+                display:inline-block;
+            }
+            .midWorkwins{
+                display: flex;
+            }
+            .wwlink a:focus{
+                outline: 1px solid #4D90FE;
+            }
+            .wwlink{
+                margin-top: 30px;
+                a{
+                @include font(motiva_italic);
+                font-size:15px;
+                color: #0068df;}
+                display:inline-block;
+            }
+            .wwimgCont{
+                display:block;
+                width: 100%;
+                img{
+                    width: 100%;
+                }
+                
+            }
+        }
+    }
+
+}
+
+
+.pppSec{
+    margin:40px 0px 40px 0px;
+    .pppTetxt{
+        @include font(motiva_light);
+        font-size:20px;
+        line-height:20px;
+
+        sup{
+            @include font(motiva_italic); 
+        }
+    }
+    .pppDesc{
+            @include font(motiva_italic);
+            font-size:15px;
+            margin-top:10px;
+        }
+        .ppplink{
+            display: none;
+            @include font(motiva_italic);
+            margin-left:5px;
+            font-size:15px;
+            color: #0068df;
+           
+    }
+   
+    .img{
+        margin-top:40px;
+        display:inline-block;
+        img{
+        width:100%;}
+    }
+}

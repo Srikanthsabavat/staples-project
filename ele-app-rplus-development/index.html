@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<!--%{INITIALIZE}-->
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta http-equiv="Cache-control" content="public">
+  <link rel="preconnect" href="https://assets.adobedtm.com" />
+  <link rel="preconnect" href="//assets.staples-static.com" />
+  <!--%{META_TAGS}-->
+  <!--#include virtual="/sbd/electrode-common/newrelic/browserjs/nrSnippet.html" -->
+  <!--%{PAGE_TITLE}-->
+  <!-- sets window.ECUF_SESSION_ID from ECUF_SESSION_ID cookie value (set by the server side in express-server) -->
+  <script>
+    var _slicedToArray = function (r, t) { if (Array.isArray(r)) return r; if (Symbol.iterator in Object(r)) return function (r, t) { var e = [], o = !0, n = !1, i = void 0; try { for (var a, c = r[Symbol.iterator](); !(o = (a = c.next()).done) && (e.push(a.value), !t || e.length !== t); o = !0); } catch (r) { n = !0, i = r } finally { try { !o && c.return && c.return() } finally { if (n) throw i } } return e }(r, t); throw new TypeError("Invalid attempt to destructure non-iterable instance") }; function getCookie(r) { var i = {}; return document.cookie.split(";").forEach(function (r) { var t = r.split("="), e = _slicedToArray(t, 2), o = e[0], n = e[1]; i[o.trim()] = n }), i[r] } var ECUF_SESSION_ID = getCookie("ECUF_SESSION_ID"); window.ECUF_SESSION_ID = ECUF_SESSION_ID, getCookie("ECUF_CONSOLE_ENABLED") && (window.ecuf = { consoleEnabled: !0 });
+  </script>
+  <script> /*IE 11 polyfill*/
+    /MSIE \d|Trident.*rv:/.test(navigator.userAgent) && (String.prototype.padEnd = String.prototype.padEnd ? String.prototype.padEnd : function (t, r) { if ((t = Math.floor(t) || 0) < this.length) return String(this); r = r ? String(r) : " "; for (var n = "", e = t - this.length, o = 0; n.length < e;)r[o] || (o = 0), n += r[o], o++; return String(this).slice(0) + n }, "undefined" != typeof module && module.exports && (module.exports = String.prototype.padEnd));
+  </script>
+  <script>
+    /MSIE \d|Trident.*rv:/.test(navigator.userAgent) && document.write('<script src="/sbd/electrode-common/common/membership/url-polyfill.min.js" async="async"><\/script>');
+  </script>
+  <!--%{CRITICAL_CSS}-->
+  <link data-feo-type="earlycss" href="/sbd/electrode-common/common/membership/atcOverlay.css" rel="stylesheet" type="text/css"
+    defer="defer" />
+  <script type="text/javascript"
+    src="https://assets.staples-static.com/sbd/electrode-common/common/react/react-dom-16.8.6.min.js"></script>
+  <!--%{WEBAPP_HEADER_BUNDLES}-->
+  <!--%{CLIENTCONFIG}-->
+  <!--%{PDF_QSS}-->
+  <!--%{SCROLL_SCRIPT}-->
+</head>
+<!--%{HEAD_CLOSED}-->
+
+<body style="min-width: inherit !important">
+
+  <div class="js-content">
+    <!--%{SSR_CONTENT}-->
+  </div>
+  <!--%{AFTER_SSR_CONTENT}-->
+  <!--%{WEBAPP_COMMON_BUNDLES}-->
+  <!--%{PREFETCH_BUNDLES}-->
+  <!--%{WEBAPP_BODY_BUNDLES}-->
+  <script>
+    if (window.webappStart) webappStart();
+  </script>
+
+  <noscript>
+    <h4>JavaScript is Disabled</h4>
+    <p>Sorry, this webpage requires JavaScript to function correctly.</p>
+    <p>Please enable JavaScript in your browser and reload the page.</p>
+  </noscript>
+  
+  <script defer="defer" src="/atcoverlay/js/overlayBundle.js" type="text/javascript"></script>
+
+</body>
+<!--%{BODY_CLOSED}-->
+
+</html>
+<!--%{HTML_CLOSED}-->

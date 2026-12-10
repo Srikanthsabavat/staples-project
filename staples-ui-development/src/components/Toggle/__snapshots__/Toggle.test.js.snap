@@ -1,0 +1,38 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Toggle renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-jlZhew fWZsft"
+  data-sui={true}
+  id=""
+  onClick={[Function]}
+>
+  <button
+    aria-checked={false}
+    aria-label=""
+    className="sc-cwHptR kiwvPb"
+    data-checked={false}
+    data-sui={true}
+    disabled={false}
+    onKeyDown={[Function]}
+    role="switch"
+    size="md"
+    tabIndex="0"
+  >
+    <span
+      className="sc-jEACwC BbwmJ"
+      data-checked={false}
+      disabled={false}
+      size="md"
+    />
+  </button>
+  <label
+    className="sc-cPiKLX dYVUJP"
+    data-sui={true}
+    disabled={false}
+    size="md"
+  >
+    text
+  </label>
+</div>
+`;

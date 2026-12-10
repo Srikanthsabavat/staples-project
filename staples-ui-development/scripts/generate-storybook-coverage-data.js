@@ -1,0 +1,180 @@
+/* eslint-disable no-console */
+const fs = require('fs')
+const path = require('path')
+
+const projectRoot = path.resolve(__dirname, '..')
+const coveragePath = path.join(projectRoot, 'coverage', 'coverage-final.json')
+const outputPath = path.join(projectRoot, 'src', 'doc-components', 'componentCoverageData.js')
+
+const normalize = (value = '') => value.toLowerCase().replace(/[^a-z0-9]/g, '')
+
+const aliases = {
+  calendar: 'calendar',
+  column: 'grid',
+  container: 'grid',
+  image: 'image',
+  images: 'image',
+  rangedatepicker: 'rangedatepicker',
+  responsiveimages: 'responsiveimage',
+  row: 'grid',
+  singledatepicker: 'singledatepicker',
+}
+
+const formatPercent = (covered, total) => (total ? Number(((covered / total) * 100).toFixed(2)) : 100)
+
+const getCoveredTotal = (hits = {}) => {
+  const values = Object.values(hits)
+
+  return {
+    covered: values.filter((value) => {
+      if (Array.isArray(value)) {
+        return value.some((branchHits) => branchHits > 0)
+      }
+
+      return value > 0
+    }).length,
+    total: values.length,
+  }
+}
+
+const getFileCoverage = (coverage) => {
+  const statements = getCoveredTotal(coverage.s)
+  const functions = getCoveredTotal(coverage.f)
+  const branches = getCoveredTotal(coverage.b)
+  const lines = getCoveredTotal(
+    Object.entries(coverage.statementMap || {}).reduce((lineHits, [statementId, statement]) => ({
+      ...lineHits,
+      [statement.start.line]: Math.max(lineHits[statement.start.line] || 0, coverage.s?.[statementId] || 0),
+    }), {})
+  )
+
+  return {
+    branches,
+    functions,
+    lines,
+    statements,
+  }
+}
+
+const addCoverage = (current, next) => ({
+  branches: {
+    covered: current.branches.covered + next.branches.covered,
+    total: current.branches.total + next.branches.total,
+  },
+  files: current.files + 1,
+  functions: {
+    covered: current.functions.covered + next.functions.covered,
+    total: current.functions.total + next.functions.total,
+  },
+  lines: {
+    covered: current.lines.covered + next.lines.covered,
+    total: current.lines.total + next.lines.total,
+  },
+  statements: {
+    covered: current.statements.covered + next.statements.covered,
+    total: current.statements.total + next.statements.total,
+  },
+})
+
+const emptyCoverage = () => ({
+  branches: { covered: 0, total: 0 },
+  files: 0,
+  functions: { covered: 0, total: 0 },
+  lines: { covered: 0, total: 0 },
+  statements: { covered: 0, total: 0 },
+})
+
+const getComponentKey = (filePath) => {
+  const normalizedPath = filePath.replace(/\\/g, '/')
+  const match = normalizedPath.match(/src\/components\/(.+)$/)
+
+  if (!match) return null
+
+  const parts = match[1].split('/')
+  const fileName = parts[parts.length - 1]
+  const baseName = fileName.replace(/\.(js|jsx)$/, '')
+
+  if (fileName.match(/\.(stories|test|styles)\.(js|jsx)$/)) return null
+  if (parts.includes('sub-components')) return normalize(parts[0])
+
+  if (parts[0] === 'Animations' && baseName === 'Spinner') return 'spinner'
+  if (parts[0] === 'DatePicker') return normalize(baseName)
+  if (parts[0] === 'Droplet' && baseName !== 'Droplet') return normalize(baseName)
+  if (parts[0] === 'Grid') return baseName === 'UtilityGrid' ? normalize(baseName) : 'grid'
+  if (parts[0] === 'Icon') return normalize(baseName)
+  if (parts[0] === 'Carousel') return normalize(baseName)
+  if (parts[0] === 'OffsetCarousel' && baseName !== 'OffsetCarousel') return normalize(baseName)
+
+  return normalize(aliases[normalize(parts[0])] || parts[0])
+}
+
+const toPublishedCoverage = (coverage) => ({
+  branches: {
+    covered: coverage.branches.covered,
+    pct: formatPercent(coverage.branches.covered, coverage.branches.total),
+    total: coverage.branches.total,
+  },
+  files: coverage.files,
+  functions: {
+    covered: coverage.functions.covered,
+    pct: formatPercent(coverage.functions.covered, coverage.functions.total),
+    total: coverage.functions.total,
+  },
+  lines: {
+    covered: coverage.lines.covered,
+    pct: formatPercent(coverage.lines.covered, coverage.lines.total),
+    total: coverage.lines.total,
+  },
+  statements: {
+    covered: coverage.statements.covered,
+    pct: formatPercent(coverage.statements.covered, coverage.statements.total),
+    total: coverage.statements.total,
+  },
+})
+
+const main = () => {
+  if (!fs.existsSync(coveragePath)) {
+    throw new Error('Run npm test or npm run test:coverage before generating Storybook coverage data.')
+  }
+
+  const coverage = JSON.parse(fs.readFileSync(coveragePath, 'utf8'))
+  const components = {}
+  const totals = emptyCoverage()
+
+  Object.entries(coverage).forEach(([filePath, fileCoverage]) => {
+    const componentKey = getComponentKey(filePath)
+
+    if (!componentKey) return
+
+    const nextCoverage = getFileCoverage(fileCoverage)
+
+    components[componentKey] = addCoverage(components[componentKey] || emptyCoverage(), nextCoverage)
+    Object.assign(totals, addCoverage(totals, nextCoverage))
+  })
+
+  const generatedAt = new Date().toISOString()
+  const output = `/* eslint-disable */
+// Generated by scripts/generate-storybook-coverage-data.js from coverage/coverage-final.json.
+// Run npm test or npm run test:coverage before refreshing this file.
+
+export const componentCoverageGeneratedAt = '${generatedAt}'
+
+export const componentCoverageTotals = ${JSON.stringify(toPublishedCoverage(totals), null, 2)}
+
+export const componentCoverageData = ${JSON.stringify(
+    Object.keys(components)
+      .sort()
+      .reduce((sortedComponents, key) => ({
+        ...sortedComponents,
+        [key]: toPublishedCoverage(components[key]),
+      }), {}),
+    null,
+    2
+  )}
+`
+
+  fs.writeFileSync(outputPath, output)
+  console.log(`Generated ${path.relative(projectRoot, outputPath)} from ${path.relative(projectRoot, coveragePath)}.`)
+}
+
+main()

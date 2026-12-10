@@ -1,0 +1,16 @@
+/*
+ * AUTO-GENERATED FILE - DO NOT EDIT
+ * Generated from tokens.json
+ */
+
+:root {
+  --sui-elevation-00: none;
+  --sui-elevation-01: 0px 1px 0px 0px rgb(0 0 0 / 9%);
+  --sui-elevation-02: 0px 3px 1px -1px rgb(0 0 0 / 9%);
+  --sui-elevation-03: 0px 4px 6px -2px rgb(0 0 0 / 15%);
+  --sui-elevation-04: 0px 8px 16px -4px rgb(0 0 0 / 15%);
+  --sui-elevation-05: 0px 12px 20px -8px rgb(0 0 0 / 33%);
+  --sui-elevation-06: 0px 20px 20px -8px rgb(0 0 0 / 33%);
+  --sui-elevation-bottom-sheet: 0px -8px 20px -8px rgb(0 0 0 / 33%);
+  --sui-elevation-footer: 0px -4px 8px -4px rgb(0 0 0 / 23%);
+}

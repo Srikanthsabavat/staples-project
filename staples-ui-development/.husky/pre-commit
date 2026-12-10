@@ -1,0 +1,4 @@
+# Git calls Husky, which runs this hook. The runner opens the Windows progress
+# viewer and runs lint-staged (lint fixes followed by related Jest tests).
+echo "Pre-commit: opening progress viewer on Windows, then checking staged files and related tests..."
+node scripts/commit-checks.js check

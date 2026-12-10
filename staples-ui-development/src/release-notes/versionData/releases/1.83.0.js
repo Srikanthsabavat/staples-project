@@ -1,0 +1,108 @@
+/* eslint-disable quotes */
+/* eslint-disable no-unused-vars */
+import { requestors, authors, changeTypes, components, releaseTypes, ticketTypes } from '../constants'
+
+export default {
+  version: '1.83.0',
+  releaseDate: '10/06/2025',
+  type: releaseTypes.final,
+  description: '2025 Q3 Sprint 5',
+  released: releaseTypes.final,
+  breakingBeta: '1.84.0-beta.1',
+  breakingChanges: [
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.offsetcarousel.id,
+      jira: ['PLATTEAM-4033'],
+      summary: 'Carousel/ Offset Carousel: Update to the buttons (chevron)',
+      developer: authors.amit,
+      requestor: [requestors.ux],
+      change: changeTypes.breaking,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.offsetcarousel.id,
+      jira: ['PLATTEAM-4034', 'PLATTEAM-4105'],
+      summary: 'Carousel/ Offset Carousel: Adding of scroll bar on hover',
+      developer: authors.richard,
+      requestor: [requestors.ux],
+      change: changeTypes.breaking,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.offsetcarousel.id,
+      jira: ['PLATTEAM-4035'],
+      summary:
+        'Carousel/ Offset Carousel: Scroll behavior and initial state of the carousel',
+      developer: authors.richard,
+      requestor: [requestors.ux],
+      change: changeTypes.breaking,
+    },
+  ],
+  changes: [
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.library.id,
+      jira: ['PLATTEAM-4193'],
+      summary: 'Staples-UI : Migrate Storybook from v6.5 → v8',
+      developer: authors.amit,
+      requestor: [requestors.platform],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.library.id,
+      jira: ['PLATTEAM-4062'],
+      summary: 'Put Motiva Black back into storybook/StaplesUI',
+      developer: authors.amit,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.icon.id,
+      jira: ['PLATTEAM-4112'],
+      summary: 'Add new icons & replace delivery icons',
+      developer: authors.amit,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.locationsearch.id,
+      jira: ['PLATTEAM-4087'],
+      summary: 'Unit tests for Location Search component',
+      developer: authors.amit,
+      requestor: [requestors.platform],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.bottomsheet.id,
+      jira: ['PLATTEAM-4097'],
+      summary: 'Unit tests for Bottom Sheet component & sub components',
+      developer: authors.amit,
+      requestor: [requestors.platform],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.icon.id,
+      jira: ['PLATTEAM-4206'],
+      summary:
+        'Add the new Staples Delivery truck icons with different names and keep the old ones',
+      developer: authors.amit,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.icon.id,
+      jira: ['PLATTEAM-4206'],
+      summary: 'Replace the new Truck icons with the old one',
+      developer: authors.amit,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+  ],
+}

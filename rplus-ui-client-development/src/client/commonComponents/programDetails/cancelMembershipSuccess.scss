@@ -1,0 +1,42 @@
+@import 'node_modules/staples-ui/dist/styles/staplesui.scss';
+
+.cnclMbrshpSuccess {
+   
+    .title {
+        font-size: 18px;
+        margin: 12px 0 12px 0;
+    }
+    .confirmation_mes {
+        margin: 12px 0 12px 0;
+    }
+    .reactivation_mes { 
+        .helpline {
+            font-weight: bold;
+            white-space: nowrap;
+            @include breakpoint(md) {
+                display: none;
+            }
+            @include breakpoint(sm) {
+                display: none;
+            }
+        }
+        .helplineMob {
+            display: none;
+            white-space: nowrap;
+            @include breakpoint(md) {
+                display: contents;
+            }
+            @include breakpoint(sm) {
+                display: contents;
+            }
+        }
+    }
+    .btn_close {
+        text-align: center;
+        text-transform: none;
+        border-radius: 20px;
+        font-family: motiva;
+        margin: 20px 0 20px 0;
+    }
+
+}

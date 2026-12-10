@@ -1,0 +1,6011 @@
+{
+  "icon:1099": {
+    "keywords": [
+      "price",
+      "pricing",
+      "cost",
+      "money",
+      "dollar",
+      "$10.99"
+    ],
+    "category": "payment",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:quote": {
+    "keywords": [
+      "quotation marks",
+      "quotes",
+      "punctuation",
+      "testimonial"
+    ],
+    "category": "content",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:technology": {
+    "keywords": [
+      "computer",
+      "electronics",
+      "digital",
+      "device"
+    ],
+    "category": "technology",
+    "collection": "loyalty",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:print-services": {
+    "keywords": [
+      "print services",
+      "poster",
+      "paper roll",
+      "printing",
+      "marketing"
+    ],
+    "category": "print",
+    "collection": "loyalty",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:shipping-supplies": {
+    "keywords": [
+      "package",
+      "box",
+      "parcel",
+      "carton",
+      "supplies"
+    ],
+    "category": "shipping",
+    "collection": "loyalty",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:paper-supplies": {
+    "keywords": [
+      "paper",
+      "supplies",
+      "document",
+      "sheet"
+    ],
+    "category": "print",
+    "collection": "loyalty",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:branded-envelope": {
+    "keywords": [
+      "branded",
+      "envelope",
+      "marketing",
+      "paper",
+      "service",
+      "business"
+    ],
+    "category": "print",
+    "collection": "print",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:business-card": {
+    "keywords": [
+      "business card",
+      "contact card",
+      "identification",
+      "id badge",
+      "name badge",
+      "profile"
+    ],
+    "category": "print",
+    "collection": "print",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:human-resources": {
+    "keywords": [
+      "human resources",
+      "hr",
+      "employee",
+      "workforce",
+      "global",
+      "person"
+    ],
+    "category": "people",
+    "collection": "print",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:marketing-materials": {
+    "keywords": [
+      "marketing",
+      "materials",
+      "promotion",
+      "advertising",
+      "campaign"
+    ],
+    "category": "print",
+    "collection": "print",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:outdoor-sign": {
+    "keywords": [
+      "outdoor sign",
+      "sidewalk sign",
+      "a-frame",
+      "signage",
+      "advertising",
+      "display"
+    ],
+    "category": "print",
+    "collection": "print",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:office-supplies-tool": {
+    "keywords": [
+      "scissors",
+      "cut",
+      "office supplies",
+      "stationery",
+      "tool"
+    ],
+    "category": "products",
+    "collection": "loyalty",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:chairs-furniture": {
+    "keywords": [
+      "office chair",
+      "desk",
+      "furniture",
+      "workspace"
+    ],
+    "category": "products",
+    "collection": "loyalty",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:ink-toner": {
+    "keywords": [
+      "ink",
+      "toner",
+      "printer",
+      "cartridge",
+      "supply"
+    ],
+    "category": "print",
+    "collection": "loyalty",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:food-breakroom": {
+    "keywords": [
+      "fork",
+      "spoon",
+      "cutlery",
+      "utensils",
+      "food",
+      "breakroom"
+    ],
+    "category": "products",
+    "collection": "loyalty",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:cleaning-supplies-tool": {
+    "keywords": [
+      "spray bottle",
+      "cleaning",
+      "cleaner",
+      "janitorial",
+      "sanitation"
+    ],
+    "category": "products",
+    "collection": "loyalty",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:no-image": {
+    "keywords": [
+      "placeholder",
+      "missing",
+      "photo",
+      "unavailable",
+      "empty"
+    ],
+    "category": "content",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:image": {
+    "keywords": [
+      "image",
+      "photo",
+      "picture",
+      "media",
+      "graphic"
+    ],
+    "category": "content",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:checkout-comments": {
+    "keywords": [
+      "checkout",
+      "comments",
+      "order notes",
+      "message",
+      "support"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:tag-mobile": {
+    "keywords": [
+      "tag",
+      "mobile",
+      "label",
+      "price",
+      "category",
+      "sale"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:account": {
+    "keywords": [
+      "account",
+      "user",
+      "profile",
+      "person",
+      "customer",
+      "avatar"
+    ],
+    "category": "people",
+    "collection": "header",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:cart": {
+    "keywords": [
+      "shopping cart",
+      "checkout",
+      "basket",
+      "order"
+    ],
+    "category": "shopping",
+    "collection": "header",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:closure": {
+    "keywords": [
+      "bag",
+      "sack",
+      "pouch",
+      "drawstring",
+      "container"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:arrow-left": {
+    "keywords": [
+      "left arrow",
+      "arrow left",
+      "direction"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:desk": {
+    "keywords": [
+      "desk",
+      "office",
+      "furniture",
+      "table",
+      "workspace"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:time": {
+    "keywords": [
+      "time",
+      "clock",
+      "schedule",
+      "history",
+      "duration"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:circle-outline": {
+    "keywords": [
+      "circle",
+      "ring",
+      "round",
+      "outline",
+      "shape"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:check": {
+    "keywords": [
+      "checkmark",
+      "tick",
+      "success",
+      "complete",
+      "confirm",
+      "selected"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:help": {
+    "keywords": [
+      "help",
+      "question",
+      "support",
+      "information",
+      "assistance"
+    ],
+    "category": "actions",
+    "collection": "header",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:lists": {
+    "keywords": [
+      "list",
+      "menu",
+      "items",
+      "tasks",
+      "rows"
+    ],
+    "category": "interface",
+    "collection": "header",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:reorder": {
+    "keywords": [
+      "reorder",
+      "repeat",
+      "purchase",
+      "list",
+      "restock"
+    ],
+    "category": "shipping",
+    "collection": "header",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:sign-in": {
+    "keywords": [
+      "sign in",
+      "login",
+      "log in",
+      "account",
+      "authentication"
+    ],
+    "category": "interface",
+    "collection": "header",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:sign-in or register": {
+    "keywords": [
+      "sign in",
+      "login",
+      "log in",
+      "register",
+      "sign up",
+      "account"
+    ],
+    "category": "interface",
+    "collection": "header",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:Staples Protection & Support": {
+    "keywords": [
+      "protection",
+      "support",
+      "coverage",
+      "warranty"
+    ],
+    "category": "services",
+    "collection": "marketing",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:play": {
+    "keywords": [
+      "play",
+      "media",
+      "video",
+      "start",
+      "triangle"
+    ],
+    "category": "technology",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:pause": {
+    "keywords": [
+      "pause",
+      "stop",
+      "media",
+      "playback",
+      "hold"
+    ],
+    "category": "technology",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:pause-circle": {
+    "keywords": [
+      "pause",
+      "circle",
+      "stop",
+      "media",
+      "playback",
+      "hold",
+      "round",
+      "shape"
+    ],
+    "category": "technology",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:wrench": {
+    "keywords": [
+      "wrench",
+      "tool",
+      "settings",
+      "repair",
+      "maintenance",
+      "spanner"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:back": {
+    "keywords": [
+      "back",
+      "previous",
+      "return",
+      "left"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:star": {
+    "keywords": [
+      "star",
+      "favorite",
+      "rating",
+      "featured",
+      "recommended"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:star-empty": {
+    "keywords": [
+      "star",
+      "empty",
+      "favorite",
+      "rating",
+      "featured",
+      "recommended"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:thumbs-up": {
+    "keywords": [
+      "thumbs up",
+      "like",
+      "approve",
+      "positive",
+      "rating",
+      "feedback"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:arrow-top-left": {
+    "keywords": [
+      "top-left arrow",
+      "arrow top-left",
+      "direction",
+      "diagonal",
+      "up left",
+      "northwest"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:download": {
+    "keywords": [
+      "download",
+      "save",
+      "transfer",
+      "arrow",
+      "file"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:upload": {
+    "keywords": [
+      "upload",
+      "send",
+      "transfer",
+      "file",
+      "cloud"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:logo-staple-only": {
+    "keywords": [
+      "staples",
+      "mark",
+      "identity"
+    ],
+    "category": "brands",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:droplet": {
+    "keywords": [
+      "droplet",
+      "water",
+      "ink",
+      "liquid",
+      "marker"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:droplet-border": {
+    "keywords": [
+      "droplet",
+      "border",
+      "water",
+      "ink",
+      "liquid",
+      "marker"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:droplet-dashed": {
+    "keywords": [
+      "droplet",
+      "dashed",
+      "water",
+      "ink",
+      "liquid",
+      "marker"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:caret-right": {
+    "keywords": [
+      "chevron right",
+      "right chevron",
+      "caret right"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mini-caret-left": {
+    "keywords": [
+      "chevron left",
+      "left chevron",
+      "caret left"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:location": {
+    "keywords": [
+      "location",
+      "pin",
+      "map",
+      "place",
+      "store"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:location-outline": {
+    "keywords": [
+      "location",
+      "pin",
+      "map",
+      "place",
+      "store"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:share": {
+    "keywords": [
+      "share",
+      "send",
+      "forward",
+      "social",
+      "export"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:new-share": {
+    "keywords": [
+      "share",
+      "send",
+      "forward",
+      "social",
+      "export"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:share-forward": {
+    "keywords": [
+      "share",
+      "forward",
+      "send",
+      "social",
+      "export",
+      "next",
+      "right",
+      "navigation",
+      "advance"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:coupon-dollar": {
+    "keywords": [
+      "coupon",
+      "dollar",
+      "discount",
+      "promotion",
+      "savings",
+      "deal",
+      "money",
+      "price",
+      "payment",
+      "currency"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:coupon-percentage": {
+    "keywords": [
+      "coupon",
+      "percentage",
+      "discount",
+      "promotion",
+      "savings",
+      "deal",
+      "rate",
+      "sale"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:design-tool": {
+    "keywords": [
+      "pencil",
+      "ruler",
+      "design",
+      "drawing",
+      "measure"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:edit": {
+    "keywords": [
+      "edit",
+      "pencil",
+      "change",
+      "modify",
+      "write"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mini-close": {
+    "keywords": [
+      "close",
+      "dismiss",
+      "remove",
+      "cancel",
+      "cross",
+      "x mark"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:facebook": {
+    "keywords": [
+      "facebook",
+      "social",
+      "network",
+      "share",
+      "meta"
+    ],
+    "category": "brands",
+    "collection": "social",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:instagram": {
+    "keywords": [
+      "instagram",
+      "social",
+      "photo",
+      "network",
+      "share"
+    ],
+    "category": "brands",
+    "collection": "social",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:accounting": {
+    "keywords": [
+      "accounting",
+      "finance",
+      "invoice",
+      "billing",
+      "money"
+    ],
+    "category": "payment",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:accounting-invoice-mail": {
+    "keywords": [
+      "accounting",
+      "invoice",
+      "finance",
+      "billing",
+      "money",
+      "receipt",
+      "email",
+      "message",
+      "shipping",
+      "envelope"
+    ],
+    "category": "payment",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:add-to-list": {
+    "keywords": [
+      "add",
+      "list",
+      "plus",
+      "create",
+      "new",
+      "include",
+      "items",
+      "menu",
+      "tasks",
+      "rows"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:added-to-list": {
+    "keywords": [
+      "added",
+      "list",
+      "items",
+      "menu",
+      "tasks",
+      "rows"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:added-check": {
+    "keywords": [
+      "added",
+      "checkmark",
+      "tick",
+      "success",
+      "complete",
+      "confirm",
+      "selected"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:added-list": {
+    "keywords": [
+      "added",
+      "list",
+      "items",
+      "menu",
+      "tasks",
+      "rows"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:calendar": {
+    "keywords": [
+      "calendar",
+      "date",
+      "schedule",
+      "event",
+      "appointment"
+    ],
+    "category": "content",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:list-open": {
+    "keywords": [
+      "list",
+      "open",
+      "items",
+      "menu",
+      "tasks",
+      "rows"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:chat": {
+    "keywords": [
+      "chat",
+      "conversation",
+      "message",
+      "support",
+      "talk"
+    ],
+    "category": "communication",
+    "collection": "header",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:cleaning-supplies": {
+    "keywords": [
+      "spray bottle",
+      "cleaning",
+      "cleaner",
+      "janitorial",
+      "sanitation"
+    ],
+    "category": "products",
+    "collection": "product",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:close": {
+    "keywords": [
+      "close",
+      "dismiss",
+      "remove",
+      "cancel",
+      "cross",
+      "x mark"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:contact": {
+    "keywords": [
+      "conversation",
+      "chat",
+      "speech bubbles",
+      "message",
+      "support",
+      "talk"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:copy": {
+    "keywords": [
+      "copy",
+      "duplicate",
+      "clipboard",
+      "document",
+      "clone"
+    ],
+    "category": "content",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:barcode": {
+    "keywords": [
+      "barcode",
+      "scan",
+      "sku",
+      "product",
+      "inventory"
+    ],
+    "category": "content",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:pallet": {
+    "keywords": [
+      "pallet",
+      "warehouse",
+      "freight",
+      "inventory"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:more-top": {
+    "keywords": [
+      "overflow",
+      "menu",
+      "ellipsis",
+      "options",
+      "vertical"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:duplex": {
+    "keywords": [
+      "double sided",
+      "two sided",
+      "printer",
+      "paper",
+      "copy"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:cartridge": {
+    "keywords": [
+      "cartridge",
+      "ink",
+      "toner",
+      "printer",
+      "supply"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:ar-chair": {
+    "keywords": [
+      "augmented reality",
+      "chair",
+      "furniture",
+      "preview",
+      "room"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:bar-graph": {
+    "keywords": [
+      "chart",
+      "analytics",
+      "data",
+      "statistics",
+      "report"
+    ],
+    "category": "content",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:electronics": {
+    "keywords": [
+      "headphones",
+      "audio",
+      "sound",
+      "music",
+      "electronics"
+    ],
+    "category": "technology",
+    "collection": "product",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:view-on": {
+    "keywords": [
+      "eye",
+      "show",
+      "visibility",
+      "preview"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:lightbulb": {
+    "keywords": [
+      "lightbulb",
+      "idea",
+      "tip",
+      "insight",
+      "energy",
+      "light bulb"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:flag": {
+    "keywords": [
+      "bookmark",
+      "save",
+      "ribbon",
+      "flag",
+      "marker"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:error-square": {
+    "keywords": [
+      "error",
+      "square",
+      "warning",
+      "problem",
+      "invalid",
+      "alert"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:error-square-outline": {
+    "keywords": [
+      "error",
+      "square",
+      "warning",
+      "problem",
+      "invalid",
+      "alert"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:facilities-maintenance": {
+    "keywords": [
+      "facilities",
+      "maintenance",
+      "wet floor",
+      "caution sign",
+      "cleaning",
+      "janitorial"
+    ],
+    "category": "products",
+    "collection": "product",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:flag-plain": {
+    "keywords": [
+      "flag",
+      "report",
+      "marker",
+      "attention"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:food-and-breakroom": {
+    "keywords": [
+      "coffee",
+      "cup",
+      "drink",
+      "beverage",
+      "breakroom",
+      "food"
+    ],
+    "category": "products",
+    "collection": "product",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:furniture": {
+    "keywords": [
+      "furniture",
+      "chair",
+      "desk",
+      "office",
+      "workspace"
+    ],
+    "category": "products",
+    "collection": "product",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:home": {
+    "keywords": [
+      "home",
+      "house",
+      "main",
+      "start"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:search": {
+    "keywords": [
+      "search",
+      "find",
+      "magnifier",
+      "magnifying glass",
+      "lookup"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:search-with-BG": {
+    "keywords": [
+      "search",
+      "find",
+      "magnifier",
+      "magnifying glass",
+      "lookup"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:ink-and-toner": {
+    "keywords": [
+      "ink",
+      "toner",
+      "printer",
+      "cartridge",
+      "supply"
+    ],
+    "category": "print",
+    "collection": "product",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:linkedin": {
+    "keywords": [
+      "linkedin",
+      "social media",
+      "network",
+      "sharing",
+      "community"
+    ],
+    "category": "brands",
+    "collection": "social",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:lock": {
+    "keywords": [
+      "secure",
+      "privacy",
+      "password",
+      "padlock"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:love-heart-arrow": {
+    "keywords": [
+      "love",
+      "heart",
+      "arrow",
+      "favorite",
+      "like",
+      "care",
+      "direction",
+      "move",
+      "pointer"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:merge": {
+    "keywords": [
+      "merge",
+      "combine",
+      "join",
+      "union",
+      "branch"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mail-and-ship": {
+    "keywords": [
+      "hand truck",
+      "dolly",
+      "package",
+      "mail",
+      "parcel"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:minus": {
+    "keywords": [
+      "minus",
+      "remove",
+      "subtract",
+      "decrease",
+      "collapse"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:user-group-check": {
+    "keywords": [
+      "user",
+      "group",
+      "person",
+      "account",
+      "profile",
+      "customer",
+      "checkmark",
+      "tick",
+      "success",
+      "complete"
+    ],
+    "category": "people",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:user-group-add": {
+    "keywords": [
+      "user",
+      "group",
+      "add",
+      "person",
+      "account",
+      "profile",
+      "customer",
+      "plus",
+      "create",
+      "new"
+    ],
+    "category": "people",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:office-supplies": {
+    "keywords": [
+      "office",
+      "supplies",
+      "workplace",
+      "business",
+      "desk"
+    ],
+    "category": "products",
+    "collection": "product",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:paper": {
+    "keywords": [
+      "paper",
+      "document",
+      "sheet",
+      "supplies"
+    ],
+    "category": "print",
+    "collection": "product",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:pdf": {
+    "keywords": [
+      "pdf",
+      "document",
+      "file",
+      "adobe",
+      "download"
+    ],
+    "category": "content",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:pin": {
+    "keywords": [
+      "thumbtack",
+      "pushpin",
+      "attach"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:pinterest": {
+    "keywords": [
+      "pinterest",
+      "social media",
+      "network",
+      "sharing",
+      "community"
+    ],
+    "category": "brands",
+    "collection": "social",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:plus": {
+    "keywords": [
+      "plus",
+      "add",
+      "create",
+      "increase",
+      "new"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:positive-filled": {
+    "keywords": [
+      "success",
+      "approved",
+      "check",
+      "complete",
+      "confirmation"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:print": {
+    "keywords": [
+      "printer",
+      "paper",
+      "document",
+      "copy"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:print-and-marketing": {
+    "keywords": [
+      "marketing",
+      "printer",
+      "paper",
+      "document",
+      "copy",
+      "promotion",
+      "advertising",
+      "campaign"
+    ],
+    "category": "print",
+    "collection": "product",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:information-circle": {
+    "keywords": [
+      "question mark",
+      "help",
+      "support",
+      "circle",
+      "faq"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:rewards": {
+    "keywords": [
+      "loyalty",
+      "points",
+      "benefit",
+      "trophy",
+      "award",
+      "star"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:safety-supplies": {
+    "keywords": [
+      "fire extinguisher",
+      "fire safety",
+      "emergency",
+      "protection",
+      "safety supplies"
+    ],
+    "category": "products",
+    "collection": "product",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:shield-check": {
+    "keywords": [
+      "shield",
+      "security",
+      "protection",
+      "safe",
+      "verified",
+      "checkmark",
+      "tick",
+      "success",
+      "complete",
+      "confirm"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:box": {
+    "keywords": [
+      "box",
+      "package",
+      "shipping",
+      "parcel",
+      "container"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:twitter": {
+    "keywords": [
+      "twitter",
+      "x",
+      "social media",
+      "social network"
+    ],
+    "category": "brands",
+    "collection": "social",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:email": {
+    "keywords": [
+      "email",
+      "envelope",
+      "message",
+      "inbox",
+      "contact"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:warning-triangle": {
+    "keywords": [
+      "warning",
+      "triangle",
+      "alert",
+      "error",
+      "attention",
+      "caution"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:warning-triangle-filled": {
+    "keywords": [
+      "warning",
+      "triangle",
+      "alert",
+      "error",
+      "attention",
+      "caution"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:delete": {
+    "keywords": [
+      "delete",
+      "trash",
+      "remove",
+      "discard",
+      "bin"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:3d": {
+    "keywords": [
+      "three dimensional",
+      "rotate",
+      "model",
+      "product view",
+      "spin"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:3percentoff": {
+    "keywords": [
+      "discount",
+      "coupon",
+      "sale",
+      "savings",
+      "three percent",
+      "3 percent",
+      "3%"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:15percentoff": {
+    "keywords": [
+      "discount",
+      "coupon",
+      "sale",
+      "savings",
+      "fifteen percent",
+      "15 percent",
+      "15%"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:android": {
+    "keywords": [
+      "android",
+      "google play",
+      "play store",
+      "app",
+      "download",
+      "mobile"
+    ],
+    "category": "brands",
+    "collection": "social",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:apple": {
+    "keywords": [
+      "apple",
+      "ios",
+      "iphone",
+      "mac",
+      "logo"
+    ],
+    "category": "brands",
+    "collection": "social",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:ecoid": {
+    "keywords": [
+      "eco id",
+      "sustainable",
+      "environment",
+      "green",
+      "leaf"
+    ],
+    "category": "sustainability",
+    "collection": "oversize",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:check-circle": {
+    "keywords": [
+      "circle",
+      "checkmark",
+      "tick",
+      "success",
+      "complete",
+      "confirm",
+      "selected",
+      "round",
+      "shape"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:computers-and-accessories": {
+    "keywords": [
+      "computer",
+      "accessories",
+      "laptop",
+      "device",
+      "electronics"
+    ],
+    "category": "technology",
+    "collection": "product",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:coupon-cut": {
+    "keywords": [
+      "coupon",
+      "cut",
+      "discount",
+      "promotion",
+      "savings",
+      "deal"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:discount-square": {
+    "keywords": [
+      "discount",
+      "square",
+      "sale",
+      "coupon",
+      "savings",
+      "promotion"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:shirt": {
+    "keywords": [
+      "shirt",
+      "apparel",
+      "clothing",
+      "product",
+      "uniform"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:industry": {
+    "keywords": [
+      "industry",
+      "business",
+      "factory",
+      "sector",
+      "commercial"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:location-staples": {
+    "keywords": [
+      "location",
+      "staples",
+      "pin",
+      "map",
+      "place",
+      "store"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:info-bubble": {
+    "keywords": [
+      "information",
+      "help",
+      "message",
+      "tooltip",
+      "details"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:info-bubble-filled": {
+    "keywords": [
+      "information",
+      "help",
+      "message",
+      "tooltip",
+      "details"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:recycle": {
+    "keywords": [
+      "recycle",
+      "sustainable",
+      "eco",
+      "reuse",
+      "green"
+    ],
+    "category": "sustainability",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:live-chat": {
+    "keywords": [
+      "live",
+      "chat",
+      "conversation",
+      "message",
+      "support",
+      "talk"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:order": {
+    "keywords": [
+      "order",
+      "purchase",
+      "shipment",
+      "checkout"
+    ],
+    "category": "shopping",
+    "collection": "mmx",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:sourcing-specialist": {
+    "keywords": [
+      "expert",
+      "procurement",
+      "advisor",
+      "shield",
+      "search",
+      "magnifying glass"
+    ],
+    "category": "services",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:video": {
+    "keywords": [
+      "video",
+      "camera",
+      "media",
+      "meeting",
+      "play"
+    ],
+    "category": "technology",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:instacart": {
+    "keywords": [
+      "instacart",
+      "grocery",
+      "groceries",
+      "carrot",
+      "delivery",
+      "shopping"
+    ],
+    "category": "brands",
+    "collection": "social",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:next-day-delivery": {
+    "keywords": [
+      "next day",
+      "delivery",
+      "fast",
+      "speed",
+      "express"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:fireworks": {
+    "keywords": [
+      "celebration",
+      "party",
+      "success",
+      "holiday",
+      "event"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:weight": {
+    "keywords": [
+      "weight",
+      "scale",
+      "measure",
+      "mass",
+      "shipping"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:sheets": {
+    "keywords": [
+      "paper",
+      "pages",
+      "quantity",
+      "ream"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:reams": {
+    "keywords": [
+      "paper",
+      "sheets",
+      "quantity",
+      "package"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:brightness": {
+    "keywords": [
+      "brightness",
+      "sun",
+      "light",
+      "display",
+      "contrast"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:credit-card": {
+    "keywords": [
+      "credit card",
+      "debit card",
+      "checkout",
+      "billing"
+    ],
+    "category": "payment",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:filters": {
+    "keywords": [
+      "filter",
+      "refine",
+      "search",
+      "sliders",
+      "adjust",
+      "options"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:ink-drops": {
+    "keywords": [
+      "ink",
+      "drops",
+      "printer",
+      "cartridge",
+      "toner"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:ink-packages-black": {
+    "keywords": [
+      "ink",
+      "packages",
+      "black",
+      "printer",
+      "cartridge",
+      "toner"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:ink-packages-black-tricolor": {
+    "keywords": [
+      "ink",
+      "packages",
+      "black",
+      "tricolor",
+      "printer",
+      "cartridge",
+      "toner"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:ink-packages-CMYK": {
+    "keywords": [
+      "ink",
+      "packages",
+      "cmyk",
+      "printer",
+      "cartridge",
+      "toner"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:return": {
+    "keywords": [
+      "return",
+      "refund",
+      "back",
+      "order",
+      "exchange"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:weekly-ad": {
+    "keywords": [
+      "flyer",
+      "promotion",
+      "sale",
+      "deals",
+      "circular"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:local-store": {
+    "keywords": [
+      "local",
+      "store",
+      "retail",
+      "location",
+      "building"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:approval-promotion": {
+    "keywords": [
+      "approval",
+      "promotion",
+      "approved",
+      "review",
+      "confirm",
+      "accept",
+      "sale",
+      "offer",
+      "discount",
+      "marketing"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:approval": {
+    "keywords": [
+      "approval",
+      "approved",
+      "review",
+      "confirm",
+      "accept"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:decline": {
+    "keywords": [
+      "decline",
+      "reject",
+      "deny",
+      "cancel",
+      "negative"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:promotion-pen": {
+    "keywords": [
+      "promotion",
+      "pen",
+      "sale",
+      "offer",
+      "discount",
+      "marketing"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:promotion-list": {
+    "keywords": [
+      "promotion",
+      "list",
+      "sale",
+      "offer",
+      "discount",
+      "marketing",
+      "items",
+      "menu",
+      "tasks",
+      "rows"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:membership-badge": {
+    "keywords": [
+      "membership",
+      "badge",
+      "rewards",
+      "account",
+      "program"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:no-orders": {
+    "keywords": [
+      "empty orders",
+      "purchase history",
+      "no purchases",
+      "shopping",
+      "empty state"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:calculator": {
+    "keywords": [
+      "calculator",
+      "math",
+      "numbers",
+      "accounting",
+      "finance"
+    ],
+    "category": "services",
+    "collection": "learn",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:government": {
+    "keywords": [
+      "government",
+      "public sector",
+      "institution",
+      "civic",
+      "office"
+    ],
+    "category": "services",
+    "collection": "learn",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:delivery": {
+    "keywords": [
+      "delivery",
+      "package",
+      "box",
+      "parcel",
+      "order"
+    ],
+    "category": "shipping",
+    "collection": "learn",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:design": {
+    "keywords": [
+      "compass",
+      "ruler",
+      "design",
+      "drafting",
+      "drawing",
+      "measure"
+    ],
+    "category": "services",
+    "collection": "learn",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:consultant": {
+    "keywords": [
+      "headset",
+      "headphones",
+      "microphone",
+      "customer service",
+      "support",
+      "consultant"
+    ],
+    "category": "services",
+    "collection": "learn",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:experts": {
+    "keywords": [
+      "expert",
+      "specialist",
+      "advisor",
+      "person",
+      "star",
+      "professional"
+    ],
+    "category": "services",
+    "collection": "learn",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:powerful": {
+    "keywords": [
+      "strength",
+      "power",
+      "hand",
+      "fist",
+      "grip",
+      "performance"
+    ],
+    "category": "services",
+    "collection": "learn",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:partnership": {
+    "keywords": [
+      "handshake",
+      "agreement",
+      "collaboration",
+      "business",
+      "teamwork"
+    ],
+    "category": "services",
+    "collection": "learn",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:banking": {
+    "keywords": [
+      "banking",
+      "finance",
+      "money",
+      "institution"
+    ],
+    "category": "payment",
+    "collection": "product",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:healthcare": {
+    "keywords": [
+      "healthcare",
+      "medical",
+      "hospital",
+      "industry"
+    ],
+    "category": "services",
+    "collection": "learn",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:higher-education": {
+    "keywords": [
+      "higher",
+      "education",
+      "school",
+      "learning",
+      "student",
+      "academic"
+    ],
+    "category": "services",
+    "collection": "learn",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:education": {
+    "keywords": [
+      "education",
+      "school",
+      "learning",
+      "student",
+      "academic"
+    ],
+    "category": "services",
+    "collection": "learn",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:retail": {
+    "keywords": [
+      "retail",
+      "store",
+      "shopping",
+      "business",
+      "commerce"
+    ],
+    "category": "services",
+    "collection": "learn",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:display": {
+    "keywords": [
+      "display",
+      "monitor",
+      "screen",
+      "view"
+    ],
+    "category": "technology",
+    "collection": "tech",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:graphics-card": {
+    "keywords": [
+      "graphics card",
+      "gpu",
+      "video card",
+      "chip",
+      "computer",
+      "hardware"
+    ],
+    "category": "technology",
+    "collection": "tech",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:hard-drive": {
+    "keywords": [
+      "hard drive",
+      "hdd",
+      "disk",
+      "storage",
+      "computer",
+      "hardware"
+    ],
+    "category": "technology",
+    "collection": "tech",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:memory": {
+    "keywords": [
+      "memory",
+      "ram",
+      "computer",
+      "storage"
+    ],
+    "category": "technology",
+    "collection": "tech",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:operating-system": {
+    "keywords": [
+      "operating system",
+      "os",
+      "windows",
+      "software",
+      "computer"
+    ],
+    "category": "technology",
+    "collection": "tech",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:processor": {
+    "keywords": [
+      "processor",
+      "cpu",
+      "computer",
+      "chip"
+    ],
+    "category": "technology",
+    "collection": "tech",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:tech-services": {
+    "keywords": [
+      "tech services",
+      "computer",
+      "monitor",
+      "technical support",
+      "it support",
+      "repair"
+    ],
+    "category": "technology",
+    "collection": "tech",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:thumbs-up-selected": {
+    "keywords": [
+      "thumbs up",
+      "like",
+      "approve",
+      "positive",
+      "selected",
+      "feedback"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:staples-logo-delivery-truck": {
+    "keywords": [
+      "staples",
+      "logo",
+      "delivery",
+      "truck",
+      "transport",
+      "order",
+      "vehicle"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:blank-delivery-truck": {
+    "keywords": [
+      "blank",
+      "delivery",
+      "truck",
+      "transport",
+      "order",
+      "vehicle"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:blank-delivery-truck-new": {
+    "keywords": [
+      "blank",
+      "delivery",
+      "truck",
+      "transport",
+      "order",
+      "vehicle"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:staples-branded-delivery-truck": {
+    "keywords": [
+      "staples",
+      "branded",
+      "delivery",
+      "truck",
+      "transport",
+      "order",
+      "vehicle"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:tag": {
+    "keywords": [
+      "tag",
+      "label",
+      "price",
+      "category",
+      "sale"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:sales-event": {
+    "keywords": [
+      "sale",
+      "promotion",
+      "discount",
+      "offer",
+      "price tag",
+      "dollar"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-returns": {
+    "keywords": [
+      "return",
+      "refund",
+      "exchange",
+      "order",
+      "send back"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-print": {
+    "keywords": [
+      "brochure",
+      "folded",
+      "paper",
+      "marketing"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:gift": {
+    "keywords": [
+      "gift",
+      "present",
+      "celebration",
+      "shopping"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:disability": {
+    "keywords": [
+      "disability",
+      "inclusion",
+      "diversity",
+      "supplier",
+      "interlocking circles"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:eco-id": {
+    "keywords": [
+      "eco id",
+      "sustainable",
+      "environment",
+      "green",
+      "checkmark"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:lgbtq": {
+    "keywords": [
+      "lgbtq",
+      "pride",
+      "rainbow",
+      "heart",
+      "inclusion",
+      "diversity"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:minority": {
+    "keywords": [
+      "minority",
+      "diversity",
+      "supplier",
+      "inclusion",
+      "business"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:small-biz": {
+    "keywords": [
+      "small business",
+      "small biz",
+      "supplier",
+      "store",
+      "open sign",
+      "diversity"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:veteran": {
+    "keywords": [
+      "veteran",
+      "military",
+      "diversity",
+      "supplier",
+      "service"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:women": {
+    "keywords": [
+      "women",
+      "diversity",
+      "supplier",
+      "inclusion",
+      "business"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:diversity": {
+    "keywords": [
+      "diversity",
+      "inclusion",
+      "supplier",
+      "identity",
+      "business"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:diversity-black": {
+    "keywords": [
+      "diversity",
+      "black",
+      "inclusion",
+      "supplier",
+      "identity",
+      "business"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:amex": {
+    "keywords": [
+      "american express",
+      "amex",
+      "credit card",
+      "checkout"
+    ],
+    "category": "payment",
+    "collection": "credit card",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:visa-cvv": {
+    "keywords": [
+      "visa",
+      "cvv",
+      "cvc",
+      "security code",
+      "card verification",
+      "three digit",
+      "3 digit"
+    ],
+    "category": "payment",
+    "collection": "credit card",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:amex-cvv": {
+    "keywords": [
+      "american express",
+      "amex",
+      "cvv",
+      "cid",
+      "security code",
+      "card verification",
+      "four digit",
+      "4 digit"
+    ],
+    "category": "payment",
+    "collection": "credit card",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:eco-feature": {
+    "keywords": [
+      "eco",
+      "feature",
+      "sustainable",
+      "green",
+      "environment",
+      "recycle"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:discover": {
+    "keywords": [
+      "discover",
+      "credit card",
+      "checkout"
+    ],
+    "category": "payment",
+    "collection": "credit card",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:master-card": {
+    "keywords": [
+      "mastercard",
+      "master card",
+      "credit card",
+      "checkout"
+    ],
+    "category": "payment",
+    "collection": "credit card",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:visa": {
+    "keywords": [
+      "visa",
+      "credit card",
+      "debit card",
+      "checkout"
+    ],
+    "category": "payment",
+    "collection": "credit card",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:cancel-order": {
+    "keywords": [
+      "cancel",
+      "order",
+      "close",
+      "stop",
+      "remove",
+      "purchase",
+      "shipment",
+      "checkout",
+      "cross",
+      "x mark"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:shipment-box": {
+    "keywords": [
+      "shipment",
+      "box",
+      "delivery",
+      "package",
+      "order",
+      "parcel",
+      "container"
+    ],
+    "category": "shipping",
+    "collection": "mmx",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:acorn": {
+    "keywords": [
+      "autumn",
+      "nature",
+      "seed",
+      "oak",
+      "seasonal"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:campfire": {
+    "keywords": [
+      "fire",
+      "outdoors",
+      "camping",
+      "warmth",
+      "seasonal"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:capacity": {
+    "keywords": [
+      "capacity",
+      "size",
+      "volume",
+      "storage",
+      "amount"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:flower": {
+    "keywords": [
+      "flower",
+      "plant",
+      "nature",
+      "spring",
+      "seasonal"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:heart": {
+    "keywords": [
+      "heart",
+      "love",
+      "favorite",
+      "care",
+      "like"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:leaf": {
+    "keywords": [
+      "leaf",
+      "nature",
+      "eco",
+      "green",
+      "sustainable"
+    ],
+    "category": "sustainability",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:material": {
+    "keywords": [
+      "material",
+      "fabric",
+      "product",
+      "texture",
+      "sample"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:pack-quantity": {
+    "keywords": [
+      "quantity",
+      "package",
+      "bundle",
+      "shipping"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:popsicle": {
+    "keywords": [
+      "summer",
+      "treat",
+      "food",
+      "frozen",
+      "seasonal"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:pumpkin": {
+    "keywords": [
+      "pumpkin",
+      "fall",
+      "autumn",
+      "halloween",
+      "seasonal"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:size": {
+    "keywords": [
+      "size",
+      "dimensions",
+      "measure",
+      "scale",
+      "product"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:umbrella": {
+    "keywords": [
+      "umbrella",
+      "rain",
+      "weather",
+      "protection",
+      "seasonal"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:xmas-tree": {
+    "keywords": [
+      "christmas",
+      "holiday",
+      "tree",
+      "winter",
+      "seasonal"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:trifold": {
+    "keywords": [
+      "brochure",
+      "folded",
+      "paper",
+      "marketing"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:snowflake": {
+    "keywords": [
+      "snowflake",
+      "winter",
+      "cold",
+      "frost",
+      "holiday"
+    ],
+    "category": "rewards",
+    "collection": "rewards",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:spangled-star": {
+    "keywords": [
+      "sparkles",
+      "star",
+      "shine",
+      "celebration"
+    ],
+    "category": "rewards",
+    "collection": "rewards",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:snowman": {
+    "keywords": [
+      "snowman",
+      "winter",
+      "holiday",
+      "christmas"
+    ],
+    "category": "rewards",
+    "collection": "rewards",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:flash-drive": {
+    "keywords": [
+      "flash drive",
+      "usb",
+      "thumb drive",
+      "memory stick",
+      "storage",
+      "portable"
+    ],
+    "category": "technology",
+    "collection": "tech",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:keyboard": {
+    "keywords": [
+      "keyboard",
+      "typing",
+      "computer",
+      "input"
+    ],
+    "category": "technology",
+    "collection": "tech",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mouse": {
+    "keywords": [
+      "mouse",
+      "computer",
+      "pointer",
+      "input"
+    ],
+    "category": "technology",
+    "collection": "tech",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:globe": {
+    "keywords": [
+      "globe",
+      "world",
+      "internet",
+      "language",
+      "international"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:announcement": {
+    "keywords": [
+      "megaphone",
+      "news",
+      "alert",
+      "message",
+      "broadcast"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:link": {
+    "keywords": [
+      "chain",
+      "url",
+      "connection",
+      "share",
+      "hyperlink"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:notification-bell": {
+    "keywords": [
+      "notification",
+      "bell",
+      "alert",
+      "message",
+      "update"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:view-off": {
+    "keywords": [
+      "eye",
+      "hide",
+      "hidden",
+      "invisible",
+      "visibility off",
+      "password",
+      "crossed out"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:shipment-disabled": {
+    "keywords": [
+      "shipment",
+      "disabled",
+      "delivery",
+      "package",
+      "order"
+    ],
+    "category": "shipping",
+    "collection": "mmx",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:made-in-america": {
+    "keywords": [
+      "made in america",
+      "usa",
+      "united states",
+      "american",
+      "domestic",
+      "flag"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:email-read": {
+    "keywords": [
+      "email",
+      "read",
+      "envelope",
+      "message",
+      "inbox",
+      "contact"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:clockwise": {
+    "keywords": [
+      "rotate",
+      "refresh",
+      "redo",
+      "direction",
+      "turn"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:counter-clockwise": {
+    "keywords": [
+      "rotate",
+      "undo",
+      "reverse",
+      "direction",
+      "turn"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:cog": {
+    "keywords": [
+      "settings",
+      "gear",
+      "preferences",
+      "configure",
+      "options"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:compare": {
+    "keywords": [
+      "compare",
+      "difference",
+      "products",
+      "versus",
+      "selection"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:lists-info": {
+    "keywords": [
+      "lists",
+      "information",
+      "details",
+      "help",
+      "about"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:autorestock-logo-bottom": {
+    "keywords": [
+      "auto restock",
+      "subscription",
+      "repeat",
+      "delivery",
+      "reorder"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:autorestock-logo-top": {
+    "keywords": [
+      "auto restock",
+      "subscription",
+      "repeat",
+      "delivery",
+      "reorder"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:counter-clockwise-thin": {
+    "keywords": [
+      "rotate",
+      "undo",
+      "reverse",
+      "direction",
+      "turn"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:ergonomic": {
+    "keywords": [
+      "comfort",
+      "posture",
+      "chair",
+      "wellness",
+      "workplace"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:clock": {
+    "keywords": [
+      "clock",
+      "time",
+      "recent",
+      "history",
+      "schedule"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:hamburger": {
+    "keywords": [
+      "hamburger",
+      "menu",
+      "drawer",
+      "three lines"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:network": {
+    "keywords": [
+      "network",
+      "connection",
+      "internet",
+      "nodes",
+      "technology"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:recently-viewed": {
+    "keywords": [
+      "history",
+      "recent",
+      "products",
+      "clock",
+      "activity"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:binding": {
+    "keywords": [
+      "binding",
+      "book",
+      "document",
+      "finishing"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:save": {
+    "keywords": [
+      "save",
+      "disk",
+      "store",
+      "download",
+      "favorite"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:recline": {
+    "keywords": [
+      "chair",
+      "relax",
+      "seat",
+      "furniture",
+      "lean back"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:visualize": {
+    "keywords": [
+      "preview",
+      "eye",
+      "design",
+      "display",
+      "imagine"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:cancel": {
+    "keywords": [
+      "cancel",
+      "close",
+      "stop",
+      "remove",
+      "cross",
+      "x mark"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:resume": {
+    "keywords": [
+      "resume",
+      "continue",
+      "proceed",
+      "bent arrow",
+      "right",
+      "navigation"
+    ],
+    "category": "technology",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:skip": {
+    "keywords": [
+      "skip",
+      "next",
+      "media",
+      "forward",
+      "advance"
+    ],
+    "category": "technology",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:delivery-frequency": {
+    "keywords": [
+      "delivery frequency",
+      "scheduled delivery",
+      "subscription",
+      "repeat delivery",
+      "package",
+      "clock"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:shared-user": {
+    "keywords": [
+      "shared",
+      "user",
+      "person",
+      "account",
+      "profile",
+      "customer"
+    ],
+    "category": "people",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:caret-thin-right": {
+    "keywords": [
+      "chevron right",
+      "right chevron",
+      "caret right"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:folder": {
+    "keywords": [
+      "folder",
+      "files",
+      "documents",
+      "directory",
+      "storage"
+    ],
+    "category": "content",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:round-corner": {
+    "keywords": [
+      "radius",
+      "rounded",
+      "shape",
+      "border",
+      "style"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:total-coffee": {
+    "keywords": [
+      "total",
+      "coffee",
+      "drink",
+      "breakroom",
+      "beverage",
+      "cafe"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:coffee-bean": {
+    "keywords": [
+      "coffee",
+      "bean",
+      "drink",
+      "breakroom",
+      "beverage",
+      "cafe"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:circle": {
+    "keywords": [
+      "circle",
+      "round",
+      "disc",
+      "filled",
+      "shape"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:business-products": {
+    "keywords": [
+      "product search",
+      "catalog",
+      "list",
+      "products",
+      "magnifying glass"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:check-filled": {
+    "keywords": [
+      "checkbox",
+      "filled",
+      "rounded square",
+      "solid"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:check-outline": {
+    "keywords": [
+      "checkbox",
+      "unchecked",
+      "empty",
+      "outline",
+      "rounded square"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:square-corner": {
+    "keywords": [
+      "square",
+      "shape",
+      "border",
+      "edge",
+      "style"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:single-side": {
+    "keywords": [
+      "simplex",
+      "printer",
+      "paper",
+      "one sided",
+      "copy"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:not-found": {
+    "keywords": [
+      "missing",
+      "error",
+      "empty",
+      "search",
+      "unavailable"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:added-plus": {
+    "keywords": [
+      "added",
+      "plus",
+      "create",
+      "increase",
+      "new"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:view-details": {
+    "keywords": [
+      "document",
+      "file",
+      "details",
+      "inspect",
+      "search",
+      "magnifying glass"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:grid": {
+    "keywords": [
+      "grid",
+      "tiles",
+      "layout",
+      "view",
+      "gallery"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:relax": {
+    "keywords": [
+      "bathtub",
+      "spa",
+      "rest",
+      "wellness"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:zoom": {
+    "keywords": [
+      "magnifying glass",
+      "zoom in",
+      "enlarge",
+      "view"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:add-to-calendar": {
+    "keywords": [
+      "add",
+      "calendar",
+      "plus",
+      "create",
+      "new",
+      "include",
+      "date",
+      "schedule",
+      "event",
+      "appointment"
+    ],
+    "category": "content",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:design-approval": {
+    "keywords": [
+      "design approval",
+      "approved",
+      "image",
+      "picture",
+      "checkmark",
+      "confirmation"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:join-video-call": {
+    "keywords": [
+      "join",
+      "video",
+      "call",
+      "connect",
+      "meeting",
+      "add",
+      "participate",
+      "camera",
+      "media",
+      "play"
+    ],
+    "category": "technology",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:online-meeting": {
+    "keywords": [
+      "online",
+      "meeting",
+      "internet",
+      "web",
+      "digital",
+      "connected",
+      "video",
+      "calendar",
+      "call",
+      "conference"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:dollar-sign": {
+    "keywords": [
+      "dollar sign",
+      "money",
+      "price",
+      "currency",
+      "cost"
+    ],
+    "category": "payment",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:phone-icon": {
+    "keywords": [
+      "phone",
+      "call",
+      "contact",
+      "mobile",
+      "support"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:satisfaction-guaranteed": {
+    "keywords": [
+      "guarantee",
+      "promise",
+      "refund",
+      "assurance",
+      "quality"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:gpo-savings": {
+    "keywords": [
+      "group purchasing",
+      "discount",
+      "business",
+      "contract",
+      "savings"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:experts-default": {
+    "keywords": [
+      "headset",
+      "headphones",
+      "microphone",
+      "customer service",
+      "support",
+      "advisor"
+    ],
+    "category": "services",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:digital-products": {
+    "keywords": [
+      "software",
+      "download",
+      "online",
+      "service"
+    ],
+    "category": "technology",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:all-the-right-products": {
+    "keywords": [
+      "products",
+      "selection",
+      "catalog",
+      "assortment",
+      "recommended"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:deals": {
+    "keywords": [
+      "offers",
+      "savings",
+      "sale",
+      "discount",
+      "shopping"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:shop": {
+    "keywords": [
+      "store",
+      "cart",
+      "purchase"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:services": {
+    "keywords": [
+      "support",
+      "solutions",
+      "business",
+      "help",
+      "offerings"
+    ],
+    "category": "services",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:staples-store": {
+    "keywords": [
+      "staples",
+      "store",
+      "retail",
+      "location",
+      "building"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:pay-at-pickup": {
+    "keywords": [
+      "store pickup",
+      "bopis",
+      "collect",
+      "checkout"
+    ],
+    "category": "payment",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:add-ons": {
+    "keywords": [
+      "add",
+      "plus",
+      "create",
+      "new",
+      "include"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:backward-icon": {
+    "keywords": [
+      "previous",
+      "reverse",
+      "arrow",
+      "back"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:forward-icon": {
+    "keywords": [
+      "forward",
+      "next",
+      "right",
+      "advance"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:trend": {
+    "keywords": [
+      "trend",
+      "graph",
+      "analytics",
+      "growth",
+      "chart"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:design-file": {
+    "keywords": [
+      "design file",
+      "document",
+      "image",
+      "picture",
+      "graphic"
+    ],
+    "category": "content",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:design-request": {
+    "keywords": [
+      "paintbrush",
+      "pencil",
+      "cup",
+      "design",
+      "creative"
+    ],
+    "category": "content",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:premium": {
+    "keywords": [
+      "quality",
+      "featured",
+      "upgrade",
+      "star",
+      "recommended"
+    ],
+    "category": "rewards",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:recommended": {
+    "keywords": [
+      "recommended",
+      "favorite",
+      "suggested",
+      "star",
+      "preferred"
+    ],
+    "category": "rewards",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:single-user-check": {
+    "keywords": [
+      "single",
+      "user",
+      "person",
+      "account",
+      "profile",
+      "customer",
+      "checkmark",
+      "tick",
+      "success",
+      "complete"
+    ],
+    "category": "people",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:single-user-check-color": {
+    "keywords": [
+      "single",
+      "user",
+      "color",
+      "person",
+      "account",
+      "profile",
+      "customer",
+      "checkmark",
+      "tick",
+      "success"
+    ],
+    "category": "people",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:app-store": {
+    "keywords": [
+      "app store",
+      "apple",
+      "ios",
+      "iphone",
+      "download"
+    ],
+    "category": "brands",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:google-play": {
+    "keywords": [
+      "google play",
+      "play store",
+      "android",
+      "app",
+      "download",
+      "mobile"
+    ],
+    "category": "technology",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:audio-off": {
+    "keywords": [
+      "muted",
+      "sound off",
+      "volume off",
+      "speaker",
+      "audio"
+    ],
+    "category": "technology",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:audio-on": {
+    "keywords": [
+      "unmute",
+      "sound on",
+      "volume on",
+      "speaker",
+      "audio"
+    ],
+    "category": "technology",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:closed-caption-off": {
+    "keywords": [
+      "closed captions",
+      "closed captioning",
+      "subtitles off",
+      "accessibility",
+      "video",
+      "disabled"
+    ],
+    "category": "technology",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:closed-caption-on": {
+    "keywords": [
+      "closed captions",
+      "closed captioning",
+      "subtitles on",
+      "accessibility",
+      "video",
+      "enabled"
+    ],
+    "category": "technology",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:image-warning": {
+    "keywords": [
+      "image",
+      "warning",
+      "photo",
+      "picture",
+      "media",
+      "graphic",
+      "alert",
+      "error",
+      "attention",
+      "caution"
+    ],
+    "category": "content",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:easy-rewards-plus": {
+    "keywords": [
+      "easy rewards plus",
+      "staples",
+      "loyalty",
+      "star",
+      "benefits"
+    ],
+    "category": "rewards",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:easy-rewards-plus-white": {
+    "keywords": [
+      "easy rewards plus",
+      "staples",
+      "loyalty",
+      "brand mark"
+    ],
+    "category": "rewards",
+    "collection": "general",
+    "format": "full",
+    "colorBehavior": "fixed"
+  },
+  "icon:catalog": {
+    "keywords": [
+      "catalog",
+      "inventory",
+      "navigation",
+      "listing",
+      "directory",
+      "collection"
+    ],
+    "category": "products",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:custom-dashboard": {
+    "keywords": [
+      "custom",
+      "dashboard",
+      "home",
+      "overview",
+      "summary",
+      "analytics"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:dashboard": {
+    "keywords": [
+      "dashboard",
+      "home",
+      "overview",
+      "summary",
+      "analytics"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:manage-widgets": {
+    "keywords": [
+      "manage",
+      "widgets",
+      "dashboard",
+      "components",
+      "modules",
+      "settings"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:my-files": {
+    "keywords": [
+      "my",
+      "files",
+      "action",
+      "resources",
+      "document",
+      "library"
+    ],
+    "category": "content",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:my-projects": {
+    "keywords": [
+      "my",
+      "projects",
+      "tasks",
+      "initiatives",
+      "portfolio",
+      "workspace"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:reposition": {
+    "keywords": [
+      "reposition",
+      "move",
+      "four way arrows",
+      "directional arrows",
+      "arrange"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "full",
+    "colorBehavior": "recolorable"
+  },
+  "icon:arrow-right": {
+    "keywords": [
+      "right arrow",
+      "arrow right",
+      "direction"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:arrow-up": {
+    "keywords": [
+      "up arrow",
+      "arrow up",
+      "direction"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:arrow-down": {
+    "keywords": [
+      "down arrow",
+      "arrow down",
+      "direction"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:caret-left": {
+    "keywords": [
+      "chevron left",
+      "left chevron",
+      "caret left"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:caret-up": {
+    "keywords": [
+      "chevron up",
+      "up chevron",
+      "caret up",
+      "collapse"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:caret-down": {
+    "keywords": [
+      "chevron down",
+      "down chevron",
+      "caret down",
+      "expand",
+      "dropdown"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:caret_left": {
+    "keywords": [
+      "chevron left",
+      "left chevron",
+      "caret left"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:caret_up": {
+    "keywords": [
+      "chevron up",
+      "up chevron",
+      "caret up",
+      "collapse"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:caret_down": {
+    "keywords": [
+      "chevron down",
+      "down chevron",
+      "caret down",
+      "expand",
+      "dropdown"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:caret-thin-left": {
+    "keywords": [
+      "chevron left",
+      "left chevron",
+      "caret left"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:caret-thin-up": {
+    "keywords": [
+      "chevron up",
+      "up chevron",
+      "caret up",
+      "collapse"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:caret-thin-down": {
+    "keywords": [
+      "chevron down",
+      "down chevron",
+      "caret down",
+      "expand",
+      "dropdown"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mini-caret-right": {
+    "keywords": [
+      "chevron right",
+      "right chevron",
+      "caret right"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mini-caret-up": {
+    "keywords": [
+      "chevron up",
+      "up chevron",
+      "caret up",
+      "collapse"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mini-caret-down": {
+    "keywords": [
+      "chevron down",
+      "down chevron",
+      "caret down",
+      "expand",
+      "dropdown"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:thumbs-down": {
+    "keywords": [
+      "thumbs down",
+      "dislike",
+      "disapprove",
+      "negative",
+      "rating",
+      "feedback"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:thumbs-down-selected": {
+    "keywords": [
+      "thumbs down",
+      "dislike",
+      "disapprove",
+      "negative",
+      "selected",
+      "feedback"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:clockwise-thin": {
+    "keywords": [
+      "rotate",
+      "refresh",
+      "redo",
+      "direction",
+      "turn"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:email-scaled": {
+    "keywords": [
+      "email",
+      "envelope",
+      "message",
+      "inbox",
+      "contact"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:more": {
+    "keywords": [
+      "overflow",
+      "ellipsis",
+      "options",
+      "menu",
+      "additional"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "rotated",
+    "colorBehavior": "recolorable"
+  },
+  "icon:scales": {
+    "keywords": [
+      "compare",
+      "comparison",
+      "versus",
+      "opposite arrows",
+      "left",
+      "right"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:eco-feature-gray": {
+    "keywords": [
+      "eco",
+      "feature",
+      "sustainable",
+      "green",
+      "environment",
+      "recycle"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "renamed",
+    "colorBehavior": "fixed"
+  },
+  "icon:women-gray": {
+    "keywords": [
+      "women",
+      "diversity",
+      "supplier",
+      "inclusion",
+      "business"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "renamed",
+    "colorBehavior": "fixed"
+  },
+  "icon:veteran-gray": {
+    "keywords": [
+      "veteran",
+      "military",
+      "diversity",
+      "supplier",
+      "service"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "renamed",
+    "colorBehavior": "fixed"
+  },
+  "icon:small-biz-gray": {
+    "keywords": [
+      "small business",
+      "small biz",
+      "supplier",
+      "store",
+      "open sign",
+      "diversity"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "renamed",
+    "colorBehavior": "fixed"
+  },
+  "icon:minority-gray": {
+    "keywords": [
+      "minority",
+      "diversity",
+      "supplier",
+      "inclusion",
+      "business"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "renamed",
+    "colorBehavior": "fixed"
+  },
+  "icon:lgbtq-gray": {
+    "keywords": [
+      "lgbtq",
+      "pride",
+      "rainbow",
+      "heart",
+      "inclusion",
+      "diversity"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "renamed",
+    "colorBehavior": "fixed"
+  },
+  "icon:eco-id-gray": {
+    "keywords": [
+      "eco id",
+      "sustainable",
+      "environment",
+      "green",
+      "checkmark"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "renamed",
+    "colorBehavior": "fixed"
+  },
+  "icon:disability-gray": {
+    "keywords": [
+      "disability",
+      "inclusion",
+      "diversity",
+      "supplier",
+      "interlocking circles"
+    ],
+    "category": "sustainability",
+    "collection": "diversity",
+    "format": "renamed",
+    "colorBehavior": "fixed"
+  },
+  "icon:billing": {
+    "keywords": [
+      "billing",
+      "coupon",
+      "dollar",
+      "invoice",
+      "finance",
+      "account",
+      "discount",
+      "promotion",
+      "savings",
+      "deal"
+    ],
+    "category": "payment",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:clear": {
+    "keywords": [
+      "reset",
+      "remove",
+      "close",
+      "erase",
+      "cross",
+      "x mark"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:bundler": {
+    "keywords": [
+      "bundle",
+      "products",
+      "package",
+      "combine",
+      "group"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:question-circle": {
+    "keywords": [
+      "question mark",
+      "help",
+      "support",
+      "circle",
+      "faq"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:shield": {
+    "keywords": [
+      "shield",
+      "security",
+      "protection",
+      "safe",
+      "verified",
+      "checkmark",
+      "tick",
+      "success",
+      "complete",
+      "confirm"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:trash": {
+    "keywords": [
+      "trash",
+      "delete",
+      "remove",
+      "discard",
+      "bin"
+    ],
+    "category": "actions",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:conversation-chat-text": {
+    "keywords": [
+      "conversation",
+      "chat",
+      "speech bubbles",
+      "message",
+      "support",
+      "talk"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:reams-alt": {
+    "keywords": [
+      "paper",
+      "sheets",
+      "quantity",
+      "package"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:sheets-alt": {
+    "keywords": [
+      "paper",
+      "pages",
+      "quantity",
+      "ream"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:brightness-alt": {
+    "keywords": [
+      "brightness",
+      "sun",
+      "light",
+      "display",
+      "contrast"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:weight-alt": {
+    "keywords": [
+      "weight",
+      "scale",
+      "measure",
+      "mass",
+      "shipping"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:tags-cash": {
+    "keywords": [
+      "price",
+      "sale",
+      "label",
+      "money",
+      "discount"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:paper-alt": {
+    "keywords": [
+      "paper",
+      "document",
+      "sheet",
+      "supplies"
+    ],
+    "category": "print",
+    "collection": "product",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:grid-outline": {
+    "keywords": [
+      "grid",
+      "tiles",
+      "layout",
+      "view",
+      "gallery"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:caret_right": {
+    "keywords": [
+      "chevron right",
+      "right chevron",
+      "caret right"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-account-manager": {
+    "keywords": [
+      "headset",
+      "headphones",
+      "microphone",
+      "customer service",
+      "support",
+      "consultant"
+    ],
+    "category": "people",
+    "collection": "learn",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-bopis-1-hour": {
+    "keywords": [
+      "store pickup",
+      "one hour",
+      "1 hour",
+      "bopis",
+      "fast",
+      "clock",
+      "time"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-breakroom": {
+    "keywords": [
+      "coffee",
+      "cup",
+      "drink",
+      "beverage",
+      "breakroom",
+      "food"
+    ],
+    "category": "products",
+    "collection": "product",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-bulk": {
+    "keywords": [
+      "bulk",
+      "quantity",
+      "wholesale",
+      "volume",
+      "savings"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-cash-back-rewards": {
+    "keywords": [
+      "cash back",
+      "cashback",
+      "money",
+      "dollar",
+      "savings"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-chat": {
+    "keywords": [
+      "chat",
+      "live",
+      "conversation",
+      "message",
+      "support",
+      "talk"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-complete-selection": {
+    "keywords": [
+      "complete",
+      "selection",
+      "confirm",
+      "choice",
+      "check"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-ink": {
+    "keywords": [
+      "ink",
+      "toner",
+      "printer",
+      "cartridge",
+      "supply"
+    ],
+    "category": "print",
+    "collection": "product",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-ink-and-toner": {
+    "keywords": [
+      "ink",
+      "toner",
+      "printer",
+      "cartridge",
+      "supply"
+    ],
+    "category": "print",
+    "collection": "product",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-invoicing-order-requests": {
+    "keywords": [
+      "invoicing",
+      "order",
+      "requests",
+      "accounting",
+      "invoice",
+      "purchase",
+      "shipment",
+      "checkout",
+      "finance",
+      "billing"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-location": {
+    "keywords": [
+      "location",
+      "pin",
+      "map",
+      "place",
+      "store"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-location-2": {
+    "keywords": [
+      "location",
+      "2",
+      "pin",
+      "map",
+      "place",
+      "store"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-monthly-deals": {
+    "keywords": [
+      "monthly",
+      "promotion",
+      "sale",
+      "savings",
+      "calendar",
+      "date"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-my-account": {
+    "keywords": [
+      "my",
+      "account",
+      "user",
+      "profile",
+      "person",
+      "customer",
+      "avatar"
+    ],
+    "category": "people",
+    "collection": "header",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-notification-alert-update": {
+    "keywords": [
+      "notification",
+      "alert",
+      "update",
+      "bell",
+      "message",
+      "warning",
+      "attention",
+      "refresh",
+      "change",
+      "sync"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-online": {
+    "keywords": [
+      "computer",
+      "accessories",
+      "technology",
+      "laptop",
+      "device",
+      "electronics"
+    ],
+    "category": "products",
+    "collection": "product",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-pack-and-ship": {
+    "keywords": [
+      "hand truck",
+      "dolly",
+      "package",
+      "mail",
+      "parcel"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-paper": {
+    "keywords": [
+      "paper",
+      "document",
+      "sheet",
+      "supplies"
+    ],
+    "category": "print",
+    "collection": "product",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-print-promo": {
+    "keywords": [
+      "brochure",
+      "folded",
+      "paper",
+      "marketing"
+    ],
+    "category": "print",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-productivity": {
+    "keywords": [
+      "work",
+      "efficiency",
+      "performance",
+      "tasks",
+      "business"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-reorder": {
+    "keywords": [
+      "reorder",
+      "repeat",
+      "purchase",
+      "list",
+      "restock"
+    ],
+    "category": "shipping",
+    "collection": "header",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-savings": {
+    "keywords": [
+      "discount",
+      "money",
+      "deal",
+      "price",
+      "promotion"
+    ],
+    "category": "rewards",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-shopping-cart": {
+    "keywords": [
+      "shopping cart",
+      "checkout",
+      "basket",
+      "order"
+    ],
+    "category": "shopping",
+    "collection": "header",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-store-orders": {
+    "keywords": [
+      "store",
+      "orders",
+      "retail",
+      "location",
+      "building",
+      "purchase",
+      "shipment",
+      "checkout"
+    ],
+    "category": "shopping",
+    "collection": "mmx",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-team": {
+    "keywords": [
+      "team",
+      "shared",
+      "group",
+      "users",
+      "collaboration",
+      "person",
+      "account",
+      "profile",
+      "customer"
+    ],
+    "category": "people",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-technology": {
+    "keywords": [
+      "computer",
+      "accessories",
+      "laptop",
+      "device",
+      "electronics"
+    ],
+    "category": "technology",
+    "collection": "product",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:money-back-guarentee": {
+    "keywords": [
+      "money back guarantee",
+      "refund",
+      "assurance",
+      "badge",
+      "award"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:account-manager": {
+    "keywords": [
+      "product search",
+      "catalog",
+      "list",
+      "products",
+      "magnifying glass"
+    ],
+    "category": "people",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:history": {
+    "keywords": [
+      "history",
+      "reorder",
+      "recent",
+      "time",
+      "past",
+      "activity",
+      "repeat",
+      "purchase",
+      "list",
+      "restock"
+    ],
+    "category": "interface",
+    "collection": "header",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:ink-level": {
+    "keywords": [
+      "ink",
+      "level",
+      "toner",
+      "printer",
+      "cartridge",
+      "supply"
+    ],
+    "category": "print",
+    "collection": "product",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:membership": {
+    "keywords": [
+      "membership",
+      "shared",
+      "user",
+      "badge",
+      "rewards",
+      "account",
+      "program",
+      "person",
+      "profile",
+      "customer"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mmx-chat": {
+    "keywords": [
+      "chat",
+      "live",
+      "conversation",
+      "message",
+      "support",
+      "talk"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:call-us": {
+    "keywords": [
+      "headset",
+      "headphones",
+      "microphone",
+      "customer service",
+      "support",
+      "consultant"
+    ],
+    "category": "communication",
+    "collection": "learn",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:move-to": {
+    "keywords": [
+      "transfer",
+      "relocate",
+      "organize",
+      "move",
+      "arrow",
+      "left"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:get-it-today": {
+    "keywords": [
+      "same day",
+      "pickup",
+      "delivery",
+      "fast",
+      "available",
+      "clock",
+      "time"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:settings": {
+    "keywords": [
+      "settings",
+      "gear",
+      "preferences",
+      "configure",
+      "options"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:cog-outline": {
+    "keywords": [
+      "settings",
+      "gear",
+      "preferences",
+      "configure",
+      "options"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:discount-bubble": {
+    "keywords": [
+      "discount",
+      "bubble",
+      "square",
+      "sale",
+      "coupon",
+      "savings",
+      "promotion"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-customer-service": {
+    "keywords": [
+      "headset",
+      "headphones",
+      "microphone",
+      "customer service",
+      "support",
+      "consultant"
+    ],
+    "category": "services",
+    "collection": "learn",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-delivery": {
+    "keywords": [
+      "delivery",
+      "truck",
+      "transport",
+      "order",
+      "vehicle"
+    ],
+    "category": "shipping",
+    "collection": "double",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:mkt-furniture": {
+    "keywords": [
+      "furniture",
+      "chair",
+      "desk",
+      "office",
+      "workspace"
+    ],
+    "category": "products",
+    "collection": "product",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:navigate": {
+    "keywords": [
+      "navigate",
+      "location",
+      "direction",
+      "route",
+      "arrow",
+      "map",
+      "pin",
+      "place",
+      "store"
+    ],
+    "category": "navigation",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:list": {
+    "keywords": [
+      "list",
+      "hamburger",
+      "items",
+      "menu",
+      "tasks",
+      "rows",
+      "navigation",
+      "drawer",
+      "three lines"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:organization": {
+    "keywords": [
+      "organization",
+      "shared",
+      "user",
+      "company",
+      "team",
+      "business",
+      "hierarchy",
+      "person",
+      "account",
+      "profile"
+    ],
+    "category": "people",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:promotion-membership": {
+    "keywords": [
+      "promotion",
+      "membership",
+      "badge",
+      "sale",
+      "offer",
+      "discount",
+      "marketing",
+      "rewards",
+      "account",
+      "program"
+    ],
+    "category": "shopping",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:speedy-email": {
+    "keywords": [
+      "speedy",
+      "email",
+      "envelope",
+      "message",
+      "inbox",
+      "contact"
+    ],
+    "category": "communication",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:sun": {
+    "keywords": [
+      "sun",
+      "brightness",
+      "light",
+      "day",
+      "weather",
+      "display",
+      "contrast"
+    ],
+    "category": "interface",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:union": {
+    "keywords": [
+      "scheduled delivery",
+      "delivery frequency",
+      "subscription",
+      "repeat delivery",
+      "package",
+      "clock"
+    ],
+    "category": "shipping",
+    "collection": "sparq",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:update-cart": {
+    "keywords": [
+      "update",
+      "refresh",
+      "change",
+      "sync",
+      "new",
+      "shopping cart",
+      "checkout",
+      "basket",
+      "order"
+    ],
+    "category": "shopping",
+    "collection": "header",
+    "format": "renamed",
+    "colorBehavior": "recolorable"
+  },
+  "icon:delivery-truck": {
+    "keywords": [
+      "delivery",
+      "truck",
+      "transport",
+      "order",
+      "vehicle"
+    ],
+    "category": "shipping",
+    "collection": "double",
+    "format": "composite",
+    "colorBehavior": "recolorable"
+  },
+  "icon:delivery-vehicle": {
+    "keywords": [
+      "delivery",
+      "vehicle",
+      "truck",
+      "transport",
+      "order"
+    ],
+    "category": "shipping",
+    "collection": "double",
+    "format": "composite",
+    "colorBehavior": "recolorable"
+  },
+  "icon:saved-printer": {
+    "keywords": [
+      "saved printer",
+      "checkmark",
+      "confirmed"
+    ],
+    "category": "print",
+    "collection": "double",
+    "format": "composite",
+    "colorBehavior": "fixed"
+  },
+  "icon:saved-printer-white": {
+    "keywords": [
+      "saved printer",
+      "checkmark",
+      "confirmed"
+    ],
+    "category": "print",
+    "collection": "double",
+    "format": "composite",
+    "colorBehavior": "fixed"
+  },
+  "icon:added-printer": {
+    "keywords": [
+      "add printer",
+      "plus",
+      "new"
+    ],
+    "category": "print",
+    "collection": "double",
+    "format": "composite",
+    "colorBehavior": "fixed"
+  },
+  "icon:added-printer-white": {
+    "keywords": [
+      "add printer",
+      "plus",
+      "new"
+    ],
+    "category": "print",
+    "collection": "double",
+    "format": "composite",
+    "colorBehavior": "fixed"
+  },
+  "icon:ars": {
+    "keywords": [
+      "auto restock",
+      "subscription",
+      "repeat",
+      "delivery",
+      "reorder"
+    ],
+    "category": "shipping",
+    "collection": "double",
+    "format": "composite",
+    "colorBehavior": "fixed"
+  },
+  "icon:ars-gray": {
+    "keywords": [
+      "auto restock",
+      "subscription",
+      "repeat",
+      "delivery",
+      "reorder"
+    ],
+    "category": "shipping",
+    "collection": "double",
+    "format": "composite",
+    "colorBehavior": "fixed"
+  },
+  "icon:added-to-list-color": {
+    "keywords": [
+      "added",
+      "list",
+      "color",
+      "items",
+      "menu",
+      "tasks",
+      "rows"
+    ],
+    "category": "actions",
+    "collection": "double",
+    "format": "composite",
+    "colorBehavior": "fixed"
+  },
+  "icon:positive-check": {
+    "keywords": [
+      "positive",
+      "checkmark",
+      "tick",
+      "success",
+      "complete",
+      "confirm",
+      "selected"
+    ],
+    "category": "actions",
+    "collection": "double",
+    "format": "composite",
+    "colorBehavior": "fixed"
+  },
+  "icon:number": {
+    "keywords": [
+      "numeric",
+      "digit",
+      "count",
+      "badge",
+      "value"
+    ],
+    "category": "interface",
+    "collection": "general",
+    "format": "standard",
+    "colorBehavior": "recolorable"
+  },
+  "logo:staple": {
+    "keywords": [
+      "staples",
+      "brand mark",
+      "logo"
+    ],
+    "category": "brands",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "recolorable"
+  },
+  "logo:apple-pay": {
+    "keywords": [
+      "apple pay",
+      "checkout",
+      "digital wallet",
+      "mobile payment"
+    ],
+    "category": "payment",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "fixed"
+  },
+  "logo:staples-logo": {
+    "keywords": [
+      "staples",
+      "wordmark",
+      "logo"
+    ],
+    "category": "brands",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "recolorable"
+  },
+  "logo:header-desktop-sa-logo": {
+    "keywords": [
+      "staples business",
+      "business advantage",
+      "sba",
+      "sa",
+      "logo"
+    ],
+    "category": "brands",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "fixed"
+  },
+  "logo:staples-business-advantage-logo": {
+    "keywords": [
+      "staples business",
+      "business advantage",
+      "sba",
+      "logo"
+    ],
+    "category": "brands",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "fixed"
+  },
+  "logo:easy-rewards": {
+    "keywords": [
+      "easy rewards",
+      "staples",
+      "loyalty",
+      "program",
+      "logo"
+    ],
+    "category": "rewards",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "recolorable"
+  },
+  "logo:easy-rewards-card": {
+    "keywords": [
+      "easy rewards",
+      "staples",
+      "loyalty card",
+      "rewards card",
+      "membership card"
+    ],
+    "category": "rewards",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "fixed"
+  },
+  "logo:paypal": {
+    "keywords": [
+      "paypal",
+      "pay pal",
+      "checkout",
+      "digital wallet"
+    ],
+    "category": "payment",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "fixed"
+  },
+  "logo:easy-rewards-logo": {
+    "keywords": [
+      "easy rewards",
+      "staples",
+      "loyalty",
+      "program",
+      "logo"
+    ],
+    "category": "rewards",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "recolorable"
+  },
+  "logo:illustrated-truck": {
+    "keywords": [
+      "staples",
+      "delivery truck",
+      "vehicle",
+      "illustration"
+    ],
+    "category": "shipping",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "fixed"
+  },
+  "logo:illustrated-store": {
+    "keywords": [
+      "staples",
+      "store",
+      "retail",
+      "building",
+      "map pin"
+    ],
+    "category": "shopping",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "fixed"
+  },
+  "logo:reward-points": {
+    "keywords": [
+      "reward points",
+      "coins",
+      "confetti",
+      "celebration",
+      "gift"
+    ],
+    "category": "rewards",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "fixed"
+  },
+  "logo:points-celebration": {
+    "keywords": [
+      "reward points",
+      "coins",
+      "confetti",
+      "celebration",
+      "gift"
+    ],
+    "category": "rewards",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "fixed"
+  },
+  "logo:shopping-rewards": {
+    "keywords": [
+      "shopping rewards",
+      "shopping cart",
+      "coins",
+      "points",
+      "loyalty"
+    ],
+    "category": "rewards",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "fixed"
+  },
+  "logo:sa-logo": {
+    "keywords": [
+      "staples",
+      "brand mark",
+      "circle",
+      "logo"
+    ],
+    "category": "brands",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "recolorable"
+  },
+  "logo:klarna": {
+    "keywords": [
+      "klarna",
+      "checkout",
+      "buy now pay later",
+      "bnpl",
+      "installments"
+    ],
+    "category": "payment",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "fixed"
+  },
+  "logo:staples-easy-rewards": {
+    "keywords": [
+      "staples",
+      "easy rewards",
+      "loyalty",
+      "program",
+      "logo"
+    ],
+    "category": "rewards",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "fixed"
+  },
+  "logo:staples-easy-rewards-plus": {
+    "keywords": [
+      "staples",
+      "easy rewards plus",
+      "loyalty",
+      "membership",
+      "logo"
+    ],
+    "category": "rewards",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "fixed"
+  },
+  "logo:easy-rewards-plus-stacked": {
+    "keywords": [
+      "staples",
+      "easy rewards plus",
+      "loyalty",
+      "membership",
+      "stacked",
+      "logo"
+    ],
+    "category": "rewards",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "fixed"
+  },
+  "logo:easy-rewards-plus": {
+    "keywords": [
+      "staples",
+      "easy rewards plus",
+      "loyalty",
+      "membership",
+      "logo"
+    ],
+    "category": "rewards",
+    "collection": "logo",
+    "format": "large",
+    "colorBehavior": "fixed"
+  }
+}

@@ -1,0 +1,168 @@
+$asset-path: '../../assets' !default;
+
+@font-face {
+  font-family: Motiva;
+  font-display: swap;
+  src:
+    url('#{$asset-path}/motivasans-regular-webfont.woff2') format('woff2'),
+    url('#{$asset-path}/motivasans-regular-webfont.woff') format('woff');
+}
+
+@font-face {
+  font-family: Motiva-Italic;
+  font-display: swap;
+  src:
+    url('#{$asset-path}/motivasans-regularitalic-webfont.woff2') format('woff2'),
+    url('#{$asset-path}/motivasans-regularitalic-webfont.woff') format('woff');
+}
+
+@font-face {
+  font-family: Motiva-Light;
+  font-display: swap;
+  src:
+    url('#{$asset-path}/motivasans-light-webfont.woff2') format('woff2'),
+    url('#{$asset-path}/motivasans-light-webfont.woff') format('woff');
+}
+
+@font-face {
+  font-family: Motiva-Light-Italic;
+  font-display: swap;
+  src:
+    url('#{$asset-path}/motivasans-lightitalic-webfont.woff2') format('woff2'),
+    url('#{$asset-path}/motivasans-lightitalic-webfont.woff') format('woff');
+}
+
+@font-face {
+  font-family: Motiva-Medium;
+  font-display: swap;
+  src:
+    url('#{$asset-path}/motivasans-medium-webfont.woff2') format('woff2'),
+    url('#{$asset-path}/motivasans-medium-webfont.woff') format('woff');
+}
+
+@font-face {
+  font-family: Motiva-Medium-Italic;
+  font-display: swap;
+  src:
+    url('#{$asset-path}/motivasans-mediumitalic-webfont.woff2') format('woff2'),
+    url('#{$asset-path}/motivasans-mediumitalic-webfont.woff') format('woff');
+}
+
+@font-face {
+  font-family: Motiva-Bold;
+  font-display: swap;
+  src:
+    url('#{$asset-path}/motivasans-bold-webfont.woff2') format('woff2'),
+    url('#{$asset-path}/motivasans-bold-webfont.woff') format('woff');
+}
+
+@font-face {
+  font-family: Motiva-Bold-Italic;
+  font-display: swap;
+  src:
+    url('#{$asset-path}/motivasans-bolditalic-webfont.woff2') format('woff2'),
+    url('#{$asset-path}/motivasans-bolditalic-webfont.woff') format('woff');
+}
+
+@font-face {
+  font-family: Motiva-Black;
+  font-display: swap;
+  src: url('#{$asset-path}/motivasans-black-webfont.woff') format('woff');
+}
+
+@font-face {
+  font-family: Motiva-Black-Italic;
+  font-display: swap;
+  src: url('#{$asset-path}/motivasans-blackitalic-webfont.woff') format('woff');
+}
+
+@font-face {
+  font-family: Motiva-Extra-Bold;
+  font-display: swap;
+  src:
+    url('#{$asset-path}/motivasans-extrabold-webfont.woff2') format('woff2'),
+    url('#{$asset-path}/motivasans-extrabold-webfont.woff') format('woff');
+}
+
+@font-face {
+  font-family: Motiva-Extra-Bold-Italic;
+  font-display: swap;
+  src:
+    url('#{$asset-path}/motivasans-extrabolditalic-webfont.woff2') format('woff2'),
+    url('#{$asset-path}/motivasans-extrabolditalic-webfont.woff') format('woff');
+}
+
+@font-face {
+  font-family: Rocket-Clouds;
+  font-display: swap;
+  src:
+    url('#{$asset-path}/rocket-clouds.woff2') format('woff2'),
+    url('#{$asset-path}/rocket-clouds.woff') format('woff');
+}
+
+@font-face {
+  font-family: Rocket-Clouds-Italic;
+  font-display: swap;
+  src:
+    url('#{$asset-path}/rocket-clouds-italic.woff2') format('woff2'),
+    url('#{$asset-path}/rocket-clouds-italic.woff') format('woff');
+}
+
+@font-face {
+  font-family: text-security-disc;
+  src:
+    url("#{$asset-path}/text-security-disc.eot"),
+    url("#{$asset-path}/text-security-disc.eot?#iefix") format("embedded-opentype"),
+    url("#{$asset-path}/text-security-disc.woff") format("woff"),
+    url("#{$asset-path}/text-security-disc.ttf") format("truetype"),
+    url("#{$asset-path}/text-security-disc.svg#text-security") format("svg");
+}
+
+@font-face {
+  font-family: Norms;
+  font-display: swap;
+  src:
+    url('#{$asset-path}/norms.woff') format('woff'),
+    url('#{$asset-path}/norms.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: Norms-Bold;
+  font-display: swap;
+  src:
+    url('#{$asset-path}/norms-bold.woff') format('woff'),
+    url('#{$asset-path}/norms-bold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: Norms-Extra-Bold;
+  font-display: swap;
+  src:
+    url('#{$asset-path}/norms-extrabold.woff') format('woff'),
+    url('#{$asset-path}/norms-extrabold.woff2') format('woff2');
+}
+
+h1 {
+  font-size: 22px;
+  font-family: Motiva-Bold, Helvetica, Arial, sans-serif;
+}
+
+h2 {
+  font-size: 18px;
+  font-family: Motiva-Bold, Helvetica, Arial, sans-serif;
+}
+
+h3 {
+  font-size: 16px;
+  font-family: Motiva-Bold, Helvetica, Arial, sans-serif;
+}
+
+h4 {
+  font-size: 24px;
+  font-family: Motiva-Bold, Helvetica, Arial, sans-serif;
+}
+
+h5 {
+  font-size: 24px;
+  font-family: Motiva-Light, Helvetica, Arial, sans-serif;
+}

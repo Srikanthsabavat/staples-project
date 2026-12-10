@@ -1,0 +1,549 @@
+{
+  "health": {
+    "route": "/health",
+    "adminRoute": "/admin/health",
+    "stateConfigFileName": "admin-health-state.json",
+    "adminHealthUpdateAllowRoles": [
+      "ADMIN",
+      "DEVOP",
+      "CICD"
+    ],
+    "useAdminHealthForGeneric": true
+  },
+  "security": {
+    "helmet": {
+      "contentSecurityPolicy": null,
+      "expectCt": false,
+      "referrerPolicy": false,
+      "hsts": false,
+      "noSniff": true,
+      "dnsPrefetchControl": true,
+      "ieNoOpen": true,
+      "frameguard": false,
+      "permittedCrossDomainPolicies": false,
+      "hidePoweredBy": true,
+      "xssFilter": true
+    },
+    "token": {
+      "cookie": "ctx-token",
+      "header": "x-ctx-token",
+      "algorithm": "HS256",
+      "encryption": "aes-256-ctr",
+      "salt": "b0490492e4e6f5c3410e5477aaca56dd",
+      "saltiv": "f1bb38bbd7ad2dde3d149f1c5270fdb58bf8598bb6459c0c957540f9082e285a",
+      "iv": "108138e8253634ec64d8414bbb6535c6",
+      "ivcrypto": true,
+      "ttl": 31540000000,
+      "session": {
+        "ttl": 3600,
+        "sbaTTL": 3600
+      },
+      "expiryttl": 1,
+      "isHttpOnlyTypeCookie": false
+    },
+    "csrf": {
+      "key": "_csrf",
+      "Path": "/"
+    },
+    "enableCsrf": false,
+    "headers": {
+      "deviceId": "x-device-id",
+      "traceHeader": "x-b3-traceid",
+      "xReqAppName": "x-req-app-name",
+      "xStaplesCanary": "x-stpl-canary",
+      "session": {
+        "legacySessionHeader": "sm_serversessionid",
+        "sessionHeader": "smserversessionid",
+        "legacy": "smsession",
+        "legacyCookie": "SMSESSION",
+        "sbaLegacy": "sasession",
+        "sbaLegacyCookie": "SASESSION",
+        "forge": "dcsso",
+        "forgeCookie": "dcsso",
+        "pingSBACookie": "PA.SBA",
+        "pingSDCCookie": "PA.SDC",
+        "invalidate": [
+          "^LOGGEDOFF$"
+        ],
+        "logoutSessionCookieValue": "LOGGEDOFF"
+      },
+      "canSendDeviceIdHeaderInRequest": true,
+      "allowCanaryHeaderInRequest": true,
+      "traceIdLength": 16
+    },
+    "device": {
+      "cookie": "xdeviceid",
+      "ttl": 15552000000,
+      "enabled": true,
+      "overrideInitializedDeviceCookie": false,
+      "isHttpOnlyTypeCookie": false
+    },
+    "whitelists": [
+      "staples.ca",
+      "staples.com",
+      "staplesadvantage.com",
+      "hitouch",
+      "hitouchbusinessservices.com",
+      "ediversitynetwork.com",
+      "arsreclabel.com"
+    ],
+    "cors": {
+      "origin": [
+        "/staples.com/i",
+        "/staples.ca/i",
+        "/staplesadvantage.com/i",
+        "/hitouch/i",
+        "/hitouchbusinessservices.com/i",
+        "/ediversitynetwork.com/i",
+        "/www.arsreclabel.com/i"
+      ]
+    }
+  },
+  "locale": {
+    "DOTCOM": {
+      "default": "en-US",
+      "supported": [
+        "en-US"
+      ]
+    },
+    "SBA": {
+      "default": "en-US",
+      "supported": [
+        "en-US"
+      ]
+    },
+    "CANADA": {
+      "default": "en-CA",
+      "supported": [
+        "en-CA",
+        "fr-CA"
+      ]
+    }
+  },
+  "tenant": {
+    "default": "DOTCOM",
+    "rules": [
+      {
+        "tenant": "DOTCOM",
+        "pattern": "staples\\.com$"
+      },
+      {
+        "tenant": "SBA",
+        "pattern": "(sba|business|advantage|ediversitynetwork|hitouch|southwestordering).*\\.com$"
+      },
+      {
+        "tenant": "CANADA",
+        "pattern": "\\.ca$"
+      },
+      {
+        "tenant": "QUILL",
+        "pattern": "quill\\.com$"
+      }
+    ]
+  },
+  "logs": {
+    "info": "info.log",
+    "warn": "warn.log",
+    "error": "error.log",
+    "access": "access.log",
+    "location": {
+      "access": "./config"
+    },
+    "writeLogsToFiles": false,
+    "allowHealthRouteAccessLogs": false,
+    "allowAccessLogs": true,
+    "infoLogJWTObjectProperties": [
+      "client_id",
+      "user_name",
+      "routeId",
+      "routeType",
+      "flowType",
+      "flowId",
+      "sub",
+      "accountNumber",
+      "division",
+      "billToId",
+      "shipToId"
+    ],
+    "accessLogFormat": ":remote-addr - :remote-user [:date[iso]] :method \":url\" HTTP/:http-version :status :res[content-length] \":referrer\" \":user-agent\" [trace=:traceId, device=:deviceId, tenant=:tenant requestAppName=\":req[x-req-app-name]\" canary=:canary loggedIn=:isLoggedIn ctxCookieCount=:ctxCookieCount] :response-time"
+  },
+  "nephos": {
+    "auth": {
+      "timeout": 2000,
+      "cacheJwt": true,
+      "reUseClientJwtFromRequest": true,
+      "userEnv": "x-gus-env",
+      "protocol": "https",
+      "host": "nephos-qe-sec.az.staples.com",
+      "username": "iris-client",
+      "password": "r0nkBYgrjlXbzXBT",
+      "endpoint": "/oauth/token"
+    },
+    "serviceAgentOptions": {
+      "keepAlive": true,
+      "maxSockets": 1024,
+      "maxFreeSockets": 1024,
+      "keepAliveMsecs": 1000
+    },
+    "allowSelfSignedCert": true,
+    "jwtCacheKey": "serviceJwt",
+    "localCacheExpireTTLSec": 30,
+    "allowRequestTimeLineLog": false,
+    "configEnvRegionPattern": "%%ENV_REGION%%",
+    "resolveWithFullResponse": true,
+    "protocol": "https",
+    "aTierHost": "nephos-qe-tiera.az.staples.com",
+    "openHost": "nephos-%%ENV_REGION%%-open.az.staples.com",
+    "secureHost": "nephos-%%ENV_REGION%%-pci.az.staples.com"
+  },
+  "preview": {
+    "param": "previewDay",
+    "header": "X-Preview-Day"
+  },
+  "cache": {
+    "type": "lru",
+    "max": 10000,
+    "ttl": 3600
+  },
+  "instrumentation": {
+    "initNewRelic": false,
+    "newRelic": {
+      "app_name": "iris-node-common",
+      "agent_enabled": false,
+      "labels": "Platform:TierA",
+      "attributes": {
+        "enabled": true,
+        "exclude": [],
+        "include": []
+      },
+      "distributed_tracing": {
+        "enabled": false
+      },
+      "error_collector": {
+        "enabled": true,
+        "ignore_status_codes": []
+      },
+      "high_security": true,
+      "license_key": "1e78df292d8808b44cfd497f3c47df6ff58dcc26",
+      "logging": {
+        "enabled": true,
+        "level": "info"
+      },
+      "rules": {
+        "ignore": [
+          "^/health",
+          "^/admin/health*"
+        ]
+      }
+    },
+    "newRelicNoConfigurationFile": true
+  },
+  "parsers": {
+    "body": {
+      "enable": true,
+      "jsonOptions": {},
+      "urlEncodedOptions": {
+        "extend": false
+      }
+    },
+    "cookie": {
+      "enable": true,
+      "cookieOptions": {}
+    }
+  },
+  "agent": {
+    "timeout": 15000
+  },
+  "rtm": {
+    "user": "rtm",
+    "password": "1r1$"
+  },
+  "headersToLog": [
+    "x-b3-traceid",
+    "x-device-id",
+    "jsessionid",
+    "tenantid",
+    "x-req-app-name",
+    "x-stpl-canary",
+    "x-stpl-env",
+    "user-agent",
+    "x-stpl-iam",
+    "loyalty-Identifier"
+  ],
+  "cloudEnabled": true,
+  "sessionipa": {
+    "timeout": 1000
+  },
+  "base64Enabled": true,
+  "server": {
+    "appNameLocationChange": true,
+    "httpPort": 3000,
+    "defaultHttpPort": 3010,
+    "httpsPort": 3000,
+    "defaultHttpsPort": 3000,
+    "certPassPhrase": "Staples@1234",
+    "gracefulShutdownTime": 10000,
+    "healthStatus": false,
+    "interceptor": {
+      "enableAppResponseSkipInterceptor": false,
+      "enableRequestTimeoutInterceptor": true,
+      "enableResponseTimeoutInterceptor": true,
+      "serverRequestTimeoutTime": 15000,
+      "serverResponseTimeoutTime": 15000,
+      "requestTimeoutStatusCode": 408,
+      "responseTimeoutStatusCode": 504
+    }
+  },
+  "clientProxies": {
+    "enable": false
+  },
+  "sbaAzureRamp": {
+    "isEnabled": true,
+    "webToggleName": "AZURE_TRAFFIC_REDIRECT",
+    "cookieName": "dc",
+    "cookieOptions": {
+      "path": "/",
+      "maxAge": 7776000000,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "none"
+    }
+  },
+  "logLevel": "DEBUG",
+  "connections": {
+    "default": {
+      "routes": {
+        "cors": false
+      }
+    }
+  },
+  "clientConfiguration": {
+    "dotcom": {
+      "DASHBOARD_URL": "https://qarewards.staples.com/SRC/Login.do",
+      "RECYCLE_INK_TONER_URL": "https://qarewards.staples.com/SRC/RecycleInkAndToner.do",
+      "RCEIPT_URL": "https://qarewards.staples.com/SRC/AddReceipt.do",
+      "PURCHASE_DETAILS_URL": "https://qarewards.staples.com/SRC/ViewPurchaseDetails.do",
+      "YTD_SUMMARY_URL": "https://qarewards.staples.com/SRC/YTDSummary.do",
+      "INK_REWARDS_SUMMARY_URL": "https://qarewards.staples.com/SRC/InkRewardsSummary.do",
+      "HISTORY_URL": "https://qarewards.staples.com/SRC/RewardsSummary.do",
+      "PRINT_COUPON": "https://qarewards.staples.com/SRC/PrintAllCheck.do",
+      "PRINT_NON_REWARDS_COUPON": "https://qarewards.staples.com/SRC/CouponWallet.do"
+    },
+    "sba": {},
+    "subprogram": {
+      "vendorList": [
+        "toast",
+        "chamberofcommerce",
+        "ipostal1",
+        "wiseher",
+        "wiseherexperts"
+      ]
+    },
+    "rewardscenter": {
+      "path": "/grs/rewards/sr/rewardscenter",
+      "dateType": {
+        "yearType": "DateRange",
+        "monthType": "Monthly"
+      }
+    },
+    "classroomRewards": {
+      "path": "/classroomrewards/teacher/enroll?"
+    },
+    "rewardsProfile": {
+      "path": "/grs/rewards/sr/profile"
+    },
+    "printRewards": {
+      "path": "/grs/rewards/sr/printrewards"
+    }
+  },
+  "applicationConfig": {
+    "api": {
+      "nephos": {
+        "path": "https://nephos-qa-open.staples.com"
+      },
+      "publicAPIList": [
+        "/rewards/common/api/subprogram/getProfileInfoByEmailID",
+        "/rewards/common/api/subprogram/createAccountAndEnroll",
+        "/rewards/common/api/subprogram/enrollsubprogram"
+      ],
+      "rewards-get-profile-information": {
+        "path": "/v1/profile",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierc-rewards"
+      },
+      "rewards-update-profile": {
+        "path": "/v1/profile/update",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierc-rewards"
+      },
+      "rewards-get-associated-account-details": {
+        "path": "/v1/associatedAccount",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierc-rewards"
+      },
+      "get-profile-information-by-emailid": {
+        "path": "/v1/rewards/accountinfo",
+        "grindType": "email",
+        "timeout": 500,
+        "limit": 40,
+        "sendEmail": true,
+        "serviceName": "gp-api-tierc-rewards"
+      },
+      "enroll-subprogram": {
+        "path": "/v2/enrollSubprogram",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierc-rewards"
+      },
+      "create-account": {
+        "path": "/v1/rewards/account",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierb-rewards",
+        "forceEnroll": "",
+        "suppressWelcomeMail": "Y",
+        "digitalRecipt": "Y"
+      },
+      "unlink-subaccount": {
+        "path": "/v1/unlink",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierc-rewards"
+      },
+      "create-account-and-program-enroll": {
+        "path": "/v2/rewards/program",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierc-rewards",
+        "forceEnroll": "",
+        "suppressWelcomeMail": "Y",
+        "digitalRecipt": "Y"
+      },
+      "ink-toner-summary": {
+        "path": "/v1/inkrecyclesummary",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierc-rewards",
+        "channel": "Online",
+        "dateRangeType": "DateRange",
+        "monthType": "Monthly"
+      },
+      "ytd-summary-details": {
+        "path": "/v1/ytdSpendSummary",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierc-rewards",
+        "channel": "Online",
+        "dateRangeType": "DateRange",
+        "monthType": "Monthly"
+      },
+      "rewards-summary": {
+        "path": "/v1/rewardsSummary",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierc-rewards",
+        "channel": "Online",
+        "grindType": "SUMMARY",
+        "dateRangeType": "DateRange",
+        "monthType": "Monthly"
+      },
+      "rewards-coupons": {
+        "path": "/v2/couponsinfo",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierb-rewards",
+        "channel": "Online",
+        "couponTypeAll": "all",
+        "couponInfoType": "couponInfo",
+        "couponCallThreshold": 3
+      },
+      "get-customer-rewards-info": {
+        "path": "/v2/customerRewardsInfo",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierc-rewards",
+        "channel": "Online",
+        "grindType": "ALL"
+      },
+      "get-freeskus-received": {
+        "pathDataRange": "/v1/sku/DateRange/redemptionHistory",
+        "typeDateRange": "Monthly",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierc-rewards",
+        "redemptionStatus": "FULFILLED"
+      },
+      "generate-shipping-label-recycleInkToner": {
+        "wsdlLink": "https://www.therecyclingsite.com/LabelRequest.asmx?wsdl",
+        "skuLabel": "EINKARS",
+        "shippingLabel": "0f4ea5e2-6998-4dec-934d-04689aa06bb9"
+      },
+      "validate-user-lable-info": {
+        "path": "/v1/saveUserLabelInfo",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierc-rewards",
+        "skuLabel": "EINKARS"
+      },
+      "ink-recycle-eligibility": {
+        "path": "/v1/inkRecycleEligibility",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierc-rewards",
+        "skuLabel": "EINKARS"
+      },
+      "add-receipts": {
+        "path": "/v1/rewards/addReceipt",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierb-rewards",
+        "type": "R"
+      },
+      "service-auth-api": {
+        "path": "nephos-qa-sec.staples.com/oauth/token",
+        "username": "ecuf-client",
+        "password": "5p0hTbwkZad2fuWi",
+        "timeout": 1000,
+        "tokenTimeout": 25
+      },
+      "purchase-details": {
+        "path": "/v1/rewards/purchasedetails",
+        "pathv2": "/v1/rewards/purchasedetailsV2",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierc-rewards",
+        "grindType": "ALL",
+        "type": "DateRange",
+        "channel": "",
+        "rowcount": 50
+      },
+      "purchase-trans-details": {
+        "path": "/v1/rewards/purchaseTransDetails",
+        "timeout": 500,
+        "limit": 40,
+        "serviceName": "gp-api-tierc-rewards"
+      },
+      "store-locator-api": {
+        "path": "/v1/storelocator/storeSearch",
+        "serviceName": "gp-api-tierc-store-locator",
+        "locale": "en_US",
+        "timeout": 500,
+        "limit": 40
+      }
+    },
+    "cloverSoapIntegration": {
+      "errorWarningMessagePath": "https://www.therecyclingsite.com/SingleItemShipment.aspx?"
+    }
+  },
+  "rhel8Node18": {
+    "enable": false,
+    "createServerOptions": {
+      "keepAlive": true,
+      "keepAliveTimeout": 31000,
+      "headersTimeout": 32000
+    }
+  }
+}

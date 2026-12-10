@@ -1,0 +1,86 @@
+# ================================================================
+# BROWSERSLIST CONFIGURATION - HYBRID MODE (DEFAULT)
+# ================================================================
+# This file defines browser targets for transpilation and autoprefixing.
+# Babel, PostCSS, and other tools automatically read this file.
+#
+# CURRENT MODE: HYBRID (Single build supporting both ES5 and ES6 browsers)
+#
+# HOW IT WORKS:
+#   - Single .next build output serves ALL browsers
+#   - Babel transpiles ES6 syntax to ES5 (arrow functions, classes, etc.)
+#   - Next.js 15 provides automatic polyfills via nomodule strategy
+#   - Modern ES6+ browsers work fine with ES5 code
+#   - Legacy ES5 browsers (Chrome 49+, Firefox 52+, Safari 10+) also work
+#   - NO IE11 support (per requirements)
+#
+# WHY NO CORE-JS NEEDED:
+#   - Next.js 15 includes built-in polyfills (Promise, fetch, Object.assign)
+#   - Uses nomodule strategy: <script nomodule> loads polyfill bundle for legacy
+#   - Our Babel config only does syntax transforms, not polyfilling
+#
+# WHY HYBRID MODE:
+#   - Simplest deployment: one build, one .next directory
+#   - ~95% of users on modern browsers, ~5% on legacy
+#   - Modern browsers run ES5 code efficiently (minimal overhead)
+#   - Legacy browsers get full compatibility without separate builds
+#
+# BUNDLE SIZE IMPACT:
+#   - Hybrid (ES5): ~450KB gzipped (serves all browsers)
+#   - ES6-only:     ~350KB gzipped (~20-30% smaller, modern browsers only)
+#
+# ================================================================
+# TO SWITCH TO ES6 ONLY (Future - when legacy browser share drops):
+# ================================================================
+#   1. Replace [production] section below with [modern] targets
+#   2. Or rename [modern] to [production] and delete old [production]
+#   3. Rebuild: npm run build
+#   4. Test on target browsers before deploying
+#
+#   Benefits of ES6-only:
+#   - ~20-30% smaller bundles
+#   - Native async/await, arrow functions, destructuring
+#   - Faster parse time on modern browsers
+#
+#   When to switch:
+#   - When legacy browser traffic drops below 1-2%
+#   - Check analytics for Chrome <61, Firefox <60, Safari <11, Edge <16
+# ================================================================
+
+# Default production targets - HYBRID MODE (ES5 compatible, no IE11)
+# Supports both modern and legacy browsers in a single build
+[production]
+chrome >= 49
+firefox >= 52
+safari >= 10
+edge >= 16
+samsung >= 5
+opera >= 36
+ios_saf >= 10
+and_chr >= 49
+and_ff >= 52
+not dead
+not ie 11
+not op_mini all
+
+# Development - fast builds with latest browsers only
+[development]
+last 1 chrome version
+last 1 firefox version
+last 1 safari version
+
+# ================================================================
+# MODERN TARGETS (For future ES6-only mode)
+# ================================================================
+# To enable ES6-only mode:
+#   1. Rename this section from [modern] to [production]
+#   2. Delete or comment out the old [production] section above
+#   3. Rebuild the application
+# ================================================================
+[modern]
+last 2 Chrome versions
+last 2 Firefox versions
+last 2 Safari versions
+last 2 Edge versions
+not IE 11
+supports es6-module

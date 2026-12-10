@@ -1,0 +1,11 @@
+{
+  "type": "double",
+  "colors": [
+    "brand_staples_blue",
+    "brand_primary"
+  ],
+  "icons": [
+    "autorestock-logo-top",
+    "autorestock-logo-bottom"
+  ]
+}

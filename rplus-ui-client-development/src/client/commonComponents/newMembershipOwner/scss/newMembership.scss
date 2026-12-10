@@ -1,0 +1,276 @@
+@import 'node_modules/staples-ui/dist/styles/staplesui.scss';
+@import "../../mixinSCSS/mixin_membership";
+
+.newMembershipLayout {
+    padding: 0 6px;
+
+    .title {
+        @include fontSetup($font-size: 22px);
+        letter-spacing: normal;
+        padding: 5px 0;
+
+        .header {
+            @include size(100%, 24px);
+            color: $darkgrey;
+            line-height: 1.09;
+            margin: 20px 0;
+        }
+    }
+
+    .titleDescription {
+        @include fontSetup($font-weight: normal);
+        padding-bottom: 20px;
+        line-height: 1.38;
+        color: $lightgreymix;
+    }
+
+    .border {
+        border-bottom: 1px solid $lightgrey;
+        margin: 18px 0;
+    }
+
+    .inputField {
+        @include size(292px, 40px);
+        margin: 0 -5px;
+
+        input {
+            font-size: 13px;
+        }
+    }
+
+    .selectList {
+        padding: 10px 0;
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+
+            li:before {
+                content: "" !important;
+            }
+
+            li:nth-child(even) {
+                background-color: $purewhite;
+            }
+
+            li:hover {
+                cursor: pointer;
+
+                .title {
+                    text-decoration: underline;
+                }
+            }
+
+            li:focus {
+                outline: 1px solid #4d90fe;
+            }
+
+            li {
+                @include fontSetup($font-weight: normal);
+                height: 60px;
+                cursor: pointer;
+
+                .title {
+                    width: 246px;
+                    padding: 15px 0;
+                    position: absolute;
+                    font-size: 13px;
+                    @include customTextOverflow();
+                }
+
+                .description {
+                    display: inline;
+                    padding-top: 10px;
+                    position: absolute;
+                }
+
+                .selectButton {
+                    float: right;
+                    display: flex;
+                }
+            }
+        }
+
+        .paginationBlock {
+            margin-top: 20px;
+            float: right;
+
+            p {
+                text-align: right;
+                font-style: normal;
+            }
+        }
+    }
+
+    .subTitle {
+        @include fontSetup();
+        letter-spacing: normal;
+        color: $darkgrey;
+
+        .header {
+            @include size(100%, 12px);
+            line-height: 0.92;
+            padding: 18px 0px;
+        }
+
+        .headerValue {
+            padding: 10px 0;
+            line-height: 1.38;
+            font-weight: normal;
+            color: $lightgreymix;
+        }
+
+        .messageActionRequired {
+            color: $red;
+        }
+    }
+
+    .messageBlock {
+        padding: 10px 0;
+        display: flex;
+        align-items: center;
+
+        label {
+            padding: 6px;
+            font-weight: bold;
+        }
+    }
+}
+
+
+/* ***********************************************************
+ * SHIP_TO SCSS
+ * ********************************************************* */
+
+.newMembershipLayout {
+    &.ship_To {
+        .subTitle {
+            .header,
+            .header_1 {
+                line-height: 1.33;
+                height: auto;
+            }
+
+            label {
+                display: block;
+                line-height: 1.33;
+                @include fontSetup($font-weight: normal);
+                @include font(motiva_light);
+                color: $lightgreymix;
+            }
+        }
+
+        .inputField {
+            @include size(200px, 40px);
+        }
+
+        .selectList {
+            padding: 18px 0;
+
+            ul {
+                li {
+                    .title {
+                        padding: 4px 0;
+
+                        p {
+                            margin: 0;
+                            @include fontSetup($font-weight: normal);
+                            @include font(motiva_light);
+                            color: $lightgreymix;
+                        }
+                    }
+                }
+            }
+        }
+
+        .sortByLocation {
+            @include fontSetup($font-weight: normal);
+            padding: 5px 0px;
+            margin: 0 0 0 10px;
+            display: block;
+            position: relative;
+            text-align: center;
+
+            label {
+                height: 30px;
+                display: inline-block;
+                padding: 5px 0;
+            }
+
+            select {
+                height: 30px;
+                float: right;
+                width: 130px;
+                border: 1px solid $lightgreymix;
+                background: $purewhite;
+            }
+        }
+    }
+}
+
+
+/* ***********************************************************
+ * SELECT_CONFIRM SCSS
+ * ********************************************************* */
+
+.newMembershipLayout {
+    &.select_ConfirmPage {
+        .titleDescription {
+            font-size: 15px;
+            line-height: 1.2;
+            color: $lightgreymix;
+            padding: 9px 0 18px;
+        }
+
+        .subTitle {
+            padding: 18px 0;
+
+            .header {
+                font-size: 18px;
+                height: unset;
+                padding: 0;
+
+                span {
+                    padding: 0 12px;
+                    text-decoration: underline;
+                    @include fontSetup($font-weight: normal);
+                }
+            }
+
+            .header_1 {
+                line-height: 1.33;
+                font-size: 13px;
+                padding: 10px 0;
+            }
+
+            .headerValue {
+                font-weight: bold;
+                padding: 0;
+                padding-top: 10px;
+                @include font(motiva_medium);
+            }
+
+            span {
+                padding: 6px 0;
+
+                label {
+                    display: block;
+                    line-height: 1.33;
+                    @include fontSetup($font-weight: normal);
+                    @include font(motiva_light);
+                    color: $lightgreymix;
+                }
+            }
+        }
+
+        .selectButton {
+            padding: 18px 0;
+        }
+
+        .messageBlock {
+            position: relative;
+            line-height: 20px;
+        }
+    }
+}
+

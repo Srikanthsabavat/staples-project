@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Images renders as expected, matching snapshot 1`] = `
+<img
+  alt=""
+  className="sc-aXZVg kABCxS"
+  data-sizes="auto"
+  data-srcset=""
+  data-sui={true}
+  decoding="async"
+  height=""
+  id={null}
+  loading="lazy"
+  onError={[Function]}
+  onLoad={[Function]}
+  sizes={null}
+  srcSet=""
+  width=""
+/>
+`;

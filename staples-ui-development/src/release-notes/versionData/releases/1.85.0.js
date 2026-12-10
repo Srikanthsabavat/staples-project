@@ -1,0 +1,88 @@
+/* eslint-disable quotes */
+/* eslint-disable no-unused-vars */
+import { requestors, authors, changeTypes, components, releaseTypes, ticketTypes } from '../constants'
+
+export default {
+  version: '1.85.0',
+  releaseDate: '11/10/2025',
+  type: releaseTypes.final,
+  description: '2025 Q4 Sprint 1',
+  released: releaseTypes.final,
+  breakingBeta: '',
+  breakingChanges: [],
+  changes: [
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.button.id,
+      jira: ['PLATTEAM-4235'],
+      summary: 'Update XS button padding',
+      developer: authors.amit,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.icon.id,
+      jira: ['PLATTEAM-4331'],
+      summary: 'Add Illustration to library (Staples Store Icon)',
+      developer: authors.amit,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.library.id,
+      jira: ['PLATTEAM-4316'],
+      summary: 'Staples-UI Q4 Publish schedule',
+      developer: authors.amit,
+      requestor: [requestors.platform],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.library.id,
+      jira: ['PLATTEAM-4228'],
+      summary: 'Unit tests : Vertical carousel, Thumbnail carousel',
+      developer: authors.amit,
+      requestor: [requestors.platform],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.library.id,
+      jira: ['PLATTEAM-4167'],
+      summary: 'Staples UI color tokens migration',
+      developer: authors.keerthana,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.bug,
+      componentId: components.quantity.id,
+      jira: ['PLATTEAM-4344'],
+      summary: 'Quantity selector announced as "Undefined" by screen readers',
+      developer: authors.richard,
+      requestor: [requestors.pdp],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.offsetcarousel.id,
+      jira: ['PLATTEAM-4363'],
+      summary: ' On xSmall breakpoint, show the carousel scrollbar as default',
+      developer: authors.richard,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.bug,
+      componentId: components.button.id,
+      jira: ['PLATTEAM-4235'],
+      summary:
+        'Sign in Buttons || The hover state color change not happening for Sign in CTA buttons',
+      developer: authors.amit,
+      requestor: [requestors.lpd],
+      change: changeTypes.backwards,
+    },
+  ],
+}

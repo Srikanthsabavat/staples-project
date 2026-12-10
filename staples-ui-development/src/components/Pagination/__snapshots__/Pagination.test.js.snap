@@ -1,0 +1,209 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Pagination renders as expected, matching snapshot 1`] = `
+<div
+  aria-label="Pagination"
+  className="sc-cfxfcM kZRxrJ"
+  data-sui={true}
+  id="pagination-test"
+  role="navigation"
+  style={
+    Object {
+      "height": "81px",
+    }
+  }
+>
+  <div
+    aria-label="Viewing 1-10 of 200 items"
+    className="sc-gFAWRd kxYOza"
+  >
+    <div>
+      Viewing
+      <span
+        className="sc-ddjGPC favyJb"
+      >
+        1
+        -
+        10
+      </span>
+      of 
+      <span
+        className="sc-ddjGPC favyJb"
+      >
+        200
+      </span>
+       
+      items
+      <button
+        aria-label="View all"
+        className="sc-klVQfs lbUpbz"
+      >
+        View all
+      </button>
+    </div>
+  </div>
+  <div
+    className="sc-gmPhUn iXJmGu"
+  >
+    <button
+      aria-label="Previous page of results, disabled"
+      className="sc-hRJfrW rhxCJ"
+      disabled={true}
+      onClick={[Function]}
+      onKeyPress={null}
+      tabIndex={-1}
+      type="button"
+    >
+      <svg
+        aria-hidden={true}
+        className="sc-eqUAAy bzJPBl"
+        color="color_gray_600"
+        data-sui={true}
+        focusable={false}
+        height="15px"
+        size={15}
+        style={
+          Object {
+            "transform": "rotate(180deg)",
+          }
+        }
+        viewBox="0 0 40 40"
+        width="15px"
+      >
+        <g
+          fillRule="evenodd"
+        >
+          <path
+            d="M13.75 40a2.25 2.25 0 0 1-1.591-3.841L28.318 20 12.159 3.841A2.25 2.25 0 1 1 15.341.659l16.938 16.938c.71.71 1.087 1.665 1.034 2.619a3.25 3.25 0 0 1-1.097 2.249L15.341 39.341A2.24 2.24 0 0 1 13.75 40m15.347-19.222"
+            fill="inherit"
+          />
+        </g>
+      </svg>
+    </button>
+    <div
+      className="sc-iHbSHJ epuwYf"
+    >
+      Page
+      <span
+        className="sc-bypJrT kQpFSm"
+        size="lg"
+      >
+        <div
+          className="sc-jsJBEP gWZLGi"
+          data-sui={true}
+          disabled={false}
+          id="Pagination-dp-pagination-test"
+          onBlur={[Function]}
+          onFocus={[Function]}
+        >
+          <div
+            className="sc-eeDRCY jxsMvs"
+            data-sui={true}
+            disabled={false}
+            height="40px"
+            size="md"
+            width="86px"
+          >
+            <div>
+              <label />
+              <div
+                aria-controls="Pagination-dp-pagination-test-listbox"
+                aria-expanded={false}
+                aria-haspopup="listbox"
+                aria-label="Dropdown button, no option selected"
+                data-dropdown-control="true"
+                disabled={false}
+                onClick={[Function]}
+                onKeyDown={[Function]}
+                role="button"
+                tabIndex="0"
+              >
+                <span
+                  aria-hidden={true}
+                  className="sc-koXPp TshgK"
+                />
+                <svg
+                  aria-hidden={true}
+                  className="sc-eqUAAy iupjLN"
+                  color="color_gray_600"
+                  data-sui={true}
+                  focusable={false}
+                  height="32px"
+                  size={32}
+                  style={
+                    Object {
+                      "transform": "rotate(270deg)",
+                    }
+                  }
+                  viewBox="0 0 40 40"
+                  width="32px"
+                >
+                  <g
+                    fillRule="evenodd"
+                  >
+                    <path
+                      d="M16 19.566c0 .5.167 1 .5 1.333l5.167 5c.5.5 1.333.5 1.833 0s.5-1.333 0-1.833l-.167-.167L19 19.566l4.5-4.334c.5-.5.5-1.333 0-1.833s-1.167-.5-1.833-.167l-5.167 5c-.333.334-.5.834-.5 1.334"
+                      fill="inherit"
+                    />
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div
+            aria-atomic="true"
+            aria-label="dropdown"
+            aria-live="assertive"
+            className="sc-eldPxv hXAPUK"
+            data-sui={true}
+            id="Pagination-dp-pagination-test-listbox"
+            onKeyDown={[Function]}
+            role="listbox"
+            style={
+              Object {
+                "bottom": "initial",
+                "maxHeight": "20vh",
+              }
+            }
+            tabIndex="-1"
+          />
+        </div>
+      </span>
+      of 
+      0
+    </div>
+    <button
+      aria-disabled={true}
+      aria-label="Next page of results, disabled"
+      className="sc-hRJfrW rhxCJ"
+      disabled={true}
+      onClick={[Function]}
+      onKeyPress={null}
+      tabIndex={-1}
+      type="button"
+    >
+      <svg
+        aria-hidden={true}
+        className="sc-eqUAAy dvieBH"
+        color="color_gray_600"
+        data-sui={true}
+        focusable={false}
+        height="15px"
+        size={15}
+        style={null}
+        viewBox="0 0 40 40"
+        width="15px"
+      >
+        <g
+          fillRule="evenodd"
+        >
+          <path
+            d="M13.75 40a2.25 2.25 0 0 1-1.591-3.841L28.318 20 12.159 3.841A2.25 2.25 0 1 1 15.341.659l16.938 16.938c.71.71 1.087 1.665 1.034 2.619a3.25 3.25 0 0 1-1.097 2.249L15.341 39.341A2.24 2.24 0 0 1 13.75 40m15.347-19.222"
+            fill="inherit"
+          />
+        </g>
+      </svg>
+    </button>
+  </div>
+</div>
+`;

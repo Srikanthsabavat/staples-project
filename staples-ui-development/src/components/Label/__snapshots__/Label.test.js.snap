@@ -1,0 +1,19 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Label regression test matches snapshot 1`] = `
+<div
+  aria-label=""
+  className="sc-aXZVg cDXzUc"
+  data-sui={true}
+  id=""
+  role="figure"
+  style={
+    Object {
+      "height": "16px",
+    }
+  }
+  title=""
+>
+  childText
+</div>
+`;

@@ -1,0 +1,78 @@
+/* eslint-disable quotes */
+/* eslint-disable no-unused-vars */
+import { requestors, authors, changeTypes, components, releaseTypes, ticketTypes } from '../constants'
+
+export default {
+  version: '1.94.0',
+  releaseDate: '05/19/2026',
+  type: releaseTypes.final,
+  description: '2026 Q2 Sprint 1',
+  released: releaseTypes.final,
+  breakingBeta: '',
+  breakingChanges: [],
+  changes: [
+    {
+      type: ticketTypes.bug,
+      componentId: components.quantity.id,
+      jira: ['PLATTEAM-4936'],
+      summary: 'Branding colors missing from new quantity button when 30+',
+      developer: authors.richard,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.quantity.id,
+      jira: ['PLATTEAM-4893'],
+      summary: 'smaller padding when size is not md for quantity button',
+      developer: authors.richard,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.icon.id,
+      jira: ['PLATTEAM-3293'],
+      summary: 'Design, premium, recommended Icons',
+      developer: authors.keerthana,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.icon.id,
+      jira: ['PLATTEAM-4832'],
+      summary: 'Secret Logo 🤫',
+      developer: authors.richard,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.errorpage.id,
+      jira: ['PLATTEAM-4845'],
+      summary: 'Error Page Redesign',
+      developer: authors.keerthana,
+      requestor: [requestors.platform],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.button.id,
+      jira: ['PLATTEAM-4845'],
+      summary: 'Links can look like buttons now',
+      developer: authors.keerthana,
+      requestor: [requestors.platform],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.popover.id,
+      jira: ['PLATTEAM-4792'],
+      summary: 'Default props migration',
+      developer: authors.amit,
+      requestor: [requestors.platform],
+      change: changeTypes.backwards,
+    },
+  ],
+}

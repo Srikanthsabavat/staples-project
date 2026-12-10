@@ -1,0 +1,74 @@
+{
+  "name": "@euf/ele-project-loyalty",
+  "version": "1.0.0",
+  "description": "ele-loyalty-component",
+  "author": {
+    "name": "Rewards Loyalty Team or Membership Team",
+    "email": "GPPDevTeam@Staples.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://bitbucket.staples.com/projects/EUF/repos/ele-project-loyalty"
+  },
+  "engines": {
+    "node": ">= 22",
+    "npm": ">= 10"
+  },
+	"license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "bootstrap": "npm i && lerna bootstrap",
+    "lint": "npm run lint:js && npm run lint:css",
+    "lint:js": "eslint --ext .js,.jsx packages/ele-loyalty/src/",
+    "lint:css": "stylelint \"packages/ele-loyalty/src/**/*.*css\"",
+    "lint:jsfix": "eslint --fix --ext .js,.jsx packages/ele-loyalty/src/",
+    "precommit": "npm run lint",
+    "prepush": "npm run lint",
+    "storybook-start": "start-storybook -p 6006 --no-manager-cache",
+    "storybook-build": "build-storybook",
+    "express-server-build": "npm --prefix ./preview-storybook-server install",
+    "express-server-start": "npm --prefix ./preview-storybook-server run preview-server",
+    "dev": "concurrently \"npm run express-server-start\" \"npm run storybook-start\"",
+    "storybook-bootstrap": "npm install && npm --prefix ./packages/ele-loyalty install && npm --prefix ./packages/ele-loyalty run build && npm run express-server-build && npm run storybook-build && npm run dev"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.17.10",
+    "@babel/preset-env": "^7.22.14",
+    "@euf/eslint-config-staples": "^1.0.4",
+    "@euf/stylelint-config-staples": "^1.0.2",
+    "@storybook/addon-actions": "^6.4.22",
+    "@storybook/addon-essentials": "^6.4.22",
+    "@storybook/addon-interactions": "^6.4.22",
+    "@storybook/react": "^6.4.22",
+    "@storybook/testing-library": "0.0.11",
+    "babel-eslint": "^8.2.6",
+    "babel-loader": "^8.2.5",
+    "concurrently": "4.1.0",
+    "cross-env": "^7.0.3",
+    "css-loader": "^3.6.0",
+    "http-proxy-middleware": "^2.0.6",
+    "husky": "^7.0.2",
+    "mini-css-extract-plugin": "^1.6.2",
+    "msw": "^0.39.2",
+    "msw-storybook-addon": "^1.6.3",
+    "sass-loader": "^7.3.1",
+    "stylelint": "^8.2.0"
+  },
+  "dependencies": {
+    "@euf/ele-loyalty": "file:packages/ele-loyalty",
+    "axios": "^1.15.2",
+    "core-js": "^3.22.5",
+    "lerna": "^2.11.0",
+    "node-sass": "^8.0.0",
+    "react": "^16.0.0",
+    "react-dom": "^16.0.0",
+    "react-intl": "^2.4.0",
+    "react-intl-redux": "^2.3.0",
+    "react-redux": "^7.2.0",
+    "redux": "^4.2.1",
+    "staples-ui": "^1.42.0"
+  },
+  "msw": {
+    "workerDirectory": "public"
+  }
+}

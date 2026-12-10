@@ -1,0 +1,86 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SubSearch renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-kOHTFB ggIBRK"
+  data-sui={true}
+>
+  <div
+    className="sc-eeDRCY idHqYO"
+    data-sui={true}
+  >
+    <div
+      className="sc-hzhJZQ iZNUIr"
+    >
+      <div
+        aria-label="inputBoxWrapper"
+        className="sc-feUZmu jxvVir"
+        disabled={false}
+        multiple={false}
+        size="md"
+      >
+        <div
+          className="sc-bmzYkS birBnj"
+        >
+          <input
+            aria-autocomplete="list"
+            aria-controls="subSearchInputsubSearchInput-listbox"
+            aria-expanded={false}
+            aria-haspopup="listbox"
+            autoComplete="off"
+            className="sc-koXPp bOFWcN"
+            disabled={false}
+            id="subSearchInputsubSearchInput"
+            maxLength={20}
+            name=""
+            onBlur={[Function]}
+            onChange={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            placeholder={null}
+            role="combobox"
+            step="any"
+            type="text"
+            value=""
+          />
+        </div>
+        <div
+          className="sc-fHjqPf hZTqiH"
+          size="md"
+        >
+          <button
+            aria-label="Search now"
+            className="sc-hmdomO vPzGj"
+            onClick={[Function]}
+            onFocus={[Function]}
+            tabIndex={0}
+          >
+            <svg
+              aria-hidden={true}
+              className="sc-eqUAAy dvieBH"
+              color="color_icon_subtle"
+              data-sui={true}
+              focusable={false}
+              height="16px"
+              size={16}
+              style={null}
+              viewBox="0 0 24 24"
+              width="16px"
+            >
+              <g
+                fillRule="evenodd"
+              >
+                <path
+                  d="m16.583 15.995 6.36 6.36a.964.964 0 0 1-1.273 1.443l-.09-.08-6.522-6.521a9.315 9.315 0 1 1 1.526-1.202M10.091 1.927a7.388 7.388 0 1 0 0 14.776 7.388 7.388 0 0 0 0-14.776"
+                  fill="inherit"
+                />
+              </g>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

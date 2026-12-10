@@ -1,0 +1,192 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Progress Indicator renders as expected, matching snapshot 1`] = `
+<div
+  data-sui={true}
+  testId="progressIndicator"
+>
+  <div
+    className="sc-jlZhew fiDjhP"
+    id=""
+    style={
+      Object {
+        "height": "37px",
+      }
+    }
+  >
+    <div
+      aria-current="step"
+      aria-label="Step 1, step 1 of 5"
+      aria-valuemax={5}
+      aria-valuemin={1}
+      aria-valuenow={1}
+      className="sc-cwHptR cIZTdc"
+      fontSize="12px"
+      role="progressbar"
+    >
+      <div
+        className="sc-jEACwC frjLiS"
+      >
+        <div
+          className="sc-cPiKLX hGqmPu segment"
+          version={1}
+        />
+        <div
+          className="sc-cPiKLX hGqmPu segment"
+          version={1}
+        />
+      </div>
+      <div
+        className="sc-dLMFU bCfFFE"
+        type="selectedIcon"
+      >
+        <div>
+          <span />
+        </div>
+      </div>
+      <div
+        className="sc-eDPEul kkoBJJ"
+        type="selectedLabel"
+      >
+        Step 1
+      </div>
+    </div>
+    <div
+      aria-label="Step 2, step 2 of 5"
+      aria-valuemax={5}
+      aria-valuemin={1}
+      aria-valuenow={2}
+      className="sc-cwHptR cIZTdc"
+      fontSize="12px"
+      role="progressbar"
+    >
+      <div
+        className="sc-jEACwC frjLiS"
+      >
+        <div
+          className="sc-cPiKLX hGqmPu segment"
+          version={1}
+        />
+        <div
+          className="sc-cPiKLX hGqmPu segment"
+          version={1}
+        />
+      </div>
+      <div
+        className="sc-dLMFU eOYYwy"
+        type="baseIcon"
+      >
+        <div />
+      </div>
+      <div
+        className="sc-eDPEul jorMJZ"
+        type="label"
+      >
+        Step 2
+      </div>
+    </div>
+    <div
+      aria-label="Step 3, step 3 of 5"
+      aria-valuemax={5}
+      aria-valuemin={1}
+      aria-valuenow={3}
+      className="sc-cwHptR cIZTdc"
+      fontSize="12px"
+      role="progressbar"
+    >
+      <div
+        className="sc-jEACwC frjLiS"
+      >
+        <div
+          className="sc-cPiKLX hGqmPu segment"
+          version={1}
+        />
+        <div
+          className="sc-cPiKLX hGqmPu segment"
+          version={1}
+        />
+      </div>
+      <div
+        className="sc-dLMFU eOYYwy"
+        type="baseIcon"
+      >
+        <div />
+      </div>
+      <div
+        className="sc-eDPEul jorMJZ"
+        type="label"
+      >
+        Step 3
+      </div>
+    </div>
+    <div
+      aria-label="Step 4, step 4 of 5"
+      aria-valuemax={5}
+      aria-valuemin={1}
+      aria-valuenow={4}
+      className="sc-cwHptR cIZTdc"
+      fontSize="12px"
+      role="progressbar"
+    >
+      <div
+        className="sc-jEACwC frjLiS"
+      >
+        <div
+          className="sc-cPiKLX hGqmPu segment"
+          version={1}
+        />
+        <div
+          className="sc-cPiKLX hGqmPu segment"
+          version={1}
+        />
+      </div>
+      <div
+        className="sc-dLMFU eOYYwy"
+        type="baseIcon"
+      >
+        <div />
+      </div>
+      <div
+        className="sc-eDPEul jorMJZ"
+        type="label"
+      >
+        Step 4
+      </div>
+    </div>
+    <div
+      aria-label="Step 5, step 5 of 5"
+      aria-valuemax={5}
+      aria-valuemin={1}
+      aria-valuenow={5}
+      className="sc-cwHptR cIZTdc"
+      fontSize="12px"
+      role="progressbar"
+    >
+      <div
+        className="sc-jEACwC frjLiS"
+      >
+        <div
+          className="sc-cPiKLX hGqmPu segment"
+          version={1}
+        />
+        <div
+          className="sc-cPiKLX hGqmPu segment"
+          version={1}
+        />
+      </div>
+      <div
+        className="sc-dLMFU eOYYwy"
+        type="baseIcon"
+      >
+        <div />
+      </div>
+      <div
+        className="sc-eDPEul jorMJZ"
+        type="label"
+      >
+        Step 5
+      </div>
+    </div>
+  </div>
+</div>
+`;

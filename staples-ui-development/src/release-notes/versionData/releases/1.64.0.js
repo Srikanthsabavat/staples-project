@@ -1,0 +1,138 @@
+/* eslint-disable quotes */
+/* eslint-disable no-unused-vars */
+import { requestors, authors, changeTypes, components, releaseTypes, ticketTypes } from '../constants'
+
+export default {
+    version: '1.64.0',
+    releaseDate: '12/10/24',
+    type: releaseTypes.final,
+    description: 'Q4 Sprint 2 and 3',
+    released: releaseTypes.final,
+    breakingBeta: '',
+    breakingChanges: [],
+    changes: [
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.rating.id,
+        jira: ['PLATTEAM-3159'],
+        summary: 'Overall Star Rating Shading',
+        developer: authors.trishla,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.visualfilter.id,
+        jira: ['PLATTEAM-3191'],
+        summary: 'Prod/QE (.com/SBA)- ADA focus issue on visual filters',
+        developer: authors.trishla,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.linearthermometer.id,
+        jira: ['PLATTEAM-2369'],
+        summary: 'ADA Fable Audit: LinearThermometer documentation',
+        developer: authors.revati,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.textinput.id,
+        jira: ['PLATTEAM-3114'],
+        summary:
+          'Qe5: Shipping Delivery drawer phone number field formatting issue',
+        developer: authors.keerthana,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.dropdown.id,
+        jira: ['PLATTEAM-3178'],
+        summary:
+          'Long labels are wrapped in second line within drop down text box',
+        developer: authors.revati,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.quantity.id,
+        jira: ['PLATTEAM-3142'],
+        summary:
+          'Ability to add 0 to Quantity picker component to remove the item',
+        developer: authors.amit,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.checkbox.id,
+        jira: ['PLATTEAM-3113'],
+        summary: 'FormikElement on Blur returning undefined',
+        developer: authors.keerthana,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.carousel.id,
+        jira: ['PLATTEAM-3193'],
+        summary: 'twice ADA focus for SEO components(Offset carousel)',
+        developer: authors.trishla,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.datepicker.id,
+        jira: ['PLATTEAM-3106'],
+        summary:
+          'Datepicker Shipto enabled for 150 Days : But able to select a date beyond 150 days: Able to manually enter date and save',
+        developer: authors.trishla,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.dropdown.id,
+        jira: ['PLATTEAM-2302'],
+        summary: 'ADA tabbing issue for Sorting component',
+        developer: authors.keerthana,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.dropdown.id,
+        jira: ['PLATTEAM-3212'],
+        summary:
+          'Staples UI migration for drop down & text box components: need proper placement of Required asterisk with label text',
+        developer: authors.revati,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.filter.id,
+        jira: ['PLATTEAM-3227'],
+        summary:
+          'When using Checkbox in Filter and click outside after selection does not close Filter',
+        developer: authors.keerthana,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.datepicker.id,
+        jira: ['PLATTEAM-3228'],
+        summary: 'Backdates and future dates allowed',
+        developer: authors.trishla,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+    ],
+  }

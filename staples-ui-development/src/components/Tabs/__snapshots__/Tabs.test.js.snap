@@ -1,0 +1,257 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Tabs renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-fqkvVR ecOuzb"
+  data-sui={true}
+  disabled={false}
+  id="Tabs-1"
+>
+  <div
+    className="sc-dcJsrY bTvIjB"
+    data-sui={true}
+  >
+    <div
+      className="sc-dtInlm eMWdvR"
+      data-comp="item-carousel-container"
+      data-sui={true}
+      id=""
+      onMouseEnter={[Function]}
+      onMouseLeave={[Function]}
+    >
+      <div
+        className="sc-kOPcWz fleRFB"
+      >
+        <div
+          className="sc-cWSHoV eiFVNu"
+          data-comp="track-container"
+        >
+          <div
+            className="sc-eBMEME eBQZNK"
+            role="tablist"
+          >
+            <div
+              className="sc-fXSgeo fDCmKY"
+              role="presentation"
+              style={
+                Object {
+                  "width": 220,
+                }
+              }
+            >
+              <li
+                className="sc-eqUAAy fClTSo"
+                data-sui={true}
+                onClick={[Function]}
+                role="presentation"
+                size="lg"
+              >
+                <div
+                  aria-disabled={false}
+                  aria-label=", tab 1 of 0"
+                  aria-selected={true}
+                  className="sc-gEvEer SiAQk"
+                  data-testid="tab-1"
+                  disabled={false}
+                  name="Tab 1"
+                  onKeyDown={[Function]}
+                  role="tab"
+                  size="lg"
+                  tabIndex="0"
+                >
+                  <div>
+                    Tab 1
+                  </div>
+                </div>
+                <div
+                  className="sc-aXZVg dA-dNfj"
+                />
+              </li>
+            </div>
+            <div
+              className="sc-fXSgeo fDCmKY"
+              role="presentation"
+              style={
+                Object {
+                  "width": 220,
+                }
+              }
+            >
+              <li
+                className="sc-eqUAAy fClTSo"
+                data-sui={true}
+                onClick={[Function]}
+                role="presentation"
+                size="lg"
+              >
+                <div
+                  aria-disabled={false}
+                  aria-label=", tab 2 of 0"
+                  aria-selected={false}
+                  className="sc-gEvEer evlBfy"
+                  data-testid="tab-2"
+                  disabled={false}
+                  name="Tab 2"
+                  onKeyDown={[Function]}
+                  role="tab"
+                  size="lg"
+                  tabIndex="0"
+                >
+                  <div>
+                    Tab 2
+                  </div>
+                </div>
+                <div
+                  className="sc-aXZVg eqomcn"
+                />
+              </li>
+            </div>
+            <div
+              className="sc-fXSgeo fDCmKY"
+              role="presentation"
+              style={
+                Object {
+                  "width": 220,
+                }
+              }
+            >
+              <li
+                className="sc-eqUAAy fClTSo"
+                data-sui={true}
+                onClick={[Function]}
+                role="presentation"
+                size="lg"
+              >
+                <div
+                  aria-disabled={false}
+                  aria-label=", tab 3 of 0"
+                  aria-selected={false}
+                  className="sc-gEvEer evlBfy"
+                  data-testid="tab-3"
+                  disabled={false}
+                  name="Tab 3"
+                  onKeyDown={[Function]}
+                  role="tab"
+                  size="lg"
+                  tabIndex="0"
+                >
+                  <div>
+                    Tab 3
+                  </div>
+                </div>
+                <div
+                  className="sc-aXZVg eqomcn"
+                />
+              </li>
+            </div>
+            <div
+              className="sc-fXSgeo fDCmKY"
+              role="presentation"
+              style={
+                Object {
+                  "width": 220,
+                }
+              }
+            >
+              <li
+                className="sc-eqUAAy fClTSo"
+                data-sui={true}
+                onClick={[Function]}
+                role="presentation"
+                size="lg"
+              >
+                <div
+                  aria-disabled={false}
+                  aria-label=", tab 4 of 0"
+                  aria-selected={false}
+                  className="sc-gEvEer evlBfy"
+                  data-testid="tab-4"
+                  disabled={false}
+                  name="Tab 4"
+                  onKeyDown={[Function]}
+                  role="tab"
+                  size="lg"
+                  tabIndex="0"
+                >
+                  <div>
+                    Tab 4
+                  </div>
+                </div>
+                <div
+                  className="sc-aXZVg eqomcn"
+                />
+              </li>
+            </div>
+            <div
+              className="sc-fXSgeo fDCmKY"
+              role="presentation"
+              style={
+                Object {
+                  "width": 220,
+                }
+              }
+            >
+              <li
+                className="sc-eqUAAy fClTSo"
+                data-sui={true}
+                onClick={[Function]}
+                role="presentation"
+                size="lg"
+              >
+                <div
+                  aria-disabled={true}
+                  aria-label=", tab 5 of 0"
+                  aria-selected={false}
+                  className="sc-gEvEer gqehCI"
+                  data-testid="tab-5"
+                  disabled={true}
+                  name="Tab 5"
+                  onKeyDown={[Function]}
+                  role="tab"
+                  size="lg"
+                  tabIndex="-1"
+                >
+                  <div>
+                    Tab 5
+                  </div>
+                </div>
+                <div
+                  className="sc-aXZVg eqomcn"
+                />
+              </li>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <section
+    className="sc-iGgWBj kqIeMu"
+    data-sui={true}
+    id=""
+  >
+    <div
+      data-sui={true}
+      role="tabpanel"
+    >
+      This is the content 1
+    </div>
+    <div
+      data-sui={true}
+      role="tabpanel"
+    />
+    <div
+      data-sui={true}
+      role="tabpanel"
+    />
+    <div
+      data-sui={true}
+      role="tabpanel"
+    />
+    <div
+      data-sui={true}
+      role="tabpanel"
+    />
+  </section>
+</div>
+`;

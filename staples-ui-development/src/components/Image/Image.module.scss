@@ -1,0 +1,6 @@
+.image {
+  display: block;
+  width: var(--sui-image-width, 100%);
+  height: var(--sui-image-height, auto);
+  transition: opacity 0.2s;
+}

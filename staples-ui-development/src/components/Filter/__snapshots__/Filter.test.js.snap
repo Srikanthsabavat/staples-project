@@ -1,0 +1,58 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Filter renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-dAbbOL krlppu"
+  data-sui={true}
+  id={null}
+  onMouseLeave={null}
+  onMouseOver={[Function]}
+  tabIndex={-1}
+>
+  <div
+    aria-expanded={false}
+    className="sc-feUZmu kQerkc"
+    disabled={false}
+    onBlur={[Function]}
+    onKeyDown={[Function]}
+    role="combobox"
+    size="md"
+    tabIndex={0}
+  >
+    <div
+      className="sc-hzhJZQ kvscYE"
+    >
+      <span />
+      <span
+        className="sc-fHjqPf MzrRI"
+      >
+        <svg
+          aria-hidden={true}
+          className="sc-eqUAAy ijzdHY"
+          color="dark_gray"
+          data-sui={true}
+          focusable={false}
+          height="12px"
+          size={12}
+          style={
+            Object {
+              "transform": "rotate(90deg)",
+            }
+          }
+          viewBox="0 0 40 40"
+          width="12px"
+        >
+          <g
+            fillRule="evenodd"
+          >
+            <path
+              d="M13.75 40a2.25 2.25 0 0 1-1.591-3.841L28.318 20 12.159 3.841A2.25 2.25 0 1 1 15.341.659l16.938 16.938c.71.71 1.087 1.665 1.034 2.619a3.25 3.25 0 0 1-1.097 2.249L15.341 39.341A2.24 2.24 0 0 1 13.75 40m15.347-19.222"
+              fill="inherit"
+            />
+          </g>
+        </svg>
+      </span>
+    </div>
+  </div>
+</div>
+`;

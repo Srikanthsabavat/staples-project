@@ -1,0 +1,45 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`RadialThermometer renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-jlZhew kvzLcA"
+  data-sui={true}
+  id=""
+>
+  <div
+    aria-label={null}
+    className="sc-cwHptR lktxoN"
+    size="lg"
+  >
+    <div
+      aria-hidden={true}
+      className="sc-jEACwC hUAeBx"
+      size="lg"
+    >
+      <div
+        className="sc-cPiKLX exULOU"
+        size="lg"
+      >
+        0%
+      </div>
+    </div>
+    <svg
+      aria-hidden={true}
+      focusable={false}
+      version="1.1"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <g
+        fill="none"
+        strokeWidth={15}
+      >
+        <path
+          d="M 75.42411221767523 7.501332392210742 A 67.5 67.5 0 0 0 75 7.5"
+          id="arc1"
+          stroke="#E42A11"
+        />
+      </g>
+    </svg>
+  </div>
+</div>
+`;

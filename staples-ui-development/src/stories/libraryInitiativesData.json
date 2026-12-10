@@ -1,0 +1,382 @@
+{
+  "initiatives": [
+    {
+      "title": "Strategic initiatives",
+      "description": "Larger, cross-cutting investments that shape how the library is built and consumed.",
+      "items": [
+        {
+          "title": "Design token adoption",
+          "description": "Expand tokens across component states and improve migration guidance.",
+          "status": "In progress"
+        },
+        {
+          "title": "Fonts aligned with Figma",
+          "description": "Align component typography with Figma comps across library and consuming websites.",
+          "status": "In progress"
+        },
+        {
+          "title": "SCSS and Tailwind migration",
+          "description": "Image and ResponsiveImage provide the first styled-components migration pattern. Continue moving components toward SCSS and Tailwind while preserving behavior and documenting consumer migrations.",
+          "status": "In progress"
+        },
+        {
+          "title": "Sass module migration",
+          "description": "`@import` loads styles and symbols globally and is deprecated. `@use` loads variables and mixins through a namespace for predictable access. `@forward` republishes package variables, functions, and mixins for consumers. Migrate application entry points to the module system, but remember that keeping `@import` may not provide a meaningful performance improvement.",
+          "status": "In progress"
+        },
+        {
+          "title": "Tailwind implementation and guidance",
+          "description": "Generated token utilities, theme-switching guidance, and searchable Storybook references are available. Continue expanding practical patterns and validating consumer integration.",
+          "status": "In progress"
+        }
+      ]
+    },
+    {
+      "title": "Consumer experience improvements",
+      "description": "Improve how teams discover components, understand their APIs, and share useful context.",
+      "items": [
+        {
+          "title": "Clearer component documentation",
+          "description": "Generated AI guidance and expanded Storybook pages now cover more imports, props, callbacks, accessibility needs, and migration paths. Continue filling component-specific gaps.",
+          "status": "In progress"
+        },
+        {
+          "title": "Website redesign",
+          "description": "Home, Themes, migration guides, and status views now provide clearer navigation and more focused layouts. Continue improving responsive behavior and visual consistency.",
+          "status": "In progress"
+        },
+        {
+          "title": "Status Tracker presentation",
+          "description": "Added filterable tracker groups, component-specific checkpoints, priority guidance, and compact contact details. Continue improving progress and next-action visibility.",
+          "status": "In progress"
+        },
+        {
+          "title": "Share configured component instances",
+          "description": "Let consumers share component overview pages with supported prop values restored from a link."
+        },
+        {
+          "title": "Storybook upgrades",
+          "description": "Adopt practical documentation, interaction testing, accessibility, and discovery features.",
+          "status": "In progress"
+        },
+        {
+          "title": "AI documentation and an MCP server",
+          "description": "Generated component, form, token, and icon-migration guidance is available and validated in the build. Continue improving coverage and explore an MCP server for structured access.",
+          "status": "In progress"
+        },
+        {
+          "title": "Storybook feedback",
+          "description": "Collect feedback from the affected component page and establish a clear triage path."
+        },
+        {
+          "title": "Audience-specific guidance",
+          "description": "Document the information and workflows developers, QA, and product owners need to evaluate, implement, test, and approve Staples UI changes."
+        },
+        {
+          "title": "Optional consumer profiles",
+          "description": "Explore an opt-in way for library users to share their name, role, and only necessary context to improve support and documentation. Define purpose, consent, retention, access controls, and privacy review before collecting information."
+        },
+        {
+          "title": "FullStory documentation insights",
+          "description": "Evaluate a FullStory integration for Storybook to understand documentation usage, identify issue signals, and measure component adoption. Define event scope, consent, privacy review, retention, and access controls before collecting data."
+        },
+        {
+          "title": "Status Tracker outreach",
+          "description": "Contact consuming teams to collect missing migration statuses and establish regular updates so the tracker reflects current progress."
+        }
+      ]
+    },
+    {
+      "title": "Quality and accessibility improvements",
+      "description": "Give teams stronger confidence in inclusive, reliable component behavior.",
+      "items": [
+        {
+          "title": "WCAG compliance documentation",
+          "description": "Review the draft WCAG 2.0, 2.1, and 2.2 audit material, then publish a concise validated summary for consumers.",
+          "status": "In progress"
+        },
+        {
+          "title": "Accessibility improvements",
+          "description": "Audit components and improve keyboard support, focus, semantics, labels, and screen reader behavior."
+        },
+        {
+          "title": "Upgrade axe-core",
+          "description": "Update axe-core and testing integrations, review new findings, and address regressions."
+        },
+        {
+          "title": "More unit test coverage",
+          "description": "Prioritize interaction, state, callback, error-path, and responsive coverage.",
+          "status": "In progress"
+        },
+        {
+          "title": "More accessibility unit tests",
+          "description": "Add checks for keyboard use, focus, accessible names, ARIA relationships, and announcements.",
+          "status": "In progress"
+        },
+        {
+          "title": "Earlier accessibility feedback",
+          "description": "Explore actionable development warnings for missing or incompatible accessibility props."
+        },
+        {
+          "title": "Recurring component audits",
+          "description": "Expand the component status proof of concept into recurring code, accessibility, and documentation reviews. Record review dates, findings, and follow-ups so teams can see what needs another review."
+        },
+        {
+          "title": "Unmount-safe component audit",
+          "description": "Breakpoint now cancels pending resize work and LinearThermometer guards unavailable measurement refs. Continue auditing delayed callbacks, event listeners, and ref access across components.",
+          "status": "In progress"
+        },
+        {
+          "title": "Unit test warning cleanup",
+          "description": "Investigate and resolve console warnings in unit tests so real regressions are easier to spot."
+        },
+        {
+          "title": "Additional testing tools",
+          "description": "Evaluate third-party testing libraries that cover gaps in the current component checks, including interaction, visual, and accessibility testing."
+        }
+      ]
+    },
+    {
+      "title": "New components",
+      "description": "Identify and build reusable components that meet emerging application needs.",
+      "items": [
+        {
+          "title": "Multi-factor authentication code input",
+          "description": "Create an accessible component for entering a configurable-length numeric verification code, such as a four- or six-digit multi-factor authentication code."
+        }
+      ]
+    },
+    {
+      "title": "Component and performance improvements",
+      "description": "Modernize APIs and address the work that has the greatest impact on application performance.",
+      "items": [
+        {
+          "title": "Retire Internet Explorer compatibility",
+          "description": "Audit and remove IE and Edge IE mode code, legacy CSS fallbacks, build targets, and documentation. Adopt CSS custom properties as the supported token path after validating the current supported browser baseline."
+        },
+        {
+          "title": "Responsive state exports",
+          "description": "Explore a shared Staples UI Redux store or adapters for state such as <Breakpoint /> size, integrated once at the Next.js application root so teams avoid repeated setup."
+        },
+        {
+          "title": "Modern React features",
+          "description": "Review components for improvements enabled by React upgrades alongside Next.js upgrades, with a clear consumer compatibility path."
+        },
+        {
+          "title": "Icon loading redesign",
+          "description": "Direct per-asset icon and logo imports, migration guidance, and compatible component APIs are available. Continue consumer migration and remove remaining registry-backed usage where compatibility allows.",
+          "status": "In progress"
+        },
+        {
+          "title": "Graphs and data visualization",
+          "description": "Explore accessible, responsive graphs using a tool such as D3.js."
+        },
+        {
+          "title": "Simpler, testable functions",
+          "description": "Separate rendering, state, and side effects where it makes important behavior easier to test."
+        },
+        {
+          "title": "Component discovery and deprecation",
+          "description": "Promote overlooked components and define safe replacement guidance for unused ones."
+        }
+      ]
+    },
+    {
+      "title": "Developer and QA tooling",
+      "description": "Improve the everyday feedback loops for developers, QA, and teams that consume the library.",
+      "items": [
+        {
+          "title": "Dependency audits",
+          "description": "Audit and update node modules for maintenance, security, compatibility, and bundle cost; move appropriate packages to peer dependencies so consuming Next.js applications manage compatible installations."
+        },
+        {
+          "title": "Static analysis",
+          "description": "The repository now includes a Sonar scanner command. Continue reviewing SonarQube findings and evaluating checks for accessibility, API mistakes, dependency risks, and maintainability.",
+          "status": "In progress"
+        },
+        {
+          "title": "Shared frontend monorepo",
+          "description": "Explore a monorepo that makes shared tooling and cross-project changes easier to manage."
+        },
+        {
+          "title": "Developer and QA diagnostics widget",
+          "description": "Show active breakpoints and help investigate rendering and memoization issues."
+        },
+        {
+          "title": "Version and feature notifications",
+          "description": "Surface installed version, updates, features, release notes, and regression guidance."
+        },
+        {
+          "title": "AI-assisted development and audits",
+          "description": "Build practical AI skills by drafting tests for components with missing coverage, auditing library components, and developing helpful scripts. Review generated changes and validate findings before adopting them."
+        },
+        {
+          "title": "Token migration scripts",
+          "description": "Expand tooling that helps teams identify and migrate styles to design tokens, using AI where useful and reviewing suggested replacements."
+        },
+        {
+          "title": "Next.js build warning cleanup",
+          "description": "Investigate and reduce warnings in consuming Next.js builds, coordinating library fixes and application integration changes."
+        }
+      ]
+    },
+    {
+      "title": "Small follow-ups",
+      "description": "Focused improvements tracked in the repository component todo list.",
+      "items": [
+        {
+          "title": "CheckBox pointer feedback",
+          "description": "Make the pointer affordance consistent across the interactive hit area."
+        },
+        {
+          "title": "Drawer focus restoration",
+          "description": "Review focus return after closing through triggers, controls, backdrops, and imperative APIs."
+        },
+        {
+          "title": "Larger overlay demos",
+          "description": "Give Drawer, BottomSheet, and related overlays more dedicated Storybook space."
+        },
+        {
+          "title": "Drawer and Modal Storybook fixes",
+          "description": "Repair Drawer and Modal Storybook examples so their overlays, controls, and viewport behavior are reliable for desktop and mobile review."
+        },
+        {
+          "title": "Missing carousel examples",
+          "description": "Investigate ThumbnailCarousel and add representative demos."
+        },
+        {
+          "title": "Consistent component page layouts",
+          "description": "Align pages such as Dropdown with the documentation layout used elsewhere."
+        },
+        {
+          "title": "Storybook hook usage",
+          "description": "Audit story render hooks and keep React hooks inside React demo components."
+        },
+        {
+          "title": "Tabs accessibility follow-up",
+          "description": "Connect tabs and panels with ARIA relationships and use roving tabIndex."
+        },
+        {
+          "title": "SegmentedControls mobile behavior",
+          "description": "Investigate and fix the mobile SegmentedControls experience in Storybook, including its modal presentation and selection behavior."
+        },
+        {
+          "title": "Broader Home page search",
+          "description": "Explore a Storybook-aware search or richer index across documentation and release content."
+        },
+        {
+          "title": "Storybook initial viewport sizing",
+          "description": "Investigate why local story viewports sometimes render too small until the page is refreshed, and fix the initial sizing behavior."
+        }
+      ]
+    }
+  ],
+  "responsiveComponentInventory": {
+    "title": "Responsive component inventory",
+    "description": "This is an implementation inventory, not a mobile-support certification. Fixed components have no library breakpoint behavior; responsive components change their layout directly; hybrid components adapt some internal behavior while still requiring a responsive parent layout and consumer validation.",
+    "categories": [
+      {
+        "title": "Fixed or content-sized primitives",
+        "description": "These components do not currently change their own layout at Staples UI breakpoints. Consumers choose their placement, width, wrapping, and surrounding responsive layout.",
+        "components": [
+          "Badge",
+          "Button",
+          "CheckBox",
+          "CustomBadge",
+          "Droplet",
+          "ErrorMessage",
+          "Icon",
+          "Label",
+          "Link",
+          "Radio",
+          "Rating",
+          "Spinner",
+          "Timer",
+          "Toggle",
+          "Tooltip"
+        ]
+      },
+      {
+        "title": "Responsive layout primitives",
+        "description": "These components directly alter layout or content sources across breakpoints and can form the responsive foundation of a page.",
+        "components": [
+          "Breakpoint",
+          "Grid (Container, Row, and Column)",
+          "UtilityGrid",
+          "ResponsiveImage"
+        ]
+      },
+      {
+        "title": "Hybrid adaptive components",
+        "description": "These components have breakpoint-aware presentation or interaction behavior, but their overall width, placement, and page composition remain the consuming application's responsibility.",
+        "components": [
+          "Accordion",
+          "Breadcrumbs",
+          "Carousel and ThumbNailCarousel",
+          "DatePicker",
+          "Drawer",
+          "Dropdown",
+          "ErrorPage",
+          "HeroCarousel",
+          "Modal",
+          "OffsetCarousel",
+          "ProgressIndicator",
+          "Tabs",
+          "VisualFilter"
+        ]
+      }
+    ]
+  },
+  "deliveredArchive": [
+    {
+      "title": "2026 highlights",
+      "items": [
+        {
+          "title": "Design system foundation",
+          "description": "Released generated color, typography, and elevation tokens with migration tooling; published Tailwind token support.",
+          "status": "Completed"
+        },
+        {
+          "title": "Documentation and Storybook",
+          "description": "Upgraded Storybook to version 10, modernized component docs, added coverage reporting, Home navigation, and a migration status tracker.",
+          "status": "Completed"
+        },
+        {
+          "title": "Theme reference and integration guidance",
+          "description": "Added a supported-theme comparison with live component previews, on-demand values, Next.js integration guidance, and Storybook theme-switching instructions; removed the unsupported HiTouch theme.",
+          "status": "Completed"
+        },
+        {
+          "title": "Accessibility and test visibility",
+          "description": "Added axe-core unit tests, an ADA compliance status page, accessibility test tracking, and keyboard improvements for carousel loading.",
+          "status": "Completed"
+        },
+        {
+          "title": "Migration groundwork",
+          "description": "Started the move from styled-components by migrating Image and ResponsiveImage styling while preserving consumer compatibility.",
+          "status": "Completed"
+        }
+      ]
+    },
+    {
+      "title": "2025 highlights",
+      "items": [
+        {
+          "title": "Component accessibility improvements",
+          "description": "Delivered accessibility fixes and audits for components including Dropdown, Rating, OptionPicker, Quantity, and VisualFilter.",
+          "status": "Completed"
+        },
+        {
+          "title": "Component enhancements",
+          "description": "Expanded Carousel, DatePicker, Filter, Pagination, Quantity, and icon capabilities in response to consumer needs.",
+          "status": "Completed"
+        },
+        {
+          "title": "Quality tooling and documentation",
+          "description": "Added SCSS pre-commit linting, Storybook upgrade guidance, unit coverage for carousel components, and token migration support.",
+          "status": "Completed"
+        }
+      ]
+    }
+  ]
+}

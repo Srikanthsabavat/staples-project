@@ -1,0 +1,18 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Badge renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-aXZVg gLkUgv"
+  data-sui={true}
+  id=""
+  size="lg"
+  style={
+    Object {
+      "height": "28px",
+    }
+  }
+  type="product"
+>
+  Test
+</div>
+`;

@@ -1,0 +1,21 @@
+@import 'node_modules/staples-ui/dist/styles/staplesui.scss';
+
+.checkbox { 
+    display: flex;
+    padding: $half_spacing;
+
+    .hidden {
+        display: none;
+    }
+
+    // Makes the unchecked checkbox appear to have a white background
+    .checkbox_background {
+        background-color: $white;
+        height: 16px;
+        width: 16px;
+    }
+
+    .label {
+        margin-left: $half_spacing;
+    }
+}

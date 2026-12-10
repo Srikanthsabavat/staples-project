@@ -1,0 +1,45 @@
+/* stylelint-disable scss/dollar-variable-pattern */
+$ink_light_black: #686666;
+$ink_black: #000;
+$ink_light_cyan: #a4e4fd;
+$ink_cyan: #42caff;
+$ink_light_magenta: #ffbbdf;
+$ink_magenta: #e21380;
+$ink_light_yellow: #ffe392;
+$ink_yellow: #ffbe43;
+$ink_red: #ee0014;
+$ink_blue: #026fce;
+$ink_light_gray: #ddd;
+$ink_gray: #ababac;
+$ink_orange: #ff8900;
+$ink_green: #70cc59;
+$ink_violet: #9b54d9;
+$ink_white: #fff;
+$ink_colors: (
+  ink_light_black: $ink_light_black,
+  ink_black: $ink_black,
+  ink_light_cyan: $ink_light_cyan,
+  ink_cyan: $ink_cyan,
+  ink_light_magenta: $ink_light_magenta,
+  ink_magenta: $ink_magenta,
+  ink_light_yellow: $ink_light_yellow,
+  ink_yellow: $ink_yellow,
+  ink_red: $ink_red,
+  ink_blue: $ink_blue,
+  ink_light_gray: $ink_light_gray,
+  ink_gray: $ink_gray,
+  ink_orange: $ink_orange,
+  ink_green: $ink_green,
+  ink_violet: $ink_violet,
+  ink_white: $ink_white
+);
+
+@each $color, $value in $ink_colors {
+  .text_#{$color} {
+    color: $value;
+  }
+
+  .background_#{$color} {
+    background-color: $value;
+  }
+}

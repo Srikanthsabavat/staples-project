@@ -1,0 +1,264 @@
+{
+  "name": "staples-ui",
+  "version": "1.107.0-beta.2",
+  "main": "dist/index.js",
+  "module": "dist",
+  "bin": {
+    "sui-cli-tokens-migrate": "./scripts/tokens/lint-token-migrations.js"
+  },
+  "license": "ISC",
+  "contributors": [
+    {
+      "name": "Richard Greenwald",
+      "email": "richard.greenwald@staples.com"
+    },
+    {
+      "name": "Keerthana Kamaraj",
+      "email": "keerthana.kamaraj@staples.com"
+    },
+    {
+      "name": "Rajashekar Reddy Pulusani",
+      "email": "rajashekarreddy.pulusani@staples.com"
+    },
+    {
+      "name": "Amit Raja",
+      "email": "amit.raja@staples.com"
+    },
+    {
+      "name": "Yash Yadav",
+      "email": "yash.yadav@staples.com"
+    },
+    {
+      "name": "Sumit Gulati",
+      "email": "sumit.gulati@staples.com"
+    },
+    {
+      "name": "Harish Jujjavarapu",
+      "email": "harish.jujjavarapu@staples.com"
+    }
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "scripts/husky-postinstall.js",
+    "scripts/tokens/legacy-color-migrations.json",
+    "scripts/tokens/lint-token-migrations.js",
+    "scripts/tokens/lib",
+    "src/styles/tokens/tokens.json",
+    "!dist/**/*.stories.js",
+    "!dist/**/*.stories.jsx",
+    "!dist/**/*.stories.mdx",
+    "!dist/**/doc-components",
+    "!dist/stories/iconCatalogMetadata.json",
+    "!dist/release-notes",
+    "!dist/release-notes/**",
+    "!dist/**/*.test.js",
+    "!dist/**/*.test.jsx",
+    "!dist/**/__tests__",
+    "!dist/**/__snapshots__",
+    "!src/**/*.stories.js",
+    "!src/**/*.stories.jsx",
+    "!src/**/*.stories.mdx",
+    "!src/**/doc-components",
+    "!src/**/*.test.js",
+    "!src/**/*.test.jsx",
+    "!src/**/__tests__",
+    "!src/**/__snapshots__",
+    "AI_COMPONENT_GUIDE.md",
+    "ai-component-docs"
+  ],
+  "dependencies": {
+    "@ecuf/common": "^4.0.0",
+    "@floating-ui/react": "^0.26.16",
+    "dompurify": "^2.3.4",
+    "formik": "^2.2.9",
+    "lodash": "^4.17.21",
+    "polished": "^4.1.1",
+    "prop-types": "^15.7.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-google-autocomplete": "^2.7.3",
+    "styled-components": "^5.2.1",
+    "yup": "^1.3.3"
+  },
+  "peerDependencies": {
+    "formik": "^2.2.9",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "ssh://git@bitbucket.staples.com:7999/euf/staples-ui.git"
+  },
+  "scripts": {
+    "ai": "node scripts/ai-docs/generate-ai-docs.js",
+    "ai:check": "node scripts/ai-docs/generate-ai-docs.js --check",
+    "ai:test": "node scripts/ai-docs/ai-docs.test.js",
+    "tokens:generate": "node scripts/tokens/generate-tokens.js",
+    "tokens:validate": "node scripts/tokens/generate-tokens.js --validate",
+    "tokens:check": "node scripts/tokens/generate-tokens.js --check",
+    "tokens:clean": "npm run tokens:check",
+    "tokens:migrations:legacy-variables": "node scripts/tokens/lint-token-migrations.js --legacy-variables",
+    "tokens:migrations:legacy-variables:fix": "node scripts/tokens/lint-token-migrations.js --fix --legacy-variables",
+    "tokens:migrations:approximate-legacy-variables": "node scripts/tokens/lint-token-migrations.js --approximate-legacy-variables",
+    "tokens:migrations:approximate-legacy-variables:fix": "node scripts/tokens/lint-token-migrations.js --fix --approximate-legacy-variables",
+    "tokens:migrations:hard-coded-colors:no-choice": "node scripts/tokens/lint-token-migrations.js --hard-coded-colors --no-choice",
+    "tokens:migrations:hard-coded-colors:choice": "node scripts/tokens/lint-token-migrations.js --hard-coded-colors --choice",
+    "tokens:migrations:hard-coded-typography:no-choice": "node scripts/tokens/lint-token-migrations.js --hard-coded-typography --no-choice",
+    "tokens:migrations:hard-coded-typography:choice": "node scripts/tokens/lint-token-migrations.js --hard-coded-typography --choice",
+    "tokens:migrations:hard-coded-elevation:no-choice": "node scripts/tokens/lint-token-migrations.js --hard-coded-elevation --no-choice",
+    "tokens:migrations:hard-coded-elevation:choice": "node scripts/tokens/lint-token-migrations.js --hard-coded-elevation --choice",
+    "tokens:test-fixture:legacy-variables:check": "node scripts/tokens/lint-token-migrations.js --legacy-variables scripts/tokens/fixtures/token-migration-test-fixture.js scripts/tokens/fixtures/token-migration-test-fixture.jsx scripts/tokens/fixtures/token-migration-test-fixture.scss",
+    "tokens:test-fixture:legacy-variables:migrate": "node scripts/tokens/lint-token-migrations.js --fix --legacy-variables scripts/tokens/fixtures/token-migration-test-fixture.js scripts/tokens/fixtures/token-migration-test-fixture.jsx scripts/tokens/fixtures/token-migration-test-fixture.scss",
+    "tokens:test-fixture:approximate-legacy-variables:check": "node scripts/tokens/lint-token-migrations.js --approximate-legacy-variables scripts/tokens/fixtures/token-migration-test-fixture.js scripts/tokens/fixtures/token-migration-test-fixture.jsx scripts/tokens/fixtures/token-migration-test-fixture.scss",
+    "tokens:test-fixture:approximate-legacy-variables:migrate": "node scripts/tokens/lint-token-migrations.js --fix --approximate-legacy-variables scripts/tokens/fixtures/token-migration-test-fixture.js scripts/tokens/fixtures/token-migration-test-fixture.jsx scripts/tokens/fixtures/token-migration-test-fixture.scss",
+    "tokens:test-fixture:hard-coded-colors:no-choice": "node scripts/tokens/lint-token-migrations.js --hard-coded-colors --no-choice scripts/tokens/fixtures/token-migration-test-fixture.js scripts/tokens/fixtures/token-migration-test-fixture.jsx scripts/tokens/fixtures/token-migration-test-fixture.scss",
+    "tokens:test-fixture:hard-coded-colors:choice": "node scripts/tokens/lint-token-migrations.js --hard-coded-colors --choice scripts/tokens/fixtures/token-migration-test-fixture.js scripts/tokens/fixtures/token-migration-test-fixture.jsx scripts/tokens/fixtures/token-migration-test-fixture.scss",
+    "tokens:test-fixture:hard-coded-typography:no-choice": "node scripts/tokens/lint-token-migrations.js --hard-coded-typography --no-choice scripts/tokens/fixtures/token-migration-test-fixture.js scripts/tokens/fixtures/token-migration-test-fixture.jsx scripts/tokens/fixtures/token-migration-test-fixture.scss",
+    "tokens:test-fixture:hard-coded-typography:choice": "node scripts/tokens/lint-token-migrations.js --hard-coded-typography --choice scripts/tokens/fixtures/token-migration-test-fixture.js scripts/tokens/fixtures/token-migration-test-fixture.jsx scripts/tokens/fixtures/token-migration-test-fixture.scss",
+    "tokens:test-fixture:hard-coded-elevation:no-choice": "node scripts/tokens/lint-token-migrations.js --hard-coded-elevation --no-choice scripts/tokens/fixtures/token-migration-test-fixture.js scripts/tokens/fixtures/token-migration-test-fixture.jsx scripts/tokens/fixtures/token-migration-test-fixture.scss",
+    "tokens:test-fixture:hard-coded-elevation:choice": "node scripts/tokens/lint-token-migrations.js --hard-coded-elevation --choice scripts/tokens/fixtures/token-migration-test-fixture.js scripts/tokens/fixtures/token-migration-test-fixture.jsx scripts/tokens/fixtures/token-migration-test-fixture.scss",
+    "tokens:test": "node --test scripts/tokens/generate-tokens.test.js",
+    "icons:add": "node scripts/icons/add-icon.js",
+    "icons:generate": "node scripts/icons/generate-icon-modules.js && node scripts/icons/generate-storybook-icon-metadata.js",
+    "icons:test": "node --test scripts/icons/add-icon.test.js",
+    "icons:check": "node --test scripts/icons/add-icon.test.js && node scripts/icons/generate-icon-modules.js --check && node scripts/icons/generate-storybook-icon-metadata.js --check",
+    "migrate-styled-components": "node scripts/migrations/migrate-styled-components.js",
+    "start": "react-scripts start",
+    "build": "babel src --out-dir dist --copy-files --no-copy-ignored --ignore \"src/**/*.stories.js\",\"src/**/*.test.js\",\"src/release-notes/**\" && node scripts/inline-dynamic-font-files.js",
+    "clean": "rimraf ./dist",
+    "cls": "cmd /c cls",
+    "bailOut": "echo Check z.log file",
+    "test:bail": "npm run cls && npm run bailOut && react-scripts test --bail --watchAll > z.log 2>&1",
+    "test:simple": "npm run cls && react-scripts test",
+    "test": "cross-env CI=true react-scripts test --watchAll=false --coverage --reporters=default --coverageReporters=text-summary --coverageReporters=html --coverageReporters=lcov --coverageReporters=json",
+    "test:coverage": "cross-env CI=true react-scripts test --watchAll=false --coverage --reporters=default --coverageReporters=text-summary --coverageReporters=html --coverageReporters=lcov --coverageReporters=json",
+    "test:coverage:storybook": "node scripts/generate-storybook-coverage-data.js",
+    "test:fast": "cross-env CI=true react-scripts test --watchAll=false --runInBand --coverage=false",
+    "test:local": "react-scripts test --watch --coverage  --runInBand --reporters=default --reporters=jest-junit --coverageReporters=html",
+    "test:storybook": "vitest run --project storybook",
+    "test:updateSnapshot": "react-scripts test --updateSnapshot",
+    "test:verbose": "react-scripts test --verbose",
+    "test:warnings": "node scripts/test-warnings.js count",
+    "test:warnings:update": "node scripts/test-warnings.js update",
+    "test:watch": "react-scripts test --watchAll",
+    "eject": "react-scripts eject",
+    "storybook": "storybook dev -p 6006 -c .storybook",
+    "build-storybook": "storybook build -c .storybook",
+    "package": "yarn && yarn build && yarn pack",
+    "deps:check": "npm ls --package-lock-only --all --cache ./node_modules/.cache/npm",
+    "format": "prettier --write \"src/**/*.{js,jsx,scss}\"",
+    "format:check": "prettier --check \"src/**/*.{js,jsx,scss}\"",
+    "lint": "eslint \"src/**/*.{js,jsx}\"",
+    "lint:fix": "npm run lint -- --fix",
+    "lint:staged": "node scripts/commit-checks.js",
+    "lint:scss": "stylelint \"src/**/*.scss\"",
+    "lint:scss:fix": "npm run lint:scss -- --fix",
+    "lint:all": "npm run lint && npm run lint:scss",
+    "lint:all:fix": "npm run lint:fix && npm run lint:scss:fix",
+    "validate": "npm run lint:all && npm run tokens:check && npm test -- --runInBand && npm run build && npm pack --dry-run --cache ./node_modules/.cache/npm",
+    "prebuild": "yarn run clean && yarn run tokens:generate && yarn run icons:check && yarn lint",
+    "postinstall": "node scripts/husky-postinstall.js",
+    "sonar": "sonar-scanner-npm -Dsonar.host.url=http://ljknqnasv115:9000"
+  },
+  "lint-staged": {
+    "src/**/*.{js,jsx}": [
+      "node scripts/commit-checks.js eslint"
+    ],
+    "src/**/*.scss": [
+      "node scripts/commit-checks.js stylelint"
+    ]
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ],
+    "overrides": [
+      {
+        "files": [
+          "**/*.stories.*"
+        ],
+        "rules": {
+          "import/no-anonymous-default-export": "off"
+        }
+      }
+    ]
+  },
+  "jest": {
+    "collectCoverageFrom": [
+      "src/**/*.{js,jsx}",
+      "!src/**/*.stories.{js,jsx}",
+      "!src/**/*.docs.{js,jsx}",
+      "!src/**/*.test.{js,jsx}",
+      "!src/**/__tests__/**",
+      "!src/**/__snapshots__/**",
+      "!src/doc-components/**",
+      "!src/stories/**",
+      "!src/release-notes/**"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.15.0",
+    "@babel/core": "^7.15.0",
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
+    "@babel/preset-env": "^7.15.0",
+    "@babel/preset-react": "^7.14.5",
+    "@playwright/test": "^1.65.1",
+    "@sonar/scan": "^5.0.1",
+    "@storybook/addon-a11y": "^10.6.8",
+    "@storybook/addon-docs": "^10.6.8",
+    "@storybook/addon-vitest": "^10.6.8",
+    "@storybook/react-vite": "^10.6.8",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.1.5",
+    "@testing-library/react": "^14.1.2",
+    "@testing-library/user-event": "^14.4.3",
+    "@vitejs/plugin-react": "^5.1.4",
+    "@vitest/browser": "^5.1.1",
+    "@vitest/browser-playwright": "^5.1.1",
+    "axe-core": "^4.11.4",
+    "babel-eslint": "^10.1.0",
+    "babel-loader": "8.1.0",
+    "babel-plugin-styled-components": "^2.1.4",
+    "baseline-browser-mapping": "^2.11.12",
+    "clean-webpack-plugin": "^4.0.0",
+    "cross-env": "^7.0.3",
+    "eslint": "^8.57.0",
+    "eslint-config-airbnb": "^19.0.4",
+    "eslint-config-prettier": "^10.0.2",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "husky": "^9.1.7",
+    "jest-axe": "^10.0.0",
+    "jest-junit": "^16.0.0",
+    "lint-staged": "^16.1.6",
+    "prettier": "^3.5.2",
+    "react-scripts": "5.0.1",
+    "react-test-renderer": "^18.2.0",
+    "rimraf": "^3.0.2",
+    "sass": "^1.99.0",
+    "storybook": "^10.6.8",
+    "stylelint": "^16.23.1",
+    "stylelint-config-standard-scss": "^15.0.1",
+    "vite": "^7.0.8",
+    "vitest": "^5.1.1"
+  },
+  "resolutions": {
+    "minimatch": "^3.1.2",
+    "glob": "^7.2.3"
+  }
+}

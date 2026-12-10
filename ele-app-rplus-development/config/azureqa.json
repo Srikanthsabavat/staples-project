@@ -1,0 +1,832 @@
+{
+  "health": {
+    "route": "/health",
+    "adminRoute": "/admin/health",
+    "stateConfigFileName": "admin-health-state.json",
+    "adminHealthUpdateAllowRoles": [
+      "ADMIN",
+      "DEVOP",
+      "CICD"
+    ],
+    "useAdminHealthForGeneric": true
+  },
+  "security": {
+    "helmet": {
+      "contentSecurityPolicy": null,
+      "expectCt": false,
+      "referrerPolicy": false,
+      "hsts": false,
+      "noSniff": true,
+      "dnsPrefetchControl": true,
+      "ieNoOpen": true,
+      "frameguard": false,
+      "permittedCrossDomainPolicies": false,
+      "hidePoweredBy": true,
+      "xssFilter": true
+    },
+    "token": {
+      "cookie": "ctx-token",
+      "header": "x-ctx-token",
+      "algorithm": "HS256",
+      "encryption": "aes-256-ctr",
+      "salt": "b0490492e4e6f5c3410e5477aaca56dd",
+      "saltiv": "f1bb38bbd7ad2dde3d149f1c5270fdb58bf8598bb6459c0c957540f9082e285a",
+      "iv": "108138e8253634ec64d8414bbb6535c6",
+      "ivcrypto": true,
+      "ttl": 31540000000,
+      "session": {
+        "ttl": 3600,
+        "sbaTTL": 3600,
+        "skipEmptySessionDocCreate": true
+      },
+      "expiryttl": 1,
+      "isHttpOnlyTypeCookie": false
+    },
+    "csrf": {
+      "key": "_csrf",
+      "Path": "/"
+    },
+    "enableCsrf": false,
+    "headers": {
+      "deviceId": "x-device-id",
+      "traceHeader": "x-b3-traceid",
+      "xReqAppName": "x-req-app-name",
+      "xStaplesCanary": "x-stpl-canary",
+      "session": {
+        "legacySessionHeader": "sm_serversessionid",
+        "sessionHeader": "smserversessionid",
+        "legacy": "smsession",
+        "legacyCookie": "SMSESSION",
+        "sbaLegacy": "sasession",
+        "sbaLegacyCookie": "SASESSION",
+        "forge": "dcsso",
+        "forgeCookie": "dcsso",
+        "pingSBACookie": "PA.SBA",
+        "pingSDCCookie": "PA.SDC",
+        "invalidate": [
+          "^LOGGEDOFF$"
+        ],
+        "logoutSessionCookieValue": "LOGGEDOFF"
+      },
+      "canSendDeviceIdHeaderInRequest": true,
+      "allowCanaryHeaderInRequest": true,
+      "traceIdLength": 16,
+      "revertDotcomSessionCookieDomainChange": false,
+      "stopDotcomSessionCookieDrop": false,
+      "stopSBASessionCookieDrop": false,
+      "spanHeader": "x-b3-spanid",
+      "canSendSpanHeaderInRequest": true
+    },
+    "device": {
+      "cookie": "xdeviceid",
+      "ttl": 15552000000,
+      "enabled": true,
+      "overrideInitializedDeviceCookie": false,
+      "isHttpOnlyTypeCookie": false
+    },
+    "cryptoUtil": {
+      "cisCrypto": {
+        "enabled": true,
+        "skipCustomerInfo": true,
+        "algorithm": "aes-256-ctr",
+        "secretKey": "E70F1D3BABD98F108409709F15AE898EB35CE3B1911B3FA62A8D0A529F95ABFE",
+        "iv": "1AF36CD12052DAE6CF3056F2DABB214F",
+        "idmCISTokenCookie": "StaplesCiToken",
+        "reqCDIObj": "cdi"
+      }
+    }
+  },
+  "locale": {
+    "DOTCOM": {
+      "default": "en-US",
+      "supported": [
+        "en-US"
+      ]
+    },
+    "SBA": {
+      "default": "en-US",
+      "supported": [
+        "en-US"
+      ]
+    },
+    "CANADA": {
+      "default": "en-CA",
+      "supported": [
+        "en-CA",
+        "fr-CA"
+      ]
+    }
+  },
+  "tenant": {
+    "default": "DOTCOM",
+    "rules": [
+      {
+        "tenant": "DOTCOM",
+        "pattern": "staples\\.com$"
+      },
+      {
+        "tenant": "SBA",
+        "pattern": "(sba|business|advantage|ediversitynetwork|hitouch|southwestordering).*\\.com$"
+      },
+      {
+        "tenant": "CANADA",
+        "pattern": "\\.ca$"
+      },
+      {
+        "tenant": "QUILL",
+        "pattern": "quill\\.com$"
+      }
+    ]
+  },
+  "logs": {
+    "info": "info.log",
+    "warn": "warn.log",
+    "error": "error.log",
+    "access": "access.log",
+    "location": {
+      "access": "/var/log/nodejs"
+    },
+    "writeLogsToFiles": false,
+    "allowHealthRouteAccessLogs": false,
+    "allowAccessLogs": true,
+    "infoLogJWTObjectProperties": [
+      "client_id",
+      "user_name",
+      "routeId",
+      "routeType",
+      "flowType",
+      "flowId",
+      "sub",
+      "accountNumber",
+      "division",
+      "billToId",
+      "shipToId"
+    ],
+    "accessLogFormat": ":remote-addr - :remote-user [:date[iso]] :method \":url\" HTTP/:http-version :status :res[content-length] \":referrer\" \":user-agent\" [trace=:traceId, device=:deviceId, tenant=:tenant requestAppName=\":req[x-req-app-name]\" canary=:canary loggedIn=:isLoggedIn ctxCookieCount=:ctxCookieCount] :response-time"
+  },
+  "nephos": {
+    "auth": {
+      "timeout": 2000,
+      "cacheJwt": true,
+      "reUseClientJwtFromRequest": true,
+      "userEnv": "x-gus-env",
+      "protocol": "https",
+      "host": "nephos-qe-sec.az.staples.com",
+      "username": "iris-client",
+      "password": "r0nkBYgrjlXbzXBT",
+      "endpoint": "/oauth/token"
+    },
+    "serviceAgentOptions": {
+      "keepAlive": true,
+      "maxSockets": 1024,
+      "maxFreeSockets": 1024,
+      "keepAliveMsecs": 1000,
+      "timeout": 15000
+    },
+    "allowSelfSignedCert": true,
+    "jwtCacheKey": "serviceJwt",
+    "localCacheExpireTTLSec": 30,
+    "allowRequestTimeLineLog": false,
+    "configEnvRegionPattern": "%%ENV_REGION%%",
+    "resolveWithFullResponse": true,
+    "protocol": "https",
+    "aTierHost": "nephos-qe101-tiera.az.staples.com",
+    "openHost": "nephos-%%ENV_REGION%%-open.az.staples.com",
+    "secureHost": "nephos-%%ENV_REGION%%-pci.az.staples.com",
+    "globalizeHttpAgent": true
+  },
+  "preview": {
+    "param": "previewDay",
+    "header": "X-Preview-Day"
+  },
+  "cache": {
+    "type": "lru",
+    "max": 10000,
+    "ttl": 3600
+  },
+  "instrumentation": {
+    "initNewRelic": false,
+    "newRelic": {
+      "app_name": "iris-node-common",
+      "agent_enabled": false,
+      "labels": "Platform:TierA",
+      "attributes": {
+        "enabled": true,
+        "exclude": [],
+        "include": []
+      },
+      "distributed_tracing": {
+        "enabled": false
+      },
+      "error_collector": {
+        "enabled": true,
+        "ignore_status_codes": []
+      },
+      "high_security": true,
+      "license_key": "1e78df292d8808b44cfd497f3c47df6ff58dcc26",
+      "logging": {
+        "enabled": true,
+        "level": "info"
+      },
+      "rules": {
+        "ignore": [
+          "^/health",
+          "^/admin/health*"
+        ]
+      }
+    },
+    "newRelicNoConfigurationFile": true
+  },
+  "parsers": {
+    "body": {
+      "enable": true,
+      "jsonOptions": {},
+      "urlEncodedOptions": {
+        "extend": false
+      }
+    },
+    "cookie": {
+      "enable": true,
+      "cookieOptions": {}
+    }
+  },
+  "agent": {
+    "timeout": 15000
+  },
+  "rtm": {
+    "user": "rtm",
+    "password": "1r1$"
+  },
+  "headersToLog": [
+    "x-b3-traceid",
+    "x-device-id",
+    "jsessionid",
+    "tenantid",
+    "x-req-app-name",
+    "x-stpl-canary",
+    "x-stpl-env",
+    "user-agent",
+    "x-stpl-iam"
+  ],
+  "cloudEnabled": true,
+  "sessionipa": {
+    "timeout": 1000
+  },
+  "base64Enabled": true,
+  "server": {
+    "appNameLocationChange": true,
+    "httpPort": 3000,
+    "defaultHttpPort": 3000,
+    "httpsPort": 3000,
+    "defaultHttpsPort": 3000,
+    "certPassPhrase": "Staples@1234",
+    "gracefulShutdownTime": 20000,
+    "healthStatus": false,
+    "interceptor": {
+      "enableAppResponseSkipInterceptor": false,
+      "enableRequestTimeoutInterceptor": true,
+      "enableResponseTimeoutInterceptor": true,
+      "serverRequestTimeoutTime": 10000,
+      "serverResponseTimeoutTime": 10000,
+      "requestTimeoutStatusCode": 408,
+      "responseTimeoutStatusCode": 504
+    }
+  },
+  "clientProxies": {
+    "enable": false
+  },
+  "sbaAzureRamp": {
+    "isEnabled": false,
+    "webToggleName": "AZURE_TRAFFIC_REDIRECT",
+    "cookieName": "dc",
+    "cookieOptions": {
+      "path": "/",
+      "maxAge": 7776000000,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "none"
+    },
+    "internalAccountWebToggleName": "INTERNAL_TRAFFIC_RAMP",
+    "internalAccountSecondWebToggleName": "INTERNAL_TRAFFIC_RAMP_2",
+    "internalAccountCookieName": "aze"
+  },
+  "hasArsHandlingEnabled": true,
+  "slp": {
+    "headerSendServices": [
+      "gp-api-tierb-cis",
+      "gp-api-tierb-user",
+      "gp-api-tierc-user",
+      "idm-api-tierb-identity",
+      "idm-api-tierc-identity",
+      "gp-api-tierb-cart",
+      "gp-api-tierb-autorestock"
+    ],
+    "headerName": "x-stpl-feature",
+    "headerValue": "SLP",
+    "cookieName": "slp",
+    "cookieValue": "0719f8a9",
+    "isEnabled": true,
+    "isCisV2Enable": true
+  },
+  "analyticsConfig": {
+    "rokt": {
+      "url": "https://public-api-demo.rokt.com/v1/cart",
+      "apiKey": "$t@ple$",
+      "clientId": "299"
+    },
+    "tiktok": {
+      "url": "https://business-api.tiktok.com/open_api/v1.2/pixel/track/",
+      "apiKey": "b5a59c73cb7f75624b3d6977cf064812d38e8a91"
+    },
+    "facebook": {
+      "url": "https://graph.facebook.com/v11.0/902194693239898/events",
+      "dotcomURL": "https://graph.facebook.com/v11.0/902194693239898/events",
+      "sbaURL": "https://graph.facebook.com/v11.0/2034557960096892/events",
+      "apiKey": "EAAGEWoZCaWa0BO0A2gItUYYhXg4FpTuaKlyt8xjY6Pd7DbLcBwUopvSmGPKPykpXb8OFZAH43nUZC1QuQcZAuMQPYB3cWeLdDzjm3gGCuerJTbwLO64Rq38s4t76IGYuxZBYniFboRhMrfTkKMRedwTk5jjDZCAhwNAG09VxEP5WvKcPngHsDKwbJFQAKsUMWTxQZDZD"
+    },
+    "inmobi": {
+      "url": "https://uat-t.commerce.inmobi.com/v1/events/",
+      "apiKey": "MTEyM2RhNWUtNTc3Ni00NjcwLWFiMDgtNzdmMzUyMjhiZGU1",
+      "clientId": "4987041"
+    },
+    "crealytics": {
+      "url": "https://spa-tracker.spapi.io/conversion",
+      "clientId": "1",
+      "siteId": "1",
+      "dotcomClientId": "1",
+      "dotcomSiteId": "1",
+      "sbaClientId": "8",
+      "sbaSiteId": "19"
+    }
+  },
+  "logLevel": "DEBUG",
+  "hasSBAArsHandlingEnabled": true,
+  "clientServiceLpd": {
+    "agentOptions": {
+      "keepAlive": true,
+      "keepAliveMsecs": 60000,
+      "maxSockets": 1024,
+      "maxFreeSockets": 1024
+    },
+    "isReuseSocket": true,
+    "api": {
+      "sparxConnection": {
+        "serviceURL": "http://sparx-api-integration.staples.com/api/hog/v5/",
+        "defaultMerchantId": "fd79a0dd-76c7-2d97-b9c8-d043d4b18cf9",
+        "defaultSBAMerchantId": "48c606bf-d4cc-450d-a7e9-4d5bc7ed64ea",
+        "api_version": 5,
+        "number_of_products": 30,
+        "timeout": 500
+      },
+      "sparxConnectionV2": {
+        "serviceURL": "https://sparx-recs-de-lb.az.staples.com/v1/recs",
+        "number_of_products": 30,
+        "timeout": 500
+      },
+      "gp-warranty-api": {
+        "name": "gp-api-tierc-product",
+        "path": "/relatedproduct/v1/find",
+        "timeout": 2000
+      },
+      "gp-warranty-api-v2": {
+        "name": "gp-api-tierc-product",
+        "path": "/relatedproduct/v2/find",
+        "timeout": 2000
+      },
+      "gp-tierc-category": {
+        "name": "gp-api-tierc-category",
+        "path": "/category",
+        "timeout": 3000
+      },
+      "hon-configurator-search-api": {
+        "name": "global-search-engine",
+        "path": "http://solr-engine-dotcom-qa-ned.staples.com/global-search-engine/v2/browse/SDC/en_US",
+        "port": "",
+        "timeout": 3000,
+        "searchCategoryId": "CL350275",
+        "facets": [
+          "Seat Type",
+          "Product Assembly",
+          "Mesh Color",
+          "Arm Type",
+          "Caster",
+          "Seat Lumbar Support",
+          "Base",
+          "Frame Color",
+          "Seat Color",
+          "Seat Control"
+        ]
+      },
+      "membership-service": {
+        "name": "gp-api-tierb-global-membership",
+        "path": "/v3/",
+        "timeout": 300,
+        "protocol": "https"
+      },
+      "gp-api-tierc-user": {
+        "name": "gp-api-tierc-user",
+        "path": "/v1",
+        "timeout": 300,
+        "protocol": "https"
+      },
+      "store-locator-nephos": {
+        "name": "gp-api-tierc-store-locator",
+        "path": "/v1/storelocator/storeSearch?locale=en_US&hours=true",
+        "timeout": 400
+      },
+      "local-business-nephos": {
+        "name": "gp-api-tierc-store-locator",
+        "path": "/v1/storelocator/localBusiness",
+        "timeout": 4000
+      },
+      "lpd-ecom-content-service": {
+        "name": "gp-api-tierc-lpd",
+        "path": "/v1/ecommcontent/template/getcmsContent",
+        "timeout": 3000
+      },
+      "adobe-target": {
+        "clientCode": "staples",
+        "hostname": ".tt.omtrdc.net",
+        "path": "/rest/v1/delivery",
+        "timeout": 500,
+        "domains": {
+          "StaplesDotCom": ".staples.com",
+          "StaplesAdvantage": ".staplesadvantage.com"
+        },
+        "protocol": "https",
+        "ttl": 3600,
+        "dotcomEnvId": 56585,
+        "saEnvId": 57484
+      },
+      "adobe-admin-apis": {
+        "staples-config": {
+          "clientId": "a2cc86f17a184253afcb30dc2e86a307",
+          "clientSecret": "${ADOBE_CLIENT_SECRET}",
+          "scopes": "openid, AdobeID, target_sdk, additional_info.projectedProductContext, read_organizations, additional_info.roles"
+        },
+        "activities-list-api": {
+          "path": "https://mc.adobe.io/staples/target/activities?state=approved",
+          "timeout": 1500,
+          "ENABLE_ACTIVITIES_LIST": true,
+          "scheduleTimer": "0 */1 * * *",
+          "cacheKey": "Adobe_PERS_Live_Activities",
+          "ttl": 3600
+        },
+        "oAuth-access-token-api": {
+          "path": "https://ims-na1.adobelogin.com/ims/token/v3",
+          "timeout": 1500
+        }
+      },
+      "adobe-edge-network": {
+        "organizationId": "6822771A519160C10A490D4C",
+        "api_key": "ad5b6d5d25ea4238a00e4c61ce722c00",
+        "adobe_stream_client": "de26b23d-41d4-43f3-8e6a-4a475af6a0f4",
+        "adobe_stream_server": "0872239b-21fb-417d-989f-ebb41d5d0493",
+        "ENABLE_RECS_AEP_FLOW": true,
+        "ENABLE_PERS_AEP_FLOW": true,
+        "ENABLE_AEP_CLIENT_ANALYTICS": true,
+        "timeout": 500
+      },
+      "customer-rewards-info": {
+        "name": "gp-api-tierc-rewards",
+        "path": "/v2/customerRewardsInfo",
+        "timeout": 1500
+      },
+      "customer-available-rewards": {
+        "name": "gp-api-tierb-rewards",
+        "path": "/v2/couponsinfo",
+        "timeout": 1500
+      },
+      "customer-rewards-profile": {
+        "name": "gp-api-tierc-rewards",
+        "path": "/v1/profile",
+        "timeout": 300
+      },
+      "customer-account-lookup": {
+        "name": "gp-api-tierb-rewards",
+        "path": "/v1/rewards/accountinfo",
+        "timeout": 1500
+      },
+      "slp-customer-rewards-info": {
+        "name": "gp-api-tierc-rewards",
+        "path": "/v4/rewards/accountinfo",
+        "timeout": 500
+      },
+      "marketo-rest": {
+        "path": "https://896-JNU-907.mktorest.com/rest/v1/leads/submitForm.json",
+        "timeout": 15000,
+        "protocol": "https"
+      },
+      "marketo-identity": {
+        "path": "https://896-jnu-907.mktorest.com/identity/oauth/token?grant_type=client_credentials",
+        "timeout": 5000,
+        "protocol": "https",
+        "clientId": "5c8b6793-6ede-442b-ba7a-a6c0afc543fc",
+        "clientSecret": "Fj7cc9DWnnfZTBGrqnjbb8AeQqvAf7Zy",
+        "authorizedUser": "Staples-DTH-User@Adobe.com"
+      },
+      "criteo-api": {
+        "name": "criteo-api",
+        "path": "https://d.us.criteo.com/delivery/retailmedia",
+        "params": "nolog=1",
+        "timeout": 500
+      },
+      "solr-service": {
+        "path": "http://discovery-api-tierc-gse-service-%%ENV_REGION%%.az.staples.com/global-search-engine/v3/printservices/SA/",
+        "timeout": 2000,
+        "protocol": "http"
+      },
+      "hf-menu-content-service": {
+        "name": "gp-api-tierc-lpd",
+        "path": "/v1/ecommcontent/dynamiccontent",
+        "timeout": 3000,
+        "ttl": 3600
+      },
+      "ptd-api-order-tierb-v2": {
+        "name": "ptd-api-tierb-order",
+        "path": "/v2/",
+        "protocol": "https",
+        "timeout": 1000,
+        "pageSize": 50,
+        "fetchNumberOfImagesPerTile": 1,
+        "getApprovalData": true,
+        "dataSize": 7
+      },
+      "ptd-api-order-tierb-v1": {
+        "name": "ptd-api-tierb-order",
+        "path": "/v1/",
+        "protocol": "https",
+        "timeout": 1000
+      },
+      "gp-api-tierc-product": {
+        "name": "gp-api-tierc-product",
+        "path": "/product/v2/find",
+        "timeout": 1000,
+        "noSkuImage": "/is/image/Staples/noimage_sc7?$std$",
+        "protocol": "https"
+      },
+      "ptd-api-tierb-order-v2-fpi": {
+        "name": "ptd-api-tierb-order",
+        "path": "/v2/",
+        "timeout": 1000,
+        "endPoint": "/order/purchasedItems",
+        "protocol": "https"
+      },
+      "business-universe-api": {
+        "host": "https://nephos-perf-open.staples.com",
+        "path": "/bu-api-tierb-mstr-data/v1/persons/search",
+        "timeout": 1000,
+        "buAuthUrl": "https://bu2-api-mstr-data-usr:KdclCn0yeRYOEwIg@nephos-perf-sec.staples.com/oauth/token?grant_type=client_credentials"
+      },
+      "teacher-lists-api": {
+        "path": "https://api.teacherlists.com/v4",
+        "app_id": "761823f3",
+        "app_key": "881a4113cee61cf31d3f8abdbf79f236",
+        "protocol": "https"
+      }
+    },
+    "msOfficeClass": "CL217460",
+    "facetFields": [
+      "Seat Type",
+      "Product Assembly",
+      "Mesh Color",
+      "Arm Type",
+      "Caster",
+      "Seat Lumbar Support",
+      "Base",
+      "Frame Color",
+      "Seat Color",
+      "Seat Control"
+    ],
+    "recommendation": {
+      "BundleAlsoConsider": {
+        "enabled": true
+      },
+      "BundleAlsoConsiderATC": {
+        "enabled": true
+      }
+    },
+    "inMobi": {
+      "path": "https://uat-ads.commerce.inmobi.com/v1/ads/",
+      "x-api-key": "MTEyM2RhNWUtNTc3Ni00NjcwLWFiMDgtNzdmMzUyMjhiZGU1",
+      "clientId": "4987041",
+      "timeout": 2000
+    },
+    "crealytics": {
+      "path": "https://spa-adserver-us-1-qa.spapi.io/v3/",
+      "dotcom": {
+        "homePageId": "5ac273c6-88ac-4acb-a02f-638ae8d5b6af",
+        "publisherId": "53894242-2763-4d06-91e2-7a02770fdf58",
+        "categoryAdGridId": "94a343bd-a252-4afe-9f4f-6021ecedbb00",
+        "customerAlsoPurchasedAdGridId": "ffc19901-55ca-44fe-8ddd-686138a23801",
+        "categoryPageSkuDiscoveryCMSAdGridId": "02224408-6827-4c82-9a6d-b639f36c6e92",
+        "checkoutPageCustomersAlsoBoughtHybridAdGridId": "f72d25d7-01fa-455f-a5ea-36afd6899d4f"
+      },
+      "sba": {
+        "homePageId": "ef219864-82be-44ed-b151-e62dd3bac3e4",
+        "publisherId": "535115e3-44f8-4295-bc63-ddd3f6ebc754",
+        "categoryAdGridId": "130d10b0-d192-47f7-9380-385e3b67e4c7",
+        "customerAlsoPurchasedAdGridId": "7e6ef9ed-2994-410c-aced-a37dfb26b6bf",
+        "categoryPageSkuDiscoveryCMSAdGridId": "69392e8e-42dd-4f65-8b27-2232095d31f9"
+      },
+      "email": {
+        "transactionEmailAdGrid": "fe36e58c-388a-42c2-b8d3-98fc1abaee8d",
+        "marketingEmailAdGrid": "2bc6018c-d4fa-48c6-ba9b-bd4f37afd996",
+        "shippingEmailAdGrid": "124af291-aa7a-4e10-8cca-5108f097a861",
+        "outForDeliveryEmailAdGrid": "097eab35-bfb0-49a6-a808-897721f2485c",
+        "deliveredEmailAdGrid": "4a98718e-6b4f-4af3-9a33-13523afa36f7"
+      },
+      "timeout": 2000,
+      "protocol": "https"
+    },
+    "adobeAnalytics": {
+      "dotcom": {
+        "path": "https://smetrics.staples.com/b/ss/",
+        "reportSuiteId": "staplescomdev",
+        "dataCollectionHost": "smetrics.staples.com"
+      },
+      "sba": {
+        "path": "https://smetrics.staplesadvantage.com/b/ss/",
+        "reportSuiteId": "staplesnwdev",
+        "dataCollectionHost": "smetrics.staplesadvantage.com"
+      },
+      "codeVersion": "JS-2.1.0"
+    },
+    "subscribe-user-attentive": {
+      "path": "https://api.attentivemobile.com/v1/subscriptions",
+      "signUpSourceIdFooter": "469438",
+      "signUpSourceIdLandingPages": "469440",
+      "token": "b3dxcXFwSDA2amYwbENFVXd3ZWowM0FEWWNPV3JQaTg2dTNz",
+      "timeout": 600
+    },
+    "ecomm-content-service": {
+      "name": "gp-api-tierc-lpd",
+      "path": "/v1/ecommcontent/template/",
+      "timeout": 300,
+      "protocol": "https",
+      "ttl": 3600,
+      "datePreview": true
+    }
+  },
+  "clientServiceSearch": {
+    "bloomreach": {
+      "url": "https://search.dxpapi.com/api/v1/core/",
+      "sbaUrl": "https://search.dxpapi.com/api/v1/core/",
+      "dotComParams": {
+        "domain_key": "staples_com",
+        "account_id": 5405
+      },
+      "sbaParams": {
+        "domain_key": "staplesadvantage_qa7",
+        "account_id": 5337
+      }
+    },
+    "precompute": {
+      "cron": "0 0 3 * * *",
+      "zipToFc": {
+        "listUrl": "https://nip01storagetitanqe1.blob.core.windows.net/titan-dotcom-fctozip?sp=rl&st=2025-04-16T15:13:28Z&se=2027-06-03T23:13:28Z&spr=https&sv=2024-11-04&sr=c&sig=7%2F1VmGrX4xiyuDi7Mj5ahEHY7hjoaGICa%2Ffba4xA4y8%3D&restype=container&comp=list",
+        "downloadUrl": "https://nip01storagetitanqe1.blob.core.windows.net/titan-dotcom-fctozip/{filename}?sp=rl&st=2025-04-16T15:13:28Z&se=2027-06-03T23:13:28Z&spr=https&sv=2024-11-04&sr=c&sig=7%2F1VmGrX4xiyuDi7Mj5ahEHY7hjoaGICa%2Ffba4xA4y8%3D",
+        "mappingFilePrefix": "ies_fc_to_zip"
+      },
+      "fcToRegion": {
+        "listUrl": "https://nip01storagetitanqe1.blob.core.windows.net/titan-dotcom-fctoregion?restype=container&comp=list&sp=rl&st=2025-01-09T21:27:53Z&se=2028-03-12T05:27:53Z&spr=https&sv=2022-11-02&sr=c&sig=4TlCK3RYSpg96k3Kujm72LCsN4dAV9ZkXpQRPWF8%2BOU%3D",
+        "downloadUrl": "https://nip01storagetitanqe1.blob.core.windows.net/titan-dotcom-fctoregion/fcToRegion.csv?sp=rl&st=2025-01-09T21:27:53Z&se=2028-03-12T05:27:53Z&spr=https&sv=2022-11-02&sr=c&sig=4TlCK3RYSpg96k3Kujm72LCsN4dAV9ZkXpQRPWF8%2BOU%3D",
+        "mappingFilePrefix": "fcToRegion"
+      }
+    },
+    "agentOptions": {
+      "keepAlive": true,
+      "keepAliveMsecs": 1000,
+      "maxSockets": 1024,
+      "maxFreeSockets": 1024
+    }
+  },
+  "headerFooterConfig": {
+    "enableAdobe": true,
+    "enableAdobeTopHatSA": true,
+    "enableHeaderTemplate": true
+  },
+  "appName": "ele-app-rplus",
+  "connections": {
+    "default": {
+      "routes": {
+        "cors": false
+      }
+    }
+  },
+  "sparx": {
+    "url": "https://api-integration.staples-sparx.com/",
+    "method": "api/hog/v5/collect",
+    "tokenMethod": "api/hog/v5/get-session-token",
+    "merchant_id": "fd79a0dd-76c7-2d97-b9c8-d043d4b18cf9",
+    "count": 180,
+    "pageLimit": 60
+  },
+  "enroll": {
+    "skuLimit": 5,
+    "memberFavourates": [
+      "707196",
+      "1149611",
+      "163865",
+      "137961",
+      "558255",
+      "1949018",
+      "125328"
+    ],
+    "filterEnabled": true,
+    "memPriceDifference": 5,
+    "paperSku": 27.49
+  },
+  "suffixCodes": {
+    "customPick": "RPLUS:PP",
+    "enrollSparx": "BEDLP:LP1"
+  },
+  "membership": {
+    "sku": "2400385",
+    "customerAttributes": [
+      {
+        "name": "tierSegment",
+        "value": "FREE_BRP"
+      }
+    ]
+  },
+  "cancelMembershipStaplesPlus": {
+    "service": "gp-api-tierb-global-membership",
+    "version": "/v1",
+    "endpoint": "/csr/cancelMembership"
+  },
+  "getMembershipsAPISwitch": {
+    "versionSwitchMode": true
+  },
+  "contentService": {
+    "loadFromHippo": true,
+    "conveyorSvcName": "gp-api-tierc-content-service",
+    "hippoSvcName": "gp-api-tierc-lpd"
+  },
+  "sba": {
+    "defaultZipcode": "01702",
+    "previewMode": false,
+    "companyCode": "001",
+    "qss": {
+      "service": "gp-api-tierb-global-membership",
+      "version": "/v1",
+      "endpoint": "/getQuarterlySavings",
+      "premiumBenefitsLink": "https://qe102.staplesadvantage.com/gms/sba/benefits/premium",
+      "selectBenefitsLink": "https://qe102.staplesadvantage.com/gms/sba/benefits/select",
+      "showReportsCode": "U_VR"
+    },
+    "marketo": {
+      "formjs": "<script src='//app-ab28.marketo.com/js/forms2/js/forms2.min.js'></script>",
+      "smartformjs": "<script type='text/javascript' src='//d12ulf131zb0yj.cloudfront.net/SmartForms.js' data-token='120511'></script>"
+    },
+    "clientConfigs": {
+      "marketo": {
+        "formName": "mktoForm_1065",
+        "appUrl": "//app-ab28.marketo.com",
+        "munchkinId": "251-EJP-888",
+        "formId": 1065
+      },
+      "enroll": {
+        "policyUrl": "/hc",
+        "tcsUrl": "/hc/?id=38ccfecb-062d-4a47-b68c-b5e8605797a6"
+      },
+      "benefits": {
+        "carouselTitle": "",
+        "sku": [
+          "562896",
+          "784551",
+          "344887",
+          "331271",
+          "707195",
+          "917860",
+          "719413",
+          "328425",
+          "236240",
+          "518986",
+          "442901",
+          "424961",
+          "100579",
+          "271674"
+        ]
+      }
+    }
+  },
+  "CIS": {
+    "timeout": 3000
+  },
+  "errorPage": {
+    "redirect": false
+  },
+  "custompick": {
+    "url": "https://qe101.staples.com/gms/custompick",
+    "search": "http://solr-engine-dotcom-perf-ned.staples.com/global-search-engine/v1/SDC/en_US/bySearchTerm"
+  },
+  "rhel8Node18": {
+    "enable": true,
+    "createServerOptions": {
+      "keepAlive": true,
+      "keepAliveTimeout": 31000,
+      "headersTimeout": 32000
+    }
+  }
+}

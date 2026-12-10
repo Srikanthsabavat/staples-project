@@ -1,0 +1,36 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CarouselTitle renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-eqUAAy gQFATK"
+  data-sui={true}
+  direction="row"
+  id=""
+  size="lg"
+>
+  <h2 />
+  <button
+    aria-label={null}
+    className="sc-aXZVg haZTKK"
+    data-sui={true}
+    disabled={false}
+    id={null}
+    onClick={[Function]}
+    onKeyDown={[Function]}
+    selected={false}
+    size="sm"
+    tabIndex="0"
+    type="button"
+    width="auto"
+  >
+    <span
+      className="sc-gEvEer ePesPL"
+      disabled={false}
+      selected={false}
+      size="sm"
+    >
+      Example Button
+    </span>
+  </button>
+</div>
+`;

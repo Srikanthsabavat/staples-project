@@ -1,0 +1,259 @@
+@import 'node_modules/staples-ui/dist/styles/staplesui.scss';
+.pdfContainer{
+    position: absolute;
+    top: -2000px;
+    margin: 0 20px;
+
+    table {
+        width: 100%;
+        margin-left:auto;
+        margin-right:auto;
+        border-collapse: separate;
+    }  
+    th {
+        height: 80px;
+        font-size: 10px;
+        vertical-align: middle;
+    }
+    td {
+        text-align: left;
+        padding: 10px;
+    }
+
+.pdfContent{
+    width: 100%;
+    margin-left:auto;
+    margin-right:auto;
+  
+    .logoWrapper{
+        padding:20px 0px 20px 0px;
+        .logo{
+            width:20%;
+            display:inline-block;
+        }
+    }
+    .topSec{
+        width:70%;
+        display:flex;
+        flex-direction:row;
+        flex-wrap:wrap;
+        margin-bottom:15px;
+        .compName{
+           width:60%;
+           @include font(motiva_bold);
+           font-size:20px;
+        }
+        .statementSec{
+            width:40%;
+            text-align:right;
+            .disptimePeriod{
+                @include font(base);
+                font-size:13px;
+                margin-top:10px;
+                margin-bottom:5px;
+            }
+            .dispQtr{
+                @include font(motiva_bold);
+                font-size:14px;
+            }
+        }
+    }
+    .qsrSections{
+        width:100%;
+        display:flex;
+        flex-direction:row;
+        flex-wrap:wrap;
+        .qsrleftSections{
+            width:71%;
+            .qsrPdf{
+                width:100%;
+                table, th, td {
+                    border: 1px solid black;
+                }
+                td{
+                    width:50%;
+                    border-top:none;
+                    &:nth-child(2){
+                        border-left:none;
+                    }
+                }
+                .title{
+                    @include font(base);
+                    font-size:20px;
+                    text-align: center;
+                }
+                .savingsSpnedTitle{
+                    @include font(base);
+                    font-size:15px;
+                }
+                .savingsTitle{
+                    @include font(base);
+                    font-size:15px;
+                    width:50%;
+                    &.qtrsavingsTitle{
+                        font-size:20px;
+                    }
+                }
+                .savingsVal{
+                    @include font(motiva_bold);
+                    font-size:20px;
+                    width:50%;
+                    &.qtrsavingsVal{
+                        font-size:26px;
+                    }
+                }
+                .savingSubVal{
+                     @include font(base);
+                    font-size:15px;
+                }
+            }
+
+            .benefitsPdf{
+                margin-top:30px;
+                margin-bottom:30px;
+                text-align:center;
+                border: 1px solid black;
+                .title{
+                     @include font(base);
+                    font-size:20px;
+                    text-align: center;
+                }
+                table{
+                    text-align:center;
+                    border: 1px solid black;
+                }
+                th{
+                    border-bottom: 1px solid black;
+                    height: 50px;
+                }      
+                .benUsed{                
+                    .benTitle{
+                       @include font(motiva_bold);
+                        font-size: 15px;
+                        line-height:15px;
+                        margin-top: 15px;
+                        margin-bottom: 20px;       
+                    }
+                    .benCont{
+                        display: flex;
+                        margin-bottom: 10px;
+                        .benImg{
+                            background: url(../images/ticker.png);
+                            width: 22px;
+                            height: 22px;
+                            display: inline-block;
+                            margin-left:5px;                          
+                        }
+                        .benTxt{
+                             @include font(base);
+                            margin-top: 3px;
+                            margin-left: 10px;
+                            font-size: 15px;
+                            line-height:15px;
+                        }
+                    }
+                    &.notBenUsed{
+                        .benTitle{
+                            margin-top: 20px;
+                        }
+                        .benImg{
+                            background: url(../images/dot.png);
+                            margin-left:0px;
+                        }
+                    }
+                }
+            }
+    
+            .workwinsPdf{
+                width:100%;
+                table, th, td {
+                    border: 1px solid black;
+                }
+                td{
+                    width:50%;
+                    border-top:none;
+                    &:nth-child(2){
+                        border-left:none;
+                    }
+                }
+                .title{
+                     @include font(base);
+                    font-size:20px;
+                    sup{
+                        font-size:11px;
+                    }
+                }
+                .totalSpend{
+                     @include font(base);
+                    font-size:15px;
+                    sup{
+                        font-size:10px;
+                    }
+                }
+                .wwTxt{
+                     @include font(base);
+                    font-size:15px;
+                    width:50%;
+                    &.wwsavtxt{
+                        font-size:20px;
+                        sup{
+                            font-size:11px;
+                        }
+                    }                  
+                }
+                .wwValue{
+                   @include font(motiva_bold);
+                    font-size:20px;
+                    width:50%;
+                    &.wwsavValue{
+                        font-size:26px;
+                    }
+                }
+            }
+        }
+        .qsrPdfAccount{
+            width:25%;
+            margin-left:auto;
+            margin-right:auto;
+            table{
+                text-align:center;
+            }
+            th{
+                border: 1px solid black;
+            }
+            .title{
+                 @include font(base);
+                font-size:20px;
+                text-align:center;
+            }
+            .accSec{
+                    width:100%;
+
+            
+            .accTitle{
+                 @include font(base);
+                font-size:15px;
+            }
+            .accVal{
+               @include font(motiva_bold);
+                font-size:18px;
+
+            }
+        }
+    }
+}   
+}
+}
+
+@media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
+    .compName {
+        div{
+            letter-spacing: 2px;
+        }
+    }
+    .pdfContainer{
+        p {
+            letter-spacing: 2px;
+        }
+    }
+ }

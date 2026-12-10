@@ -1,0 +1,148 @@
+@import 'node_modules/staples-ui/dist/styles/staplesui.scss';
+
+.accountContainer {
+    width: 100%;
+
+    @include breakpoint(sm) {
+        // margin: 0;
+        order: -1;
+        width: 100%;
+    }
+}
+
+
+.anchorlink {
+    color: #0068df;
+    text-decoration: none;
+}
+
+.caretRight {
+    position: relative;
+    left: 5px;
+}
+
+.accountInfo {
+    .title {
+        @include font(motiva_medium);
+        font-size: 20px;
+        line-height: 20px;
+        height: 63px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        margin: 0;
+        font-weight: normal;
+
+        @include breakpoint(sm) {
+            font-size: 15px;
+        }
+    }
+
+    .savingsInfo a:focus {
+        outline: 1px solid #4D90FE;
+    }
+
+    .savingsInfo {
+        text-align: center;
+        margin-left: 10px;
+
+        @include breakpoint(xs) {
+            text-align: center;
+
+            .accText:nth-last-of-type(1) {
+                display: block;
+            }
+        }
+
+    }
+
+    .accText {
+        @include font(motiva_light);
+        font-size: 15px;
+        line-height: 15px;
+        margin-top: 20px;
+
+        &.accUsers {
+            @include font(motiva_light);
+            margin-top: 10px;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+
+        @include breakpoint(sm) {
+            display: inline-block;
+        }
+    }
+
+    .accValue {
+        width: 100%;
+        @include font(motiva_medium);
+        font-size: 20px;
+        line-height: 26px;
+        margin-top: 10px;
+
+        @include breakpoint(sm) {
+            display: inline-block;
+            margin-left: 20px;
+            font-size: 20px;
+        }
+    }
+
+    .qsrlinks {
+        text-align: center;
+        margin: 20px 0 10px 10px;
+        padding: 20px 0 10px 0;
+        border-top: 1px solid #e7e7e7;
+        font-size: 14px;
+        line-height: 14px;
+
+        @include breakpoint(xs) {
+            text-align: center;
+        }
+
+        .linksTitle {
+            margin-bottom: 10px;
+            margin-top: 0px;
+            @include font(motiva_bold);
+        }
+
+        .linkSubtitle {
+            margin-bottom: 10px;
+            margin-top: 0px;
+            @include font(motiva_light);
+        }
+
+        .displayReportlinks a:focus {
+            outline: 1px solid #4D90FE;
+        }
+
+        .displayReportlinks {
+            display: inline-block;
+            width: 100%;
+            margin-bottom: 10px;
+            margin-top: 0px;
+
+            .linkDesc {
+                @include font(motiva_light);
+
+                &:hover {
+                    text-decoration: underline;
+                }
+
+            }
+        }
+    }
+}
+
+.premium {
+    background-color: $premium;
+    color: $white;
+}
+
+.select {
+    background-color: $select;
+    color: $white;
+}

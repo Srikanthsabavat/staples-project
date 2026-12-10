@@ -1,0 +1,62 @@
+{
+    "name": "@euf/ele-loyalty",
+    "version": "2.8.10-beta.8",
+    "description": "Loyalty Component library",
+    "main": "lib/index.js",
+    "engines": {
+        "node": ">= 22",
+        "npm": ">= 10"
+    },
+    "license": "UNLICENSED",
+    "author": {
+        "name": "Rewards Loyalty Team or Membership Team",
+        "email": "LoyaltyDevTeam@Staples.com"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://bitbucket.staples.com/projects/EUF/repos/ele-project-loyalty"
+    },
+    "scripts": {
+        "clean": "rimraf ./lib",
+        "prepublish": "npm run build",
+        "babel:build": "babel src --out-dir lib --extensions '.js,.jsx' --copy-files --source-maps inline --ignore \"./src/**/__snapshots__/*.test.js.snap\",\"./src/**/*.test.js\"",
+        "build": "npm run clean && npm run babel:build",
+        "test": "echo '*** TESTS ON HOLD ***'",
+        "test:unconfigured": "node scripts/test.js --env=jsdom --coverage",
+        "lint": "eslint --ext .js,.jsx src"
+    },
+    "devDependencies": {
+        "@babel/cli": "^7.0.0",
+        "@babel/core": "^7.21.3",
+        "@babel/eslint-parser": "^7.24.7",
+        "@babel/plugin-proposal-class-properties": "^7.0.0",
+        "@babel/preset-env": "^7.0.0",
+        "@babel/preset-react": "^7.18.6",
+        "babel-jest": "^28.1.0",
+        "babel-plugin-css-modules-transform": "^1.6.1",
+        "babel-plugin-styled-components": "^2.0.7",
+        "babel-plugin-transform-class-properties": "^6.24.1",
+        "documentation": "^5.3.2",
+        "eslint": "^9.39",
+        "eslint-plugin-react": "^7.33.2",
+        "express": "^4.18.2",
+        "flow-bin": "^0.53.1",
+        "istanbul": "^0.4.5",
+        "react-intl-redux": "^2.3.0",
+        "request": "^2.87.0",
+        "request-promise": "^4.2.2",
+        "rimraf": "^2.6.2"
+    },
+    "dependencies": {
+        "@ecuf/common": "^4.2.2",
+        "@euf/client-service-identity": "^7.0.1",
+        "axios": "^1.15.2",
+        "iris-node-common": "^1.48.0",
+        "jsbarcode": "^3.11.0",
+        "lodash.clonedeep": "^4.5.0",
+        "react-html-parser": "^2.0.2",
+        "staples-ui": "^1.104.0",
+        "styled-components": "^5.3.9",
+        "xmldom": "^0.5.0"
+    }
+}

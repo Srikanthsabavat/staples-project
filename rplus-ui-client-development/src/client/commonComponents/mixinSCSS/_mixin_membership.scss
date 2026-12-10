@@ -1,0 +1,46 @@
+//Color
+$white: $light_gray_1;
+$darkgrey: $dark_gray_1;
+$lightgrey: $light_gray_3;
+$lightgreymix: #575757;
+$purewhite: $white;
+$red: #cc0000;
+$color_lemon_green: #96c93f;
+$color_dark_color_m1: #757575;
+$color_blue_m1: #0875e3;
+
+//Mixins
+@mixin padding($top: null, $right: null, $bottom: null, $left: null) {
+    padding: $top $right $bottom $left;
+}
+
+@mixin size($width, $height) {
+    height: $height;
+    width: $width;
+}
+
+@mixin fontSetup($font-size: 13px, $font-weight: bold, $font-stretch: normal, $font-style: normal) {
+    @include font(base);
+    font-size: $font-size;
+    font-weight: $font-weight;
+    font-stretch: $font-stretch;
+    font-style:  $font-style;
+}
+
+@mixin customTextOverflow() {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+@mixin defaultWidth() {
+    width: 100%;
+}
+
+@mixin maxHeightTransition() {
+    -webkit-transition: max-height 2s;
+    -moz-transition: max-height 2s;
+    -o-transition: max-height 2s;
+    -ms-transition: max-height 2s;
+    transition: max-height 2s;
+}

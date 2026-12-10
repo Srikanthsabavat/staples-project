@@ -1,0 +1,107 @@
+import java.util.regex.Matcher
+
+library "cicd-shared-lib"
+
+String jenkEnvDump = "--- Start Jenkins Environment ---\n"
+jenkEnvMap = env.getEnvironment()
+    
+for ( envKey in jenkEnvMap.sort() ) {
+    jenkEnvDump += "${envKey}\n"
+}
+
+jenkEnvMap = null
+jenkEnvDump += "--- End Jenkins Environment ---\n"
+echo jenkEnvDump
+
+String sysEnvDump = "--- Start System Environment ---\n"
+sysEnvMap = System.getenv()
+    
+for ( envKey in sysEnvMap.sort() ) {
+    sysEnvDump += "${envKey}: ${sysEnvMap.envKey}\n"
+}
+    
+sysEnvMap = null
+sysEnvDump += "--- End System Environment ---\n"
+
+echo sysEnvDump
+
+def projectRepoBranch = determineProjectRepoBranchFromScm(scm)
+
+def projectName = projectRepoBranch[0]
+def repoName = projectRepoBranch[1]
+def branchName = projectRepoBranch[2]
+
+dynamicPipeline 'projectName': projectName , 'repoName': repoName, 'branchName': branchName
+
+def determineProjectRepoBranchFromScm(scmObj) {
+    // Figure out our repo URL, projectName, repoName, and branchName from the scm obj we're given
+    def repoObj = scmObj.getRepositories().get(0)
+    def repoRefSpec = repoObj.getFetchRefSpecs().get(0).toString()
+
+    // URL is special, we'll parse it to derive our project/repo values
+    def repoURL = repoObj.getURIs().get(0)
+    def repoURLString = repoURL.toString()
+
+    println "repoURL: ${repoURLString}, repoRefSpec: ${repoRefSpec}"
+
+    return determineProjectRepoBranchFromURL(repoURL)
+}
+
+def determineProjectRepoBranchFromURL(repoURL) {
+
+    def AUTHORIZED_URLS = [
+    	[host: "bitbucket.staples.com", port: 7999, ]
+    ]
+
+    def urlPath = repoURL.getPath()
+    def urlHost = repoURL.getHost()
+    def urlPort = repoURL.getPort()
+
+    String projectName = ""
+    String repoName = ""
+
+    // If we recognize one of our Stash URLs then we know the structure to project/repo
+    for ( url in AUTHORIZED_URLS ) {
+        if ( urlHost == url['host'] && urlPort == url['port'] ) {
+            m = urlPath =~ /(?:(?<projectName>[^\/]+)\/)?(?<repoName>[^\/]+)\.git$/
+            assert m instanceof Matcher
+            if (m) {
+                projectName = m.group('projectName')
+                repoName = m.group('repoName')
+            }
+
+            // clear out non-serializable objects!!!
+            m = null
+            break
+        }
+    }
+
+    if ( projectName == "" || repoName == "") {
+        throw new Exception("Could not identify project/repo name in URL "+
+        repoURL.toString() + " or hostname does not match hosts in " +
+        AUTHORIZED_URLS)
+    }
+
+    def branchName = getPipelineBranch()
+
+    return [
+        projectName,
+        repoName,
+        branchName
+    ]
+}
+
+def getPipelineBranch() {
+    String branchName = params.PipelineBranch
+
+    if (branchName == null) {
+        branchName = env.BRANCH_NAME
+    }
+
+    if ( branchName == null ) {
+        println "using default branchName master"
+        branchName = "master"
+    }
+
+    return branchName
+}

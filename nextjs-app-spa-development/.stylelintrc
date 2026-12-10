@@ -1,0 +1,32 @@
+{
+  "plugins": [
+    "stylelint-scss"
+  ],
+  "extends": [
+    "stylelint-config-standard",
+    "stylelint-config-css-modules",
+    "stylelint-config-recommended-scss"
+  ],
+  "rules": {
+    "color-hex-case": "upper",
+    "at-rule-empty-line-before": [ "always", {
+      except: [ "inside-block", "first-nested", "after-same-name" ],
+      ignoreAtRules : ["include"]
+    }],
+    "declaration-empty-line-before": [ "never", {
+      ignore: ["after-comment", "after-declaration", "inside-single-line-block"]
+    }],
+    "unit-whitelist": ["em", "rem", "%", "s", "px", "vw", "ms", "deg"],
+    "shorthand-property-no-redundant-values": null,
+    "rule-empty-line-before": null,
+    "number-leading-zero": null,
+    "selector-list-comma-newline-after": null,
+    "font-family-no-missing-generic-family-keyword": null,
+    "no-descending-specificity": null,
+    "block-closing-brace-newline-before": "always-multi-line",
+    "selector-pseudo-element-colon-notation": "single",
+    "selector-type-no-unknown": [ true, {
+      ignoreTypes: ["model-viewer"]
+    }]
+  }
+}

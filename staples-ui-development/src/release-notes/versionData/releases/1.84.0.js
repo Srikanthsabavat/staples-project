@@ -1,0 +1,118 @@
+/* eslint-disable quotes */
+/* eslint-disable no-unused-vars */
+import { requestors, authors, changeTypes, components, releaseTypes, ticketTypes } from '../constants'
+
+export default {
+  version: '1.84.0',
+  releaseDate: '10/20/2025',
+  type: releaseTypes.final,
+  description: '2025 Q3 Sprint 6 & IP',
+  released: releaseTypes.final,
+  breakingBeta: '',
+  breakingChanges: [],
+  changes: [
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.icon.id,
+      jira: ['PLATTEAM-4205'],
+      summary: 'Add Icons - Deals, Shop, Services',
+      developer: authors.amit,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.bug,
+      componentId: components.notificationbubble.id,
+      jira: ['PLATTEAM-4202, PLATTEAM-4209'],
+      summary: 'NotificationBubble customCSS not honoring media queries',
+      developer: authors.amit,
+      requestor: [requestors.platform],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.library.id,
+      jira: ['PLATTEAM-4234'],
+      summary: 'Add Red 800 to library',
+      developer: authors.amit,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.offsetcarousel.id,
+      jira: ['PLATTEAM-4033'],
+      summary: 'Carousel/ Offset Carousel: Update to the buttons (chevron)',
+      developer: authors.amit,
+      requestor: [requestors.ux],
+      change: changeTypes.breaking,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.offsetcarousel.id,
+      jira: ['PLATTEAM-4034', 'PLATTEAM-4105'],
+      summary: 'Carousel/ Offset Carousel: Adding of scroll bar on hover',
+      developer: authors.richard,
+      requestor: [requestors.ux],
+      change: changeTypes.breaking,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.offsetcarousel.id,
+      jira: ['PLATTEAM-4035'],
+      summary:
+        'Carousel/ Offset Carousel: Scroll behavior and initial state of the carousel',
+      developer: authors.richard,
+      requestor: [requestors.ux],
+      change: changeTypes.breaking,
+    },
+    {
+      type: ticketTypes.bug,
+      componentId: components.offsetcarousel.id,
+      jira: ['P2PTEAM-53321'],
+      summary:
+        'COrders Menu || Buy it Again : The Carousels are not scrolling to the right when ADA focus goes to the tiles which are not visible in the viewport (M bucket)',
+      developer: authors.richard,
+      requestor: [requestors.lpd],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.datepicker.id,
+      jira: ['PLATTEAM-4252'],
+      summary:
+        'SKU Page | Calendar display issues when ARSMP cookie is set in S bucket',
+      developer: authors.richard,
+      requestor: [requestors.platform],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.library.id,
+      jira: ['PLATTEAM-4113'],
+      summary: 'Add Staples Business Oat primary (#FAEFE5)',
+      developer: authors.keerthana,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.library.id,
+      jira: ['PLATTEAM-4175'],
+      summary:
+        'Unit tests : Single Date Picker, Range Date Picker, Image carousel',
+      developer: authors.amit,
+      requestor: [requestors.platform],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.bug,
+      componentId: components.offsetcarousel.id,
+      jira: ['PLATTEAM-4330'],
+      summary: 'Tabs are not clickable for tabbed component',
+      developer: authors.richard,
+      requestor: [requestors.lpd],
+      change: changeTypes.backwards,
+    },
+  ],
+}

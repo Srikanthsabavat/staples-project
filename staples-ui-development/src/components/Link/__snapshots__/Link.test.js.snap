@@ -1,0 +1,29 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Link regression test matches snapshot 1`] = `
+<div
+  className="sc-eqUAAy fdnhAn"
+  color="color_blue_500"
+  data-sui={true}
+  disabled={false}
+  id={null}
+  size="md"
+  style={
+    Object {
+      "minHeight": "20px",
+    }
+  }
+>
+  <a
+    href={null}
+    onClick={[Function]}
+    onKeyPress={[Function]}
+    rel={null}
+    role="link"
+    tabIndex="0"
+    target="_self"
+  >
+    This is a link
+  </a>
+</div>
+`;

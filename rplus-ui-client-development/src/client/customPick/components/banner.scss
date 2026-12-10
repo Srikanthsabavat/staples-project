@@ -1,0 +1,115 @@
+@import 'node_modules/staples-ui/dist/styles/staplesui.scss';
+
+.banner_bg {
+    background-color: $light_gray_2;
+    position: relative;
+    padding: 20px;
+}
+
+.banner_layout {
+    max-width: 1280px;
+    margin: 0 auto;
+
+    nav {
+        padding: 15px 0;
+        a {
+            font-size: 13px;
+        }
+    }
+}
+
+.banner_grid_container {
+    margin: 10px auto 20px;
+
+    .font_title {
+        @include font(base);
+        color: $staples_red;
+        margin: 0;
+    }
+
+    .banner_font {
+        @include font(base);
+        color: $staples_red;
+        font-weight: 700;
+        font-size: 27px;
+    }
+
+    .head {
+        @include font(base);
+        font-size: 15px;
+        text-align: left;
+        margin: 0;
+        font-weight: bold;
+    }
+
+    .step {
+        vertical-align: top;
+        margin: 5px 20px;
+        display: flex;
+
+    }
+
+    .num {
+        font-size: 15px;
+        color: $staples_red;
+        font-weight: 700;
+        text-align: center;
+        border: 1px solid $neutral_gray;
+        padding: 3px 8px;
+        border-radius: 3px;
+        display: inline-block;
+        height: 30px;
+        width: 40px;
+    }
+
+    .desc {
+        margin-left: 10px;
+
+        p:last-child {
+            font-weight: normal;
+            font-size: 13px;
+            margin: 5px 0;
+            @include font(motiva_light);
+        }
+    }
+
+    .sup {
+        font-size: 13px;
+        vertical-align: super;
+    }
+
+    .congrats_font {
+        @include font(base);
+        font-size: 20px;
+        padding-left: 20px;
+        color: $dark_gray_1;
+        text-transform: none;
+    }
+
+    .grey_arrow_down {
+        width: 0;
+        height: 0;
+        border-left: 45px solid transparent;
+        border-right: 45px solid transparent;
+        border-top: 40px solid $light_gray_2;
+        position: absolute;
+        right: 120px;
+        bottom: -20px;
+    }
+
+    h5 {
+        color: $staples_red;
+
+        span {
+            font-size: 16px;
+            color: $dark_gray_1;
+            padding-left: 30px;
+            font-weight: normal;
+            @include font(motiva_light);
+        }
+    }
+}
+
+.selectionCompletedBanner {
+    padding: 20px 0px 12px 0px;
+}

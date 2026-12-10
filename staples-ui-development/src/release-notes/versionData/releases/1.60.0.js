@@ -1,0 +1,168 @@
+/* eslint-disable quotes */
+/* eslint-disable no-unused-vars */
+import { requestors, authors, changeTypes, components, releaseTypes, ticketTypes } from '../constants'
+
+export default {
+    version: '1.60.0',
+    releaseDate: '09/26/24',
+    type: releaseTypes.final,
+    description: 'Q3 Sprint 4 changes',
+    released: releaseTypes.final,
+    breakingBeta: '1.60.0-beta.4',
+    breakingChanges: [
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.modal.id,
+        jira: ['PLATTEAM-2406'],
+        summary:
+          'Enhancements for Bottom Modal component. FOR DEVELOPERS: We have changed Modal into subcomponents (Modal.Header, etc.)',
+        developer: authors.trishla,
+        requestor: [requestors.platform],
+        change: changeTypes.breaking,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.tooltip.id,
+        jira: ['PLATTEAM-2648'],
+        summary:
+          'Tooltip integration for floating UI. FOR DEVELOPERS: Please check that your current versions of Tooltip/Popover still work with your current props',
+        developer: [authors.emily, authors.jeffreySweeney],
+        requestor: [requestors.platform],
+        change: changeTypes.breaking,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.tooltip.id,
+        jira: ['PLATTEAM-2966'],
+        summary: 'Tooltip react import missing',
+        developer: authors.emily,
+        requestor: [requestors.platform],
+        change: changeTypes.breaking,
+      },
+    ],
+    changes: [
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.textinput.id,
+        jira: ['PLATTEAM-2878'],
+        summary:
+          'PTD pages Handling TextInput with textInputType="typeAhead" props when the list is empty',
+        developer: authors.audra,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.carousel.id,
+        jira: ['PLATTEAM-2881'],
+        summary: 'SKU Carousel Rendering before Product Tile',
+        developer: authors.audra,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.visualfilter.id,
+        jira: ['P2PTEAM-32057'],
+        summary: 'List drawer action not working in visual filter',
+        developer: authors.maheshMorees,
+        requestor: [requestors.p2p],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.icon.id,
+        jira: ['PLATTEAM-2939'],
+        summary: "New 'zoom' icon - magnifying glass with +",
+        developer: authors.emily,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.notificationbubble.id,
+        jira: ['PLATTEAM-2890'],
+        summary:
+          'Notification Bubble: Prop for without border does not work for Info, Success, and Warning',
+        developer: authors.amit,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.formik.id,
+        jira: ['PLATTEAM-2942'],
+        summary:
+          'City and State automatically populated while entering random number in street address',
+        developer: authors.amit,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.locationsearch.id,
+        jira: ['PLATTEAM-2954'],
+        summary:
+          'Street address is not copied while creating Shipping Location',
+        developer: authors.amit,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.optionpicker.id,
+        jira: ['PLATTEAM-2834'],
+        summary: 'Strike out over the pills are not visible in Option Picker',
+        developer: authors.amit,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.dropdown.id,
+        jira: ['PLATTEAM-2908'],
+        summary:
+          'Close button on the PayPal drawer partially shifts on Scroll Bar in XSmall',
+        developer: authors.keerthana,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.icon.id,
+        jira: ['PLATTEAM-2902'],
+        summary: 'Mask hint text is not displayed below mask textbox',
+        developer: authors.keerthana,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.datepicker.id,
+        jira: ['PLATTEAM-2678'],
+        summary: 'Date Picker | Prop to allow To or From date focus',
+        developer: authors.trishla,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.datepicker.id,
+        jira: ['PLATTEAM-2901'],
+        summary:
+          'Errors observed on Date Picker - Base Calendar and Input Component integrating the same',
+        developer: authors.trishla,
+        requestor: [requestors.ux],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.responsiveimage.id,
+        jira: ['P2PTEAM-32176'],
+        summary: 'JS Bundle Size Reduction: Staples-UI Migration',
+        developer: authors.nidhi,
+        requestor: [requestors.p2p],
+        change: changeTypes.backwards,
+      },
+    ],
+  }

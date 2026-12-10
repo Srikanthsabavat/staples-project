@@ -1,0 +1,45 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ResponsiveImages renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-gEvEer jauPtm"
+  data-sui={true}
+  id=""
+>
+  <picture
+    data-sui={true}
+  >
+    <source
+      data-sui={true}
+      media="(max-width: 500px)"
+      srcSet="//assets.staples-static.com/sbd/cre/products/home-banners/20190303/promo_testassets/images/testbanner1_240x240.jpg"
+    />
+    <source
+      data-sui={true}
+      media="(max-width: 800px)"
+      srcSet="//assets.staples-static.com/sbd/cre/products/home-banners/20190303/promo_testassets/images/testbanner1_585x230.jpg"
+    />
+    <source
+      data-sui={true}
+      media=""
+      srcSet="//assets.staples-static.com/sbd/cre/products/home-banners/20190303/promo_testassets/images/testbanner1_807x320.jpg"
+    />
+    <img
+      alt=""
+      className="sc-aXZVg kABCxS"
+      data-sizes="auto"
+      data-srcset=""
+      data-sui={true}
+      decoding="sync"
+      height=""
+      id={null}
+      onError={[Function]}
+      onLoad={[Function]}
+      sizes={null}
+      src="//assets.staples-static.com/sbd/cre/products/home-banners/20190303/promo_testassets/images/testbanner1_807x320.jpg"
+      srcSet=""
+      width=""
+    />
+  </picture>
+</div>
+`;

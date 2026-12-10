@@ -1,0 +1,19 @@
+<!-- .storybook/preview-head.html -->
+
+<!-- Pull in static files served from your Static directory or the internet -->
+
+<!-- Or you can load custom head-tag JavaScript: -->
+
+<style>
+  .docs-story {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  .docs-story > div:first-child,
+  .docs-story > div:first-child > div,
+  .docs-story [id^='story--'] {
+    height: auto !important;
+    min-height: max-content;
+  }
+</style>

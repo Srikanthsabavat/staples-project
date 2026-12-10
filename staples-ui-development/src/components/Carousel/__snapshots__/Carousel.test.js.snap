@@ -1,0 +1,226 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Carousel renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-fHjqPf LAfEW"
+  data-comp="base-container"
+  data-sui={true}
+  id=""
+>
+  <div
+    className="sc-cwHptR fiDJBr"
+    data-comp="item-carousel-container"
+    data-sui={true}
+    onMouseEnter={[Function]}
+    onMouseLeave={[Function]}
+  >
+    <div
+      className="sc-jEACwC bjxzLJ"
+    >
+      <div
+        className="sc-cPiKLX dSmJrO"
+      >
+        <div
+          className="sc-dLMFU cGEIIi"
+        >
+          <div
+            className="swipeable"
+            data-sui={true}
+            onMouseDown={[Function]}
+            onMouseLeave={[Function]}
+            onMouseMove={[Function]}
+            onMouseUp={[Function]}
+            onTouchCancel={[Function]}
+            onTouchEnd={[Function]}
+            onTouchMove={[Function]}
+            onTouchStart={[Function]}
+            role="presentation"
+          >
+            <div
+              style={
+                Object {
+                  "width": 228,
+                }
+              }
+            >
+              <div
+                aria-labelledby="listId"
+                className="sc-eDPEul hcLAcA"
+                role="list"
+                style={
+                  Object {
+                    "transform": "translate3d(0px, 0, 0)",
+                    "width": 2280,
+                  }
+                }
+              >
+                <div
+                  className="sc-hzhJZQ XETdn"
+                  role="listitem"
+                  style={
+                    Object {
+                      "width": 228,
+                    }
+                  }
+                  tabIndex="0"
+                >
+                  <div
+                    className="sc-gFqAkR ldWeUr"
+                  >
+                    1
+                  </div>
+                </div>
+                <div
+                  className="sc-hzhJZQ XETdn"
+                  role="listitem"
+                  style={
+                    Object {
+                      "width": 228,
+                    }
+                  }
+                  tabIndex="0"
+                >
+                  <div
+                    className="sc-gFqAkR ldWeUr"
+                  >
+                    2
+                  </div>
+                </div>
+                <div
+                  className="sc-hzhJZQ XETdn"
+                  role="listitem"
+                  style={
+                    Object {
+                      "width": 228,
+                    }
+                  }
+                  tabIndex="0"
+                >
+                  <div
+                    className="sc-gFqAkR ldWeUr"
+                  >
+                    3
+                  </div>
+                </div>
+                <div
+                  className="sc-hzhJZQ XETdn"
+                  role="listitem"
+                  style={
+                    Object {
+                      "width": 228,
+                    }
+                  }
+                  tabIndex="0"
+                >
+                  <div
+                    className="sc-gFqAkR ldWeUr"
+                  >
+                    4
+                  </div>
+                </div>
+                <div
+                  className="sc-hzhJZQ XETdn"
+                  role="listitem"
+                  style={
+                    Object {
+                      "width": 228,
+                    }
+                  }
+                  tabIndex="0"
+                >
+                  <div
+                    className="sc-gFqAkR ldWeUr"
+                  >
+                    5
+                  </div>
+                </div>
+                <div
+                  className="sc-hzhJZQ XETdn"
+                  role="listitem"
+                  style={
+                    Object {
+                      "width": 228,
+                    }
+                  }
+                  tabIndex="0"
+                >
+                  <div
+                    className="sc-gFqAkR ldWeUr"
+                  >
+                    6
+                  </div>
+                </div>
+                <div
+                  className="sc-hzhJZQ XETdn"
+                  role="listitem"
+                  style={
+                    Object {
+                      "width": 228,
+                    }
+                  }
+                  tabIndex="0"
+                >
+                  <div
+                    className="sc-gFqAkR ldWeUr"
+                  >
+                    7
+                  </div>
+                </div>
+                <div
+                  className="sc-hzhJZQ XETdn"
+                  role="listitem"
+                  style={
+                    Object {
+                      "width": 228,
+                    }
+                  }
+                  tabIndex="0"
+                >
+                  <div
+                    className="sc-gFqAkR ldWeUr"
+                  >
+                    8
+                  </div>
+                </div>
+                <div
+                  className="sc-hzhJZQ XETdn"
+                  role="listitem"
+                  style={
+                    Object {
+                      "width": 228,
+                    }
+                  }
+                  tabIndex="0"
+                >
+                  <div
+                    className="sc-gFqAkR ldWeUr"
+                  >
+                    9
+                  </div>
+                </div>
+                <div
+                  className="sc-hzhJZQ XETdn"
+                  role="listitem"
+                  style={
+                    Object {
+                      "width": 228,
+                    }
+                  }
+                  tabIndex="0"
+                >
+                  <div
+                    className="sc-gFqAkR ldWeUr"
+                  >
+                    10
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+   
+</div>
+`;

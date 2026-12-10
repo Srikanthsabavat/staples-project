@@ -1,0 +1,78 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Selector renders as expected, matching snapshot 1`] = `
+<ul
+  aria-label=""
+  className="sc-jlZhew gyNfwt"
+  data-sui={true}
+  id=""
+  role="radiogroup"
+>
+  <li
+    aria-checked={true}
+    aria-label="red color"
+    className="sc-cwHptR sc-cPiKLX fOnkvU bsrUHY"
+    color="#DE7BC2"
+    onClick={[Function]}
+    onKeyDown={[Function]}
+    role="radio"
+    tabIndex={0}
+    title="red color"
+  />
+  <li
+    aria-checked={false}
+    aria-label="orange color"
+    className="sc-cwHptR sc-cPiKLX fOnkvU cjzuSE"
+    color="#ff9450"
+    onClick={[Function]}
+    onKeyDown={[Function]}
+    role="radio"
+    tabIndex={-1}
+    title="orange color"
+  />
+  <li
+    aria-checked={false}
+    aria-label="yellow color"
+    className="sc-cwHptR sc-cPiKLX fOnkvU kyxOYE"
+    color="#f5be2f"
+    onClick={[Function]}
+    onKeyDown={[Function]}
+    role="radio"
+    tabIndex={-1}
+    title="yellow color"
+  />
+  <li
+    aria-checked={false}
+    aria-label="green color"
+    className="sc-cwHptR sc-cPiKLX fOnkvU dFvRYr"
+    color="#8cbf3c"
+    onClick={[Function]}
+    onKeyDown={[Function]}
+    role="radio"
+    tabIndex={-1}
+    title="green color"
+  />
+  <li
+    aria-checked={false}
+    aria-label="blue color"
+    className="sc-cwHptR sc-cPiKLX fOnkvU hTVbWk"
+    color="#9ab2e1"
+    onClick={[Function]}
+    onKeyDown={[Function]}
+    role="radio"
+    tabIndex={-1}
+    title="blue color"
+  />
+  <li
+    aria-checked={false}
+    aria-label="purple color"
+    className="sc-cwHptR sc-cPiKLX fOnkvU hAjotk"
+    color="#757cd2"
+    onClick={[Function]}
+    onKeyDown={[Function]}
+    role="radio"
+    tabIndex={-1}
+    title="purple color"
+  />
+</ul>
+`;

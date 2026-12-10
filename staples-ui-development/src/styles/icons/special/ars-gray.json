@@ -1,0 +1,11 @@
+{
+  "type": "double",
+  "colors": [
+    "color_gray_500",
+    "color_black"
+  ],
+  "icons": [
+    "autorestock-logo-top",
+    "autorestock-logo-bottom"
+  ]
+}

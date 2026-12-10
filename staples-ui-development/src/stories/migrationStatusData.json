@@ -1,0 +1,665 @@
+{
+  "defaultChatLink": "https://teams.microsoft.com/l/chat/19:9faaf14c016846fd993ec186896eb54f@thread.v2/conversations?context=%7B%22contextType%22%3A%22chat%22%7D",
+  "statusApi": {
+    "ingestUrl": "/cc/api/log",
+    "ingestBody": "appLog",
+    "credentials": "include",
+    "flowName": "staples-ui-migration-status",
+    "splunkIndex": "ecom_electrode_np",
+    "splunkIndexes": [
+      "ecom_aks_np",
+      "ecom_electrode_np"
+    ],
+    "splunkEarliest": "1783900800",
+    "lastPulledAt": "2026-08-13T15:01:10.567Z"
+  },
+  "changeLog": [],
+  "statuses": [
+    {
+      "id": "unknown",
+      "label": "Unknown",
+      "color": "#71767d",
+      "textColor": "#fff"
+    },
+    {
+      "id": "notStarted",
+      "label": "Not Started",
+      "color": "#71767d",
+      "textColor": "#fff"
+    },
+    {
+      "id": "development",
+      "label": "Development",
+      "color": "#5d3f93",
+      "textColor": "#fff"
+    },
+    {
+      "id": "qa",
+      "label": "QA",
+      "color": "#005ea8",
+      "textColor": "#fff"
+    },
+    {
+      "id": "blocked",
+      "label": "Blocked",
+      "color": "#b3352d",
+      "textColor": "#fff"
+    },
+    {
+      "id": "completed",
+      "label": "Complete",
+      "color": "#287c37",
+      "textColor": "#fff"
+    },
+    {
+      "id": "notApplicable",
+      "label": "N/A",
+      "color": "#287c37",
+      "textColor": "#fff"
+    }
+  ],
+  "migrations": [
+    {
+      "id": "fonts",
+      "label": "Dynamic Font Files",
+      "documentationLabel": "Dynamic font migration",
+      "documentationRouteKey": "dynamicFontFilesMigration",
+      "priority": "High",
+      "priorityReason": "High priority because font loading can affect text layout on customer-facing pages, and browser-synthesized or interpolated weights can render inconsistently across devices and browsers. Testing this rollout against approved designs can surface those differences and gives applications a shared path for future brand-font updates.",
+      "defaultStatus": "unknown"
+    },
+    {
+      "id": "oldColorMigration",
+      "label": "Old Color Names",
+      "group": "tokens",
+      "documentationLabel": "Legacy color migration",
+      "documentationRouteKey": "tokenLegacyColorMigration",
+      "priority": "Medium",
+      "defaultStatus": "unknown"
+    },
+    {
+      "id": "contextualTokens",
+      "label": "Contextual Tokens (Compatible)",
+      "group": "tokens",
+      "documentationLabel": "Compatible contextual token migration",
+      "documentationRouteKey": "tokenContextualTokensCompatible",
+      "priority": "Medium",
+      "defaultStatus": "unknown"
+    },
+    {
+      "id": "contextualTokensColorUpdates",
+      "label": "Contextual Tokens (Color Updates)",
+      "group": "tokens",
+      "documentationLabel": "Color update contextual token migration",
+      "documentationRouteKey": "tokenContextualColorUpdates",
+      "priority": "Medium",
+      "defaultStatus": "unknown"
+    },
+    {
+      "id": "typography",
+      "label": "Typography",
+      "group": "tokens",
+      "documentationLabel": "Typography token migration",
+      "documentationRouteKey": "tokenTypographyMigration",
+      "priority": "Medium",
+      "defaultStatus": "unknown"
+    },
+    {
+      "id": "elevation",
+      "label": "Elevation",
+      "group": "tokens",
+      "documentationLabel": "Elevation token migration",
+      "documentationRouteKey": "tokenElevationMigration",
+      "priority": "Medium",
+      "defaultStatus": "unknown"
+    },
+    {
+      "id": "tokensFinalReview",
+      "label": "Final Review",
+      "group": "tokens",
+      "documentationLabel": "Token final review",
+      "documentationRouteKey": "tokenFinalReview",
+      "priority": "Medium",
+      "defaultStatus": "unknown"
+    },
+    {
+      "id": "individualIconImports",
+      "label": "Individual Icon Imports",
+      "documentationLabel": "Individual icon import migration",
+      "documentationRouteKey": "iconImportsMigration",
+      "priority": "High",
+      "priorityReason": "In a production bundle benchmark using account, cart, search, close, check, and the Staples logo, direct imports cut the icon-related gzip bundle from 259 kB to 26 kB: about 233 kB (90%) less to download. Shaving nearly a quarter-megabyte of compressed JavaScript from the primary bundle is a meaningful reduction in first-load download, parsing, and execution work. Exact first-load savings depend on application chunking because icons used by shared layouts or above-the-fold components may be grouped into a common bundle that loads on every route.",
+      "consumerReady": true,
+      "defaultStatus": "unknown",
+      "subColumns": [
+        {
+          "id": "individualIconImports",
+          "label": "Icon",
+          "defaultStatus": "unknown"
+        },
+        {
+          "id": "iconDirectImports",
+          "label": "Logo",
+          "defaultStatus": "unknown"
+        },
+        {
+          "id": "iconComponentProps",
+          "label": "DoubleIcon",
+          "defaultStatus": "unknown"
+        },
+        {
+          "id": "iconVerification",
+          "label": "CircleIcon",
+          "defaultStatus": "unknown"
+        },
+        {
+          "id": "iconProductHighlight",
+          "label": "ProductHighlight",
+          "defaultStatus": "unknown"
+        },
+        {
+          "id": "iconQuantityBadge",
+          "label": "QuantityBadge",
+          "defaultStatus": "unknown"
+        },
+        {
+          "id": "iconToggleIcon",
+          "label": "ToggleIcon",
+          "defaultStatus": "unknown"
+        },
+        {
+          "id": "iconQuantity",
+          "label": "Quantity",
+          "defaultStatus": "unknown"
+        },
+        {
+          "id": "iconFilter",
+          "label": "Filter",
+          "defaultStatus": "unknown"
+        },
+        {
+          "id": "iconVisualFilterItem",
+          "label": "VisualFilter.Item",
+          "defaultStatus": "unknown"
+        },
+        {
+          "id": "iconSelector",
+          "label": "Selector",
+          "defaultStatus": "unknown"
+        },
+        {
+          "id": "iconDropdown",
+          "label": "Dropdown",
+          "defaultStatus": "unknown"
+        },
+        {
+          "id": "iconSingleDatePicker",
+          "label": "SingleDatePicker",
+          "defaultStatus": "unknown"
+        },
+        {
+          "id": "iconDeliveryButton",
+          "label": "DeliveryButton",
+          "defaultStatus": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "styledComponents",
+      "label": "Styled Components",
+      "documentationLabel": "Styled-components migration",
+      "documentationRouteKey": "styledComponentsMigration",
+      "priority": "Low",
+      "priorityReason": "This work is postponed. It may improve runtime performance in the future, but it is not available for consumer testing while the required compatibility path is on hold.",
+      "defaultStatus": "unknown",
+      "subColumns": [
+        {
+          "id": "styledComponentsImage",
+          "label": "Image",
+          "defaultStatus": "unknown"
+        },
+        {
+          "id": "styledComponentsResponsiveImage",
+          "label": "ResponsiveImage",
+          "defaultStatus": "unknown"
+        }
+      ]
+    }
+  ],
+  "repositories": [
+    {
+      "domain": "staples-ui",
+      "repo": "staples-ui",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/staples-ui/browse",
+      "lead": "Richard Greenwald",
+      "pinned": true,
+      "migrations": {
+        "fonts": "completed",
+        "oldColorMigration": "completed",
+        "contextualTokens": "completed",
+        "contextualTokensColorUpdates": "completed",
+        "typography": "completed",
+        "elevation": "completed",
+        "tokensFinalReview": "development",
+        "individualIconImports": "development",
+        "styledComponents": "notStarted",
+        "styledComponentsImage": "notStarted",
+        "styledComponentsResponsiveImage": "notStarted"
+      },
+      "email" : "eCommFrameworkTeam@Staples.com"
+    },
+    {
+      "domain": "IDM",
+      "repo": "idm-ui-client",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/idm-ui-client/browse",
+      "lead": "Kothapalli, Ramya Sruthi",
+      "migrations": {
+        "fonts": "unknown"
+      },
+       "email": "GlobalIdentityServiceDev@Staples.com"
+    },
+    {
+      "domain": "IDM",
+      "repo": "ele-app-identity",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-app-identity/browse",
+      "lead": "Kothapalli, Ramya Sruthi",
+      "email": "GlobalIdentityServiceDev@Staples.com"
+    },
+    {
+      "domain": "IDM",
+      "repo": "ele-project-idm",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-project-idm/browse",
+      "lead": "Kothapalli, Ramya Sruthi",
+      "email": "GlobalIdentityServiceDev@Staples.com"
+    },
+    {
+      "domain": "IDM",
+      "repo": "client-service-identity",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/client-service-identity/browse",
+      "lead": "Kothapalli, Ramya Sruthi",
+      "email": "GlobalIdentityServiceDev@Staples.com"
+    },
+    {
+      "domain": "GUS",
+      "repo": "user-ui-client",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/user-ui-client/browse",
+      "lead": "Kothapalli, Ramya Sruthi",
+      "email": "GlobalUserServiceDev@Staples.com"
+    },
+    {
+      "domain": "GUS",
+      "repo": "client-service-user",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/client-service-user/browse",
+      "lead": "Kothapalli, Ramya Sruthi",
+      "email": "GlobalUserServiceDev@Staples.com"
+    },
+    {
+      "domain": "GUS",
+      "repo": "ele-app-user",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-app-user/browse",
+      "lead": "Kothapalli, Ramya Sruthi",
+      "email": "GlobalUserServiceDev@Staples.com"
+    },
+    {
+      "domain": "GUS",
+      "repo": "ele-project-user",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-project-user/browse",
+      "lead": "Kothapalli, Ramya Sruthi",
+      "email": "GlobalUserServiceDev@Staples.com"
+    },
+    {
+      "domain": "LPD",
+      "repo": "client-service-product-tile",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/client-service-product-tile/browse",
+      "lead": "Yarasani, Pradyumna",
+      "email": "Global-LPD-Marketing-Dev@Staples.com"
+    },
+    {
+      "domain": "LPD",
+      "repo": "client-service-lpd",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/client-service-lpd/browse",
+      "lead": "Yarasani, Pradyumna",
+      "email": "Global-LPD-Marketing-Dev@Staples.com"
+    },
+    {
+      "domain": "LPD",
+      "repo": "hc-ui-client",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/hc-ui-client/browse",
+      "lead": "Yarasani, Pradyumna",
+      "email": "Global-LPD-Marketing-Dev@Staples.com"
+    },
+    {
+      "domain": "LPD",
+      "repo": "lpd-ui-client",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/lpd-ui-client/browse",
+      "lead": "Yarasani, Pradyumna",
+      "email": "Global-LPD-Marketing-Dev@Staples.com"
+    },
+    {
+      "domain": "LPD",
+      "repo": "ele-app-lpd",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-app-lpd/browse",
+      "lead": "Yarasani, Pradyumna",
+      "email": "Global-LPD-Marketing-Dev@Staples.com"
+    },
+    {
+      "domain": "LPD",
+      "repo": "ele-project--hf",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-project-hf/browse",
+      "lead": "Yarasani, Pradyumna",
+      "email": "Global-LPD-Marketing-Dev@Staples.com"
+    },
+    {
+      "domain": "LPD",
+      "repo": "ele-project-lpdcomponents",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-project-lpdcomponents/browse",
+      "lead": "Yarasani, Pradyumna",
+      "email": "Global-LPD-Marketing-Dev@Staples.com"
+    },
+    {
+      "domain": "LPD",
+      "repo": "ele-app-helpcenter",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-app-helpcenter/browse",
+      "lead": "Yarasani, Pradyumna",
+      "email": "Global-LPD-Marketing-Dev@Staples.com"
+    },
+    {
+      "domain": "Search & ITF",
+      "repo": "client-service-search",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/client-service-search/browse",
+      "lead": "Sunkari, Goutham",
+      "email": "SearchSupport@staples.com"
+    },
+    {
+      "domain": "Search & ITF",
+      "repo": "itf-ui-client",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/itf-ui-client/browse",
+      "lead": "Sunkari, Goutham",
+      "email": "SearchSupport@staples.com"
+    },
+    {
+      "domain": "Search & ITF",
+      "repo": "search-ui-client",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/search-ui-client/browse",
+      "lead": "Sunkari, Goutham",
+      "email": "SearchSupport@staples.com"
+    },
+    {
+      "domain": "Search & ITF",
+      "repo": "ele-app-search",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-app-search/browse",
+      "lead": "Sunkari, Goutham",
+      "email": "SearchSupport@staples.com"
+    },
+    {
+      "domain": "Search & ITF",
+      "repo": "ele-app-itf",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-app-itf/browse",
+      "lead": "Sunkari, Goutham",
+      "email": "SearchSupport@staples.com"
+    },
+    {
+      "domain": "Search & ITF",
+      "repo": "ele-project-search-components",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-project-search-components/browse",
+      "lead": "Sunkari, Goutham",
+      "email": "SearchSupport@staples.com"
+    },
+    {
+      "domain": "Cart & Checkout",
+      "repo": "cc-ui-client",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/cc-ui-client/browse",
+      "lead": "Eddula, Kranthi",
+      "email": "DL-Staples-SBA-CartCheckOut-Migration@Staples.com; DLStaplesPDCartCheckout@Staples.com"
+    },
+    {
+      "domain": "Cart & Checkout",
+      "repo": "ele-app-cc",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-app-cc/browse",
+      "lead": "Eddula, Kranthi",
+      "email": "DL-Staples-SBA-CartCheckOut-Migration@Staples.com; DLStaplesPDCartCheckout@Staples.com"
+    },
+    {
+      "domain": "Cart & Checkout",
+      "repo": "client-service-pdf",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/client-service-pdf/browse",
+      "lead": "Eddula, Kranthi",
+      "email": "DL-Staples-SBA-CartCheckOut-Migration@Staples.com; DLStaplesPDCartCheckout@Staples.com"
+    },
+    {
+      "domain": "Cart & Checkout",
+      "repo": "client-service-cc",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/client-service-cc/browse",
+      "lead": "Eddula, Kranthi",
+      "email": "DL-Staples-SBA-CartCheckOut-Migration@Staples.com; DLStaplesPDCartCheckout@Staples.com"
+    },
+    {
+      "domain": "ARS & List",
+      "repo": "ars-ui-client",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ars-ui-client/browse",
+      "lead": "Zinto, Steffi",
+      "email": "DL-Staples-PD-IOT@Staples.com; GlobalListTeam@Staples.com"
+    },
+    {
+      "domain": "ARS & List",
+      "repo": "ele-app-ars",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-app-ars/browse",
+      "lead": "Zinto, Steffi",
+      "email": "DL-Staples-PD-IOT@Staples.com; GlobalListTeam@Staples.com"
+    },
+    {
+      "domain": "Approvals",
+      "repo": "client-service-approvals",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/client-service-approvals/browse",
+      "lead": "Gillis, Sean",
+      "email": "GlobalApproval@Staples.com"
+    },
+    {
+      "domain": "Approvals",
+      "repo": "approvals-ui-client",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/approvals-ui-client/browse",
+      "lead": "Gillis, Sean",
+      "email": "GlobalApproval@Staples.com"
+    },
+    {
+      "domain": "Approvals",
+      "repo": "ele-app-approvals",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-app-approvals/browse",
+      "lead": "Gillis, Sean",
+      "email": "GlobalApproval@Staples.com"
+    },
+    {
+      "domain": "PTD",
+      "repo": "orders-ui-client",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/orders-ui-client/browse",
+      "lead": "Bajracharya, Sanik",
+      "email": "PTDDEV@staples.com"
+    },
+    {
+      "domain": "PTD",
+      "repo": "client-service-order",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/client-service-order/browse",
+      "lead": "Bajracharya, Sanik",
+      "email": "PTDDEV@staples.com"
+    },
+    {
+      "domain": "PTD",
+      "repo": "ele-app-sdc",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-app-sdc/browse",
+      "lead": "Bajracharya, Sanik",
+      "email": "PTDDEV@staples.com"
+    },
+    {
+      "domain": "Loyalty",
+      "repo": "rewards-ui-client",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/rewards-ui-client/browse",
+      "lead": "Eisenthal, Joshua",
+      "email": "LoyaltyDevTeam@Staples.com"
+    },
+    {
+      "domain": "Loyalty",
+      "repo": "rplus-ui-client",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/rplus-ui-client/browse",
+      "lead": "Eisenthal, Joshua",
+      "email": "LoyaltyDevTeam@Staples.com"
+    },
+    {
+      "domain": "Loyalty",
+      "repo": "ele-app-rplus",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-app-rplus/browse",
+      "lead": "Eisenthal, Joshua",
+      "email": "LoyaltyDevTeam@Staples.com"
+    },
+    {
+      "domain": "Loyalty",
+      "repo": "ele-app-rewards",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-app-rewards/browse",
+      "lead": "Eisenthal, Joshua",
+      "email": "LoyaltyDevTeam@Staples.com"
+    },
+    {
+      "domain": "Loyalty",
+      "repo": "ele-project-loyalty",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-project-loyalty/browse",
+      "lead": "Eisenthal, Joshua",
+      "email": "LoyaltyDevTeam@Staples.com"
+    },
+    {
+      "domain": "Specials (NSP)",
+      "repo": "client-service-anything",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/client-service-anything/browse",
+      "lead": "Philippe Riendeau",
+      "email": "-"
+    },
+    {
+      "domain": "Specials (NSP)",
+      "repo": "specials-ui-client",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/specials-ui-client/browse",
+      "lead": "Philippe Riendeau",
+      "email": "-"
+    },
+    {
+      "domain": "Specials (NSP)",
+      "repo": "ele-app-specials",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-app-specials/browse",
+      "lead": "Philippe Riendeau",
+      "email": "-"
+    },
+    {
+      "domain": "Reports (GBT)",
+      "repo": "client-service-report",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/client-service-report/browse",
+      "lead": "Manickam, Mohanraj",
+      "email": "GlobalBusinessTools@Staples.com"
+    },
+    {
+      "domain": "Reports (GBT)",
+      "repo": "reports-ui-client",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/reports-ui-client/browse",
+      "lead": "Manickam, Mohanraj",
+      "email": "GlobalBusinessTools@Staples.com"
+    },
+    {
+      "domain": "Reports (GBT)",
+      "repo": "ele-app-reports",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-app-reports/browse",
+      "lead": "Manickam, Mohanraj",
+      "email": "GlobalBusinessTools@Staples.com"
+    },
+    {
+      "domain": "TPV",
+      "repo": "client-service-tpv-punchout",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/client-service-tpv-punchout/browse",
+      "lead": "Hansora, Jekil",
+      "email": "DL-SA-Third-Party-Vendor@Staples.com"
+    },
+    {
+      "domain": "TPV",
+      "repo": "tpv-ui-client",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/tpv-ui-client/browse",
+      "lead": "Hansora, Jekil",
+      "email": "DL-SA-Third-Party-Vendor@Staples.com"
+    },
+    {
+      "domain": "TPV",
+      "repo": "ele-app-tpv",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-app-tpv/browse",
+      "lead": "Hansora, Jekil",
+      "email": "DL-SA-Third-Party-Vendor@Staples.com"
+    },
+    {
+      "domain": "TPV",
+      "repo": "ele-project-tpv",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-project-tpv/browse",
+      "lead": "Hansora, Jekil",
+      "email": "DL-SA-Third-Party-Vendor@Staples.com"
+    },
+    {
+      "domain": "TPV",
+      "repo": "ele-tpv-ui",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-tpv-ui/browse",
+      "lead": "Hansora, Jekil",
+      "email": "DL-SA-Third-Party-Vendor@Staples.com"
+    },
+    {
+      "domain": "Platform",
+      "repo": "Nextjs-app-spa",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/Nextjs-app-spa/browse",
+      "lead": "Jujjavarapu, Harish",
+      "email": "eCommFrameworkTeam@Staples.com"
+    },
+    {
+      "domain": "Platform",
+      "repo": "ecuf-common",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ecuf-common/browse",
+      "lead": "Jujjavarapu, Harish",
+      "email": "eCommFrameworkTeam@Staples.com"
+    },
+    {
+      "domain": "Platform",
+      "repo": "ele-project-ui",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/ele-project-ui/browse",
+      "lead": "Jujjavarapu, Harish",
+      "email": "eCommFrameworkTeam@Staples.com"
+    },
+    {
+      "domain": "Platform",
+      "repo": "client-service-item",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/client-service-item/browse",
+      "lead": "Jujjavarapu, Harish",
+      "email": "eCommFrameworkTeam@Staples.com"
+    },
+    {
+      "domain": "Platform",
+      "repo": "iris-node-common",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/iris-node-common/browse",
+      "lead": "Jujjavarapu, Harish",
+      "email": "eCommFrameworkTeam@Staples.com"
+    },
+    {
+      "domain": "Analytics",
+      "repo": "client-service-analytics",
+      "repoURL": "https://bitbucket.staples.com/projects/EUF/repos/client-service-analytics/browse",
+      "lead": "Dinesh",
+      "migrations": {
+        "fonts": "notApplicable",
+        "oldColorMigration": "notApplicable",
+        "contextualTokens": "notApplicable",
+        "contextualTokensColorUpdates": "notApplicable",
+        "typography": "notApplicable",
+        "elevation": "notApplicable",
+        "tokensFinalReview": "notApplicable",
+        "styledComponents": "notApplicable",
+        "styledComponentsImage": "notApplicable",
+        "styledComponentsResponsiveImage": "notApplicable"
+      },
+      "email": "-"
+    },
+    {
+      "domain": "EXTERNAL",
+      "repo": "EASYCONNECT",
+      "lead": "Jain, Mansi",
+      "email": "-"
+    }
+  ]
+}

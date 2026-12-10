@@ -1,0 +1,142 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Radio renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-aXZVg irtpKi"
+  data-sui={true}
+  id=""
+  orientation="vertical"
+  role="radiogroup"
+>
+  <input
+    className="sc-gEvEer cDYznw"
+    name="Radio"
+    type="hidden"
+    value=""
+  />
+  <div
+    aria-checked={false}
+    aria-label=""
+    className="sc-eqUAAy cLNQWE"
+    id="checked"
+    onClick={[Function]}
+    onKeyDown={[Function]}
+    role="radio"
+    tabIndex={0}
+  >
+    <div
+      className="sc-fqkvVR ea-DDWV"
+    >
+      <div
+        className="sc-dcJsrY gvXuf"
+      >
+        <div
+          className="sc-gsFSXq fRkZNq"
+          selected={false}
+        />
+      </div>
+      <div
+        className="sc-iGgWBj gVFmFb"
+        fontWeight="normal"
+        size="lg"
+      >
+        Checked
+      </div>
+    </div>
+  </div>
+  <div
+    aria-checked={false}
+    aria-disabled={true}
+    aria-label=""
+    className="sc-eqUAAy jaFpxG"
+    disabled={true}
+    id="disabled"
+    onClick={[Function]}
+    onKeyDown={[Function]}
+    role="radio"
+    tabIndex={0}
+  >
+    <div
+      className="sc-fqkvVR ea-DDWV"
+    >
+      <div
+        className="sc-dcJsrY gvXuf"
+      >
+        <div
+          className="sc-gsFSXq esQa-di"
+          disabled={true}
+          selected={false}
+        />
+      </div>
+      <div
+        className="sc-iGgWBj khoOms"
+        disabled={true}
+        fontWeight="normal"
+        size="lg"
+      >
+        Disabled
+      </div>
+    </div>
+  </div>
+  <div
+    aria-checked={false}
+    aria-label=""
+    className="sc-eqUAAy cLNQWE"
+    id="unchecked"
+    onClick={[Function]}
+    onKeyDown={[Function]}
+    role="radio"
+    tabIndex={0}
+  >
+    <div
+      className="sc-fqkvVR ea-DDWV"
+    >
+      <div
+        className="sc-dcJsrY gvXuf"
+      >
+        <div
+          className="sc-gsFSXq fRkZNq"
+          selected={false}
+        />
+      </div>
+      <div
+        className="sc-iGgWBj gVFmFb"
+        fontWeight="normal"
+        size="lg"
+      >
+        UnChecked
+      </div>
+    </div>
+  </div>
+  <div
+    aria-checked={false}
+    aria-label=""
+    className="sc-eqUAAy cLNQWE"
+    id="error"
+    onClick={[Function]}
+    onKeyDown={[Function]}
+    role="radio"
+    tabIndex={0}
+  >
+    <div
+      className="sc-fqkvVR ea-DDWV"
+    >
+      <div
+        className="sc-dcJsrY gvXuf"
+      >
+        <div
+          className="sc-gsFSXq jxvnZz"
+          selected={false}
+        />
+      </div>
+      <div
+        className="sc-iGgWBj gVFmFb"
+        fontWeight="normal"
+        size="lg"
+      >
+        Error
+      </div>
+    </div>
+  </div>
+</div>
+`;

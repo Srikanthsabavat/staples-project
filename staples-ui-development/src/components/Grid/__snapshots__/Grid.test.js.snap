@@ -1,0 +1,36 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Grid renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-eqUAAy lbVmHs"
+  data-sui={true}
+  id={null}
+>
+  <div
+    className="sc-aXZVg eDjNLJ"
+    data-sui={true}
+  >
+    <div
+      className="sc-gEvEer kSNJDH"
+      data-sui={true}
+      span={3}
+    >
+      Column 1
+    </div>
+    <div
+      className="sc-gEvEer kSNJDH"
+      data-sui={true}
+      span={3}
+    >
+      Column 3
+    </div>
+    <div
+      className="sc-gEvEer kSNJDH"
+      data-sui={true}
+      span={3}
+    >
+      Column 4
+    </div>
+  </div>
+</div>
+`;

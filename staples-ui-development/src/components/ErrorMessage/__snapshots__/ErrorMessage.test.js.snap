@@ -1,0 +1,44 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ErrorMessage regression test matches snapshot 1`] = `
+<div
+  aria-hidden="true"
+  className="sc-jlZhew skzYW"
+  color="color_red_600"
+  data-sui={true}
+  id={null}
+  size="sm"
+  style={Object {}}
+>
+  <div>
+    <svg
+      aria-hidden={true}
+      className="sc-eqUAAy iSAMfq"
+      color="color_red_600"
+      data-sui={true}
+      focusable={false}
+      height="15px"
+      size={15}
+      style={null}
+      viewBox="0 0 40 40"
+      width="15px"
+    >
+      <g
+        fillRule="evenodd"
+      >
+        <path
+          d="M0 36.2C0 38.4 1.8 40 3.8 40h32.4c2.2 0 3.8-1.8 3.8-3.8V3.8C40 1.6 38.2 0 36.2 0H3.8C1.6 0 0 1.6 0 3.6zM20.166 26H20c-1.167 0-2 .833-2 2s.833 2 2 2c1.166 0 2-.833 2-2 0-1-.834-1.833-1.834-2m1.334-3.167v-11.5C21.5 10.5 20.833 10 20 10c-.834 0-1.5.5-1.5 1.333v11.5c0 .834.666 1.5 1.5 1.5.833 0 1.5-.666 1.5-1.5"
+          fill="inherit"
+        />
+      </g>
+    </svg>
+  </div>
+  <div
+    className="sc-cwHptR hLgXij"
+    color="color_red_600"
+    size="sm"
+  >
+    Error message
+  </div>
+</div>
+`;

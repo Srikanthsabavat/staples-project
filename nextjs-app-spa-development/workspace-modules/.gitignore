@@ -1,0 +1,4 @@
+# Ignore domain repos
+*
+# Keep this .gitignore in this directory so it stays checked in as an empty dir.
+!.gitignore

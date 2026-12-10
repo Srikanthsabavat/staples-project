@@ -1,0 +1,179 @@
+/* Font mixins */
+/* stylelint-disable scss/at-mixin-pattern */
+/* stylelint-disable scss/dollar-variable-pattern */
+@use "colors" as *;
+
+@mixin font_base {
+  font-family: Motiva, Helvetica, Arial, sans-serif;
+  color: $color_black;
+}
+
+@mixin font_italic {
+  font-family: Motiva-Italic, Motiva, Helvetica, Arial, sans-serif;
+}
+
+@mixin font_light {
+  font-family: Motiva-Light, Motiva, Helvetica, Arial, sans-serif;
+}
+
+@mixin font_light_italic {
+  font-family: Motiva-Light-Italic, Motiva, Helvetica, Arial, sans-serif;
+}
+
+@mixin font_medium {
+  font-family: Motiva-Medium, Motiva, Helvetica, Arial, sans-serif;
+}
+
+@mixin font_medium_italic {
+  font-family: Motiva-Medium-Italic, Motiva, Helvetica, Arial, sans-serif;
+}
+
+@mixin font_bold {
+  font-family: Motiva-Bold, Motiva, Helvetica, Arial, sans-serif;
+}
+
+@mixin font_bold_italic {
+  font-family: Motiva-Bold-Italic, Motiva, Helvetica, Arial, sans-serif;
+}
+
+@mixin font_black {
+  font-family: Motiva-Black, Motiva, Helvetica, Arial, sans-serif;
+}
+
+@mixin font_black_italic {
+  font-family: Motiva-Black-Italic, Motiva, Helvetica, Arial, sans-serif;
+}
+
+@mixin font_extra_bold {
+  font-family: Motiva-Extra-Bold, Motiva, Helvetica, Arial, sans-serif;
+}
+
+@mixin font_extra_bold_italic {
+  font-family: Motiva-Extra-Bold-Italic, Motiva, Helvetica, Arial, sans-serif;
+}
+
+@mixin font_handwriting {
+  font-family: Rocket-Clouds, Motiva, Helvetica, Arial, sans-serif;
+}
+
+@mixin font_handwriting_italic {
+  font-family: Rocket-Clouds-Italic, Motiva, Helvetica, Arial, sans-serif;
+}
+
+@mixin font_security_mask {
+  font-family: text-security-disc, Helvetica, Arial, sans-serif;
+}
+
+// Deprecated fonts for removal
+
+@mixin font_thin { // backwards compat rule REMOVE
+  @include font_light;
+}
+
+@mixin font_roman { // backwards compat rule REMOVE
+  @include font_base;
+}
+
+@mixin font_regular_italic { // backwards compat rule REMOVE
+  @include font_italic;
+}
+
+@mixin font_condensed { // backwards compat rule REMOVE
+  @include font_light;
+}
+
+@mixin font_condensed_bold { // backwards compat rule REMOVE
+  @include font_medium;
+}
+
+@mixin font_unicode { // backwards compat rule REMOVE
+  font-family: "Arial Unicode", "Lucida Sans Unicode", "Lucida Grande", sans-serif;
+}
+
+// Typography DEPRECATE
+
+@mixin font_title {
+  @include font_condensed_bold;
+}
+
+@mixin font_regular {
+  @include font_base;
+}
+
+@mixin font_headline {
+  @include font_medium;
+}
+
+@mixin headline_lg {
+  @include font_headline;
+
+  font-size: 72px;
+}
+
+@mixin headline_md {
+  @include font_headline;
+
+  font-size: 36px;
+}
+
+@mixin headline_sm {
+  @include font_headline;
+
+  font-size: 24px;
+}
+
+@mixin heading_xl {
+  @include font_bold;
+
+  font-size: 22px;
+}
+
+@mixin heading_lg {
+  @include font_bold;
+
+  font-size: 18px;
+}
+
+@mixin heading_md {
+  @include font_bold;
+
+  font-size: 16px;
+}
+
+@mixin heading_sm {
+  @include font_bold;
+
+  font-size: 14px;
+}
+
+@mixin heading_xs {
+  @include font_light;
+
+  font-size: 24px;
+}
+
+@mixin label_lg {
+  @include font_condensed_bold;
+
+  font-size: 18px;
+}
+
+@mixin label_md {
+  @include font_condensed_bold;
+
+  font-size: 16px;
+}
+
+@mixin label_sm {
+  @include font_condensed_bold;
+
+  font-size: 11px;
+}
+
+@mixin legal {
+  font-size: 11px;
+}
+
+$mmx_font_size: 13px;
+$sparq_font_size_md: 14px;
+$sparq_font_size_lg: 16px;

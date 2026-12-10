@@ -1,0 +1,48 @@
+/*
+ * Disposable SCSS fixture for manually exercising breaking and legacy color
+ * token migrations. Restore this file after running a migrate command.
+ */
+
+// Existing declarations define the library's legacy API and must keep their
+// names. References to those variables should still migrate.
+$text_primary: $color_black;
+$rewards : $color_yellow_500;
+
+.migration-test {
+  // These names mirror the breaking-token cases in the JavaScript fixture.
+  color: $text_primary;
+  text-decoration-color: $text_link;
+  fill: $icon_brand;
+  border-color: $border_primary;
+  background: $rewards;
+
+  // Exercise the CSS custom-property form for the same token set.
+  caret-color: var(--sui-text-primary);
+  column-rule-color: var(--sui-text-link);
+  flood-color: var(--sui-icon-brand);
+  outline-color: var(--sui-border-primary);
+  border-color: var(--sui-rewards);
+  color: var(--sui-color-text-disable);
+  fill: var(--sui-color-icon-disable);
+  border-color: var(--sui-color-border-disable);
+  background-color: var(--sui-background-disable);
+  box-shadow: 0 0 0 100vmax var(--sui-overlay);
+  outline-color: var(--sui-primary);
+  text-decoration-color: var(--sui-secondary);
+  line-height: $Line_height_01;
+  --comfortable-line-height: $Line_height_02;
+
+  // Ordinary content containing the same word must remain unchanged.
+  content: "rewards";
+
+  // Exact legacy mapping: #c00 remains #c00 through brand_primary.
+  border-left-color: $staples_red;
+
+  // The separate approximate command maps #ececec to color_gray_200 (#ddd),
+  // so its migrated result needs visual review.
+  border-right-color: $light_gray_3;
+  border-top-color: var(--sui-light-gray-3);
+
+  // Same-name token variables are already current and must not be re-reported.
+  outline-color: $ink_gray;
+}

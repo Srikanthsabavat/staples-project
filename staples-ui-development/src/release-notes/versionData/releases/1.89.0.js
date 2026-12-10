@@ -1,0 +1,78 @@
+/* eslint-disable quotes */
+/* eslint-disable no-unused-vars */
+import { requestors, authors, changeTypes, components, releaseTypes, ticketTypes } from '../constants'
+
+export default {
+  version: '1.89.0',
+  releaseDate: '03/03/2026',
+  type: releaseTypes.final,
+  description: '2026 Q1 Sprint 2',
+  released: releaseTypes.final,
+  breakingBeta: '',
+  breakingChanges: [],
+  changes: [
+    {
+      type: ticketTypes.bug,
+      componentId: components.tooltip.id,
+      jira: ['PLATTEAM-4553'],
+      summary: 'Tooltip fix',
+      developer: authors.amit,
+      requestor: [requestors.platform],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.subsearch.id,
+      jira: ['PLATTEAM-4593'],
+      summary: 'Add icons to subsearch options',
+      developer: authors.richard,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.textinput.id,
+      jira: ['PLATTEAM-4146'],
+      summary: 'Add elipsis when text input overflows.',
+      developer: authors.keerthana,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.modal.id,
+      jira: ['PLATTEAM-4567'],
+      summary: 'Default props refactoring.',
+      developer: authors.amit,
+      requestor: [requestors.platform],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.dropdown.id,
+      jira: ['PLATTEAM-4540'],
+      summary: 'Label background change.',
+      developer: authors.keerthana,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.datepicker.id,
+      jira: ['PLATTEAM-4540'],
+      summary: 'Label background change.',
+      developer: authors.keerthana,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.spinner.id,
+      jira: ['PLATTEAM-4579'],
+      summary: 'Library restructuring.',
+      developer: authors.keerthana,
+      requestor: [requestors.platform],
+      change: changeTypes.backwards,
+    },
+  ],
+}

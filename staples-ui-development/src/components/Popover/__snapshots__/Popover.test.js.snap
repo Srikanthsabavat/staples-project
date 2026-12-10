@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Popover renders as expected, matching snapshot 1`] = `
+<div
+  data-sui={true}
+  id="popover"
+  onClick={[Function]}
+  onKeyDown={[Function]}
+  onPointerDown={[Function]}
+  role=""
+>
+  <div
+    id="popover-trigger"
+    onBlur={[Function]}
+    onFocus={[Function]}
+    onKeyDown={[Function]}
+    role="button"
+    tabIndex={0}
+  >
+    Card Example
+  </div>
+</div>
+`;

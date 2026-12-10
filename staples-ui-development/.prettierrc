@@ -1,0 +1,19 @@
+{
+  "semi": false,
+  "printWidth": 20000,
+  "tabWidth": 2,
+  "bracketSpacing": true,
+  "trailingComma": "es5",
+  "arrowParens": "always",
+  "singleAttributePerLine": true,
+  "singleQuote": true,
+  "overrides": [
+    {
+      "files": "*.styles.js",
+      "options": {
+        "semi": false,
+        "printWidth": 20000
+      }
+    }
+  ]
+}

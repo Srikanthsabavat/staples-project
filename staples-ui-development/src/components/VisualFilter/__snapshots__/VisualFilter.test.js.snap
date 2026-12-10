@@ -1,0 +1,200 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`VisualFilter renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-koXPp dOQgsh"
+  data-sui={true}
+>
+  <div
+    className="sc-eldPxv dRhjcv"
+    data-sui={true}
+    id=""
+    onMouseEnter={[Function]}
+    onMouseLeave={[Function]}
+    onMouseMove={[Function]}
+    size="lg"
+    style={Object {}}
+  >
+    <div
+      aria-atomic="true"
+      aria-live="polite"
+      id="offset-carousel-status"
+      style={
+        Object {
+          "border": 0,
+          "clip": "rect(0, 0, 0, 0)",
+          "height": 1,
+          "margin": -1,
+          "overflow": "hidden",
+          "padding": 0,
+          "position": "absolute",
+          "whiteSpace": "nowrap",
+          "width": 1,
+        }
+      }
+    >
+      Page 
+      1
+       of 
+      1
+    </div>
+    <div
+      aria-describedby="offset-carousel-status"
+      aria-label="slider"
+      aria-roledescription="slider"
+      className="sc-fPXMVe fiWGKB"
+      role="region"
+      tabIndex={-1}
+    >
+      <button
+        aria-controls="offset-carousel-list"
+        aria-disabled={true}
+        aria-label="Previous page of slider"
+        disabled={true}
+        id="offset-carousel-sr-prev"
+        onBlur={[Function]}
+        onClick={[Function]}
+        onFocus={[Function]}
+        style={
+          Object {
+            "border": 0,
+            "clip": "rect(0, 0, 0, 0)",
+            "height": 1,
+            "margin": -1,
+            "overflow": "hidden",
+            "padding": 0,
+            "position": "absolute",
+            "whiteSpace": "nowrap",
+            "width": 1,
+          }
+        }
+        tabIndex={-1}
+        type="button"
+      />
+      <div
+        aria-label="slider"
+        className="sc-gFqAkR jLGTYl"
+        id="offset-carousel-viewport"
+        onMouseDown={[Function]}
+        onMouseEnter={[Function]}
+        onMouseLeave={[Function]}
+        onMouseMove={[Function]}
+        onPointerCancel={[Function]}
+        onPointerDown={[Function]}
+        onPointerMove={[Function]}
+        onPointerUp={[Function]}
+        role="group"
+      >
+        <div
+          aria-label="slider - 1 items total"
+          className="sc-ikkxIA inpmke"
+          data-gliding="false"
+          data-movepx={0}
+          data-scrubbing="false"
+          id="offset-carousel-list"
+          onTransitionEnd={[Function]}
+          role="list"
+          style={
+            Object {
+              "left": "0px",
+              "transform": "none",
+              "transition": "left 250ms ease",
+            }
+          }
+        >
+          <div
+            aria-hidden={true}
+            aria-label="Item 1 of 1"
+            aria-posinset={1}
+            aria-setsize={1}
+            className="sc-dAbbOL dkIZXi"
+            id="offset-carousel-item-0"
+            inert=""
+            role="listitem"
+            tabIndex={-1}
+          >
+            <div
+              aria-label="33 Reams"
+              className="sc-jsJBEP jPoGUn"
+              data-sui={true}
+              id="visualFilter-0"
+              onClick={null}
+              onKeyDown={[Function]}
+              role="link"
+              tabIndex={0}
+            >
+              <div
+                className="sc-iHGNWf jNAJir"
+                color="color_black"
+                data-sui={true}
+                disabled={false}
+                id={null}
+                size="md"
+                style={
+                  Object {
+                    "minHeight": "20px",
+                  }
+                }
+              >
+                <a
+                  href="/paper/directory_paper?fids=Number%21of%21Reams_3A_223-Ream_22&icid%3Asearch%3Avisual%3Afilter=&isVF=true"
+                  onClick={[Function]}
+                  onKeyPress={[Function]}
+                  rel={null}
+                  role="link"
+                  tabIndex="-1"
+                  target="_self"
+                >
+                  <div
+                    className="sc-bmzYkS jlYmrS"
+                    data-type="content"
+                    orientation="vertical"
+                  >
+                    <div
+                      className="sc-bXCLTC AUckl"
+                      orientation="vertical"
+                      role=""
+                      src={null}
+                    />
+                    <div
+                      className="sc-eeDRCY gQEcgI"
+                      orientation="vertical"
+                    >
+                      33 Reams
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button
+        aria-controls="offset-carousel-list"
+        aria-disabled={true}
+        aria-label="Next page of slider"
+        disabled={true}
+        id="offset-carousel-sr-next"
+        onBlur={[Function]}
+        onClick={[Function]}
+        onFocus={[Function]}
+        style={
+          Object {
+            "border": 0,
+            "clip": "rect(0, 0, 0, 0)",
+            "height": 1,
+            "margin": -1,
+            "overflow": "hidden",
+            "padding": 0,
+            "position": "absolute",
+            "whiteSpace": "nowrap",
+            "width": 1,
+          }
+        }
+        tabIndex={-1}
+        type="button"
+      />
+    </div>
+  </div>
+</div>
+`;

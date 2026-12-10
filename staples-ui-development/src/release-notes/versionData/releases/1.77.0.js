@@ -1,0 +1,128 @@
+/* eslint-disable quotes */
+/* eslint-disable no-unused-vars */
+import { requestors, authors, changeTypes, components, releaseTypes, ticketTypes } from '../constants'
+
+export default {
+  version: '1.77.0',
+  releaseDate: '07/08/2025',
+  type: releaseTypes.final,
+  description: '2025 Q2 Sprint 5',
+  released: releaseTypes.final,
+  breakingBeta: '1.76.0-alpha.13',
+  breakingChanges: [
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.formik.id,
+      jira: ['PLATTEAM-3725, PLATTEAM-3710'],
+      summary:
+        'Formik Element Wrapper for TextInput (FormikElement) – Change to Align typeRegex Prop Handling',
+      developer: authors.richard,
+      requestor: [requestors.platform],
+      change: changeTypes.breaking,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.drawer.id,
+      jira: ['PLATTEAM-3701, PLATTEAM-3795'],
+      summary: 'Transition from Primary Drawer to Secondary Drawer',
+      developer: authors.richard,
+      requestor: [requestors.platform],
+      change: changeTypes.breaking,
+    },
+  ],
+  changes: [
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.library.id,
+      jira: ['PLATTEAM-3843'],
+      summary: 'Staples-UI : NodeJS Version Upgrade',
+      developer: authors.amit,
+      requestor: [requestors.platform],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.bug,
+      componentId: components.textinput.id,
+      jira: ['PLATTEAM-3806'],
+      summary: 'ADA | Formik component "help" text font updates',
+      developer: authors.amit,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.bug,
+      componentId: components.optionpicker.id,
+      jira: ['PLATTEAM-3819'],
+      summary: 'Option Picker component state not read by screen reader | ADA',
+      developer: authors.amit,
+      requestor: [requestors.pdp],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.table.id,
+      jira: ['PLATTEAM-3802, PLATTEAM-3813'],
+      summary: 'Toggle in table needs to update on page load',
+      developer: authors.amit,
+      requestor: [requestors.gus],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.toggle.id,
+      jira: ['PLATTEAM-3838'],
+      summary: 'Toggle - Border & background color change',
+      developer: authors.amit,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.bottomsheet.id,
+      jira: ['PLATTEAM-3687, PLATTEAM-3794'],
+      summary: 'Drawer/Bottom Sheet enhancement',
+      developer: authors.richard,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.bug,
+      componentId: components.popover.id,
+      jira: ['PLATTEAM-3335, PLATTEAM-3821'],
+      summary:
+        'Popover is either pointed incorrectly or the caret of the popover is displaced when navigating via skuset swatches',
+      developer: authors.yash,
+      requestor: [requestors.lpd],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.radio.id,
+      jira: ['PLATTEAM-3805, PLATTEAM-3823'],
+      summary:
+        'Radio component: tabIndex={-1} is not preventing focus as expected',
+      developer: authors.amit,
+      requestor: [requestors.cart],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.bug,
+      componentId: components.radio.id,
+      jira: ['PLATTEAM-3855'],
+      summary:
+        'Radio component: Focus should be ignored for click/change scenario',
+      developer: authors.amit,
+      requestor: [requestors.cart],
+      change: changeTypes.backwards,
+    },
+    {
+      type: ticketTypes.enhancement,
+      componentId: components.library.id,
+      jira: ['PLATTEAM-3827, PLATTEAM-3775'],
+      summary: 'Global Tokens update with new Color variants',
+      developer: authors.keerthana,
+      requestor: [requestors.ux],
+      change: changeTypes.backwards,
+    },
+  ],
+}

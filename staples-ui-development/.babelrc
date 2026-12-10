@@ -1,0 +1,21 @@
+{
+    "presets": [
+        [
+            "@babel/preset-env",
+            {
+                "targets": "> 0.25%, not dead, IE 11"
+            }
+        ],
+        "@babel/preset-react"
+        
+    ],
+    "plugins": [
+        [
+            "babel-plugin-styled-components",
+            {
+                "displayName": false,
+                "fileName": false
+            }
+        ]
+    ]
+}

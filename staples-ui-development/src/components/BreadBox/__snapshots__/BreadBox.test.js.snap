@@ -1,0 +1,326 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BreadBox renders as expected, matching snapshot 1`] = `
+<div
+  aria-label=""
+  className="sc-jlZhew kqfTYl"
+  data-sui={true}
+  id=""
+  role="group"
+  style={
+    Object {
+      "minHeight": "41px",
+    }
+  }
+>
+  <div
+    className="sc-eldPxv jtdiWx"
+  >
+    <button
+      aria-label="item
+                      1 out of 7, HP, Remove item HP"
+      className="sc-cwHptR crzdJc"
+      onClick={[Function]}
+    >
+      <div
+        className="sc-cPiKLX cZeCVP"
+      >
+        brand
+         : 
+      </div>
+      <div
+        className="sc-jEACwC inthNT"
+      >
+        HP
+      </div>
+      <div
+        className="sc-eDPEul juswel"
+      >
+        <svg
+          aria-hidden={true}
+          className="sc-eqUAAy dvieBH"
+          color="color_gray_600"
+          data-sui={true}
+          focusable={false}
+          height="8px"
+          size={8}
+          style={null}
+          viewBox="0 0 40 40"
+          width="8px"
+        >
+          <g
+            fillRule="evenodd"
+          >
+            <path
+              d="M6.616 6.616a1.25 1.25 0 0 1 1.768 0L20 18.233 31.616 6.616a1.25 1.25 0 0 1 1.666-.091l.102.091a1.25 1.25 0 0 1 0 1.768L21.767 20l11.617 11.616a1.25 1.25 0 0 1 .091 1.666l-.091.102a1.25 1.25 0 0 1-1.768 0L20 21.767 8.384 33.384a1.25 1.25 0 0 1-1.666.091l-.102-.091a1.25 1.25 0 0 1 0-1.768L18.233 20 6.616 8.384a1.25 1.25 0 0 1-.091-1.666Z"
+              fill="inherit"
+            />
+          </g>
+        </svg>
+      </div>
+    </button>
+    <button
+      aria-label="item
+                      2 out of 7, TRU Red (59), Remove item TRU Red (59)"
+      className="sc-cwHptR crzdJc"
+      onClick={[Function]}
+    >
+      <div
+        className="sc-jEACwC inthNT"
+      >
+        TRU Red (59)
+      </div>
+      <div
+        className="sc-eDPEul juswel"
+      >
+        <svg
+          aria-hidden={true}
+          className="sc-eqUAAy dvieBH"
+          color="color_gray_600"
+          data-sui={true}
+          focusable={false}
+          height="8px"
+          size={8}
+          style={null}
+          viewBox="0 0 40 40"
+          width="8px"
+        >
+          <g
+            fillRule="evenodd"
+          >
+            <path
+              d="M6.616 6.616a1.25 1.25 0 0 1 1.768 0L20 18.233 31.616 6.616a1.25 1.25 0 0 1 1.666-.091l.102.091a1.25 1.25 0 0 1 0 1.768L21.767 20l11.617 11.616a1.25 1.25 0 0 1 .091 1.666l-.091.102a1.25 1.25 0 0 1-1.768 0L20 21.767 8.384 33.384a1.25 1.25 0 0 1-1.666.091l-.102-.091a1.25 1.25 0 0 1 0-1.768L18.233 20 6.616 8.384a1.25 1.25 0 0 1-.091-1.666Z"
+              fill="inherit"
+            />
+          </g>
+        </svg>
+      </div>
+    </button>
+    <button
+      aria-label="item
+                      3 out of 7, Brother, Remove item Brother"
+      className="sc-cwHptR crzdJc"
+      onClick={[Function]}
+    >
+      <div
+        className="sc-jEACwC inthNT"
+      >
+        Brother
+      </div>
+      <div
+        className="sc-eDPEul juswel"
+      >
+        <svg
+          aria-hidden={true}
+          className="sc-eqUAAy dvieBH"
+          color="color_gray_600"
+          data-sui={true}
+          focusable={false}
+          height="8px"
+          size={8}
+          style={null}
+          viewBox="0 0 40 40"
+          width="8px"
+        >
+          <g
+            fillRule="evenodd"
+          >
+            <path
+              d="M6.616 6.616a1.25 1.25 0 0 1 1.768 0L20 18.233 31.616 6.616a1.25 1.25 0 0 1 1.666-.091l.102.091a1.25 1.25 0 0 1 0 1.768L21.767 20l11.617 11.616a1.25 1.25 0 0 1 .091 1.666l-.091.102a1.25 1.25 0 0 1-1.768 0L20 21.767 8.384 33.384a1.25 1.25 0 0 1-1.666.091l-.102-.091a1.25 1.25 0 0 1 0-1.768L18.233 20 6.616 8.384a1.25 1.25 0 0 1-.091-1.666Z"
+              fill="inherit"
+            />
+          </g>
+        </svg>
+      </div>
+    </button>
+    <button
+      aria-label="show more"
+      className="sc-cwHptR crzdJc"
+      onClick={[Function]}
+      type="button"
+    >
+      <div
+        className="sc-jEACwC bihNJR"
+        color="blue"
+      >
+        +4
+      </div>
+    </button>
+  </div>
+  <div
+    className="sc-eldPxv jtdiWx"
+  >
+    <button
+      aria-label="item
+                      1 out of 2, Any Eco Feature, Remove item Any Eco Feature"
+      className="sc-cwHptR crzdJc"
+      onClick={[Function]}
+    >
+      <div
+        className="sc-cPiKLX cZeCVP"
+      >
+        environment
+         : 
+      </div>
+      <div
+        className="sc-jEACwC inthNT"
+      >
+        Any Eco Feature
+      </div>
+      <div
+        className="sc-eDPEul juswel"
+      >
+        <svg
+          aria-hidden={true}
+          className="sc-eqUAAy dvieBH"
+          color="color_gray_600"
+          data-sui={true}
+          focusable={false}
+          height="8px"
+          size={8}
+          style={null}
+          viewBox="0 0 40 40"
+          width="8px"
+        >
+          <g
+            fillRule="evenodd"
+          >
+            <path
+              d="M6.616 6.616a1.25 1.25 0 0 1 1.768 0L20 18.233 31.616 6.616a1.25 1.25 0 0 1 1.666-.091l.102.091a1.25 1.25 0 0 1 0 1.768L21.767 20l11.617 11.616a1.25 1.25 0 0 1 .091 1.666l-.091.102a1.25 1.25 0 0 1-1.768 0L20 21.767 8.384 33.384a1.25 1.25 0 0 1-1.666.091l-.102-.091a1.25 1.25 0 0 1 0-1.768L18.233 20 6.616 8.384a1.25 1.25 0 0 1-.091-1.666Z"
+              fill="inherit"
+            />
+          </g>
+        </svg>
+      </div>
+    </button>
+    <button
+      aria-label="item
+                      2 out of 2, TRU Orange (59), Remove item TRU Orange (59)"
+      className="sc-cwHptR crzdJc"
+      onClick={[Function]}
+    >
+      <div
+        className="sc-jEACwC inthNT"
+      >
+        TRU Orange (59)
+      </div>
+      <div
+        className="sc-eDPEul juswel"
+      >
+        <svg
+          aria-hidden={true}
+          className="sc-eqUAAy dvieBH"
+          color="color_gray_600"
+          data-sui={true}
+          focusable={false}
+          height="8px"
+          size={8}
+          style={null}
+          viewBox="0 0 40 40"
+          width="8px"
+        >
+          <g
+            fillRule="evenodd"
+          >
+            <path
+              d="M6.616 6.616a1.25 1.25 0 0 1 1.768 0L20 18.233 31.616 6.616a1.25 1.25 0 0 1 1.666-.091l.102.091a1.25 1.25 0 0 1 0 1.768L21.767 20l11.617 11.616a1.25 1.25 0 0 1 .091 1.666l-.091.102a1.25 1.25 0 0 1-1.768 0L20 21.767 8.384 33.384a1.25 1.25 0 0 1-1.666.091l-.102-.091a1.25 1.25 0 0 1 0-1.768L18.233 20 6.616 8.384a1.25 1.25 0 0 1-.091-1.666Z"
+              fill="inherit"
+            />
+          </g>
+        </svg>
+      </div>
+    </button>
+  </div>
+  <div
+    className="sc-eldPxv jtdiWx"
+  >
+    <button
+      aria-label="item
+                      1 out of 2, Rating 10, Remove item Rating 10"
+      className="sc-cwHptR crzdJc"
+      onClick={[Function]}
+    >
+      <div
+        className="sc-cPiKLX cZeCVP"
+      >
+        rating
+         : 
+      </div>
+      <div
+        className="sc-jEACwC inthNT"
+      >
+        Rating 10
+      </div>
+      <div
+        className="sc-eDPEul juswel"
+      >
+        <svg
+          aria-hidden={true}
+          className="sc-eqUAAy dvieBH"
+          color="color_gray_600"
+          data-sui={true}
+          focusable={false}
+          height="8px"
+          size={8}
+          style={null}
+          viewBox="0 0 40 40"
+          width="8px"
+        >
+          <g
+            fillRule="evenodd"
+          >
+            <path
+              d="M6.616 6.616a1.25 1.25 0 0 1 1.768 0L20 18.233 31.616 6.616a1.25 1.25 0 0 1 1.666-.091l.102.091a1.25 1.25 0 0 1 0 1.768L21.767 20l11.617 11.616a1.25 1.25 0 0 1 .091 1.666l-.091.102a1.25 1.25 0 0 1-1.768 0L20 21.767 8.384 33.384a1.25 1.25 0 0 1-1.666.091l-.102-.091a1.25 1.25 0 0 1 0-1.768L18.233 20 6.616 8.384a1.25 1.25 0 0 1-.091-1.666Z"
+              fill="inherit"
+            />
+          </g>
+        </svg>
+      </div>
+    </button>
+    <button
+      aria-label="item
+                      2 out of 2, Rating 40, Remove item Rating 40"
+      className="sc-cwHptR crzdJc"
+      onClick={[Function]}
+    >
+      <div
+        className="sc-jEACwC inthNT"
+      >
+        Rating 40
+      </div>
+      <div
+        className="sc-eDPEul juswel"
+      >
+        <svg
+          aria-hidden={true}
+          className="sc-eqUAAy dvieBH"
+          color="color_gray_600"
+          data-sui={true}
+          focusable={false}
+          height="8px"
+          size={8}
+          style={null}
+          viewBox="0 0 40 40"
+          width="8px"
+        >
+          <g
+            fillRule="evenodd"
+          >
+            <path
+              d="M6.616 6.616a1.25 1.25 0 0 1 1.768 0L20 18.233 31.616 6.616a1.25 1.25 0 0 1 1.666-.091l.102.091a1.25 1.25 0 0 1 0 1.768L21.767 20l11.617 11.616a1.25 1.25 0 0 1 .091 1.666l-.091.102a1.25 1.25 0 0 1-1.768 0L20 21.767 8.384 33.384a1.25 1.25 0 0 1-1.666.091l-.102-.091a1.25 1.25 0 0 1 0-1.768L18.233 20 6.616 8.384a1.25 1.25 0 0 1-.091-1.666Z"
+              fill="inherit"
+            />
+          </g>
+        </svg>
+      </div>
+    </button>
+  </div>
+  <button
+    aria-label="Clear all applied filters"
+    className="sc-dLMFU ezLrOn"
+    onClick={[Function]}
+  >
+    Clear all
+  </button>
+</div>
+`;

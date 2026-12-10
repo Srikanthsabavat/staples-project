@@ -1,0 +1,542 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`NewTable renders as expected, matching snapshot 1`] = `
+<div
+  data-sui={true}
+>
+  <div
+    className="sc-jsJBEP kqdsol"
+    data-sui={true}
+    data-testid="container"
+    height={400}
+  >
+    <table
+      className="sc-lcIPJg hyMzta"
+    >
+      <thead
+        className="sc-iHGNWf"
+        data-sui={true}
+        data-testid="header"
+      >
+        <tr
+          className="sc-fXSgeo hMfnuu"
+          data-sui={true}
+        >
+          <th
+            className="sc-kOHTFB cXIWdD"
+            data-sui={true}
+            data-testid="header-cell"
+            scope="col"
+          >
+            USER
+          </th>
+          <th
+            className="sc-kOHTFB cXIWdD"
+            data-sui={true}
+            data-testid="header-cell"
+            scope="col"
+          >
+            SUPERVISOR
+          </th>
+          <th
+            className="sc-kOHTFB cXIWdD"
+            data-sui={true}
+            data-testid="header-cell"
+            scope="col"
+          >
+            TYPE
+          </th>
+          <th
+            className="sc-kOHTFB cXIWdD"
+            data-sui={true}
+            data-testid="header-cell"
+            scope="col"
+          >
+            EMAIL
+          </th>
+          <th
+            className="sc-kOHTFB cXIWdD"
+            data-sui={true}
+            data-testid="header-cell"
+            scope="col"
+          >
+            LOCATION
+          </th>
+        </tr>
+      </thead>
+      <tbody
+        className="sc-jxOSlx"
+      >
+        <tr
+          className="sc-JrDLc hmYnLF"
+          data-sui={true}
+          data-testid="row"
+        >
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Holt Debra
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Jenny Wilson
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Supervisor
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            debra.holt@example.com
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Ireland
+          </td>
+        </tr>
+        <tr
+          className="sc-JrDLc hmYnLF"
+          data-sui={true}
+          data-testid="row"
+        >
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Simons Nevaeh
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Jenny Wilson
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Associate
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            debra.holt@example.com
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Soa Tome Principe
+          </td>
+        </tr>
+        <tr
+          className="sc-JrDLc hmYnLF"
+          data-sui={true}
+          data-testid="row"
+        >
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Hanson Jessica
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Jenny Wilson
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Associate
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            debra.holt@example.com
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Central African Republic
+          </td>
+        </tr>
+        <tr
+          className="sc-JrDLc hmYnLF"
+          data-sui={true}
+          data-testid="row"
+        >
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Jennings, Tim
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Jenny Wilson
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Associate
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            debra.holt@example.com
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            United
+          </td>
+        </tr>
+        <tr
+          className="sc-JrDLc hmYnLF"
+          data-sui={true}
+          data-testid="row"
+        >
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Lawson Kenzi
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Jenny Wilson
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Supervisor
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            debra.holt@example.com
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Saint Vincent and the Grenadines
+          </td>
+        </tr>
+        <tr
+          className="sc-JrDLc hmYnLF"
+          data-sui={true}
+          data-testid="row"
+        >
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Baker Debbie
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Jenny Wilson
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Supervisor
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            debra.holt@example.com
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Algeria
+          </td>
+        </tr>
+        <tr
+          className="sc-JrDLc hmYnLF"
+          data-sui={true}
+          data-testid="row"
+        >
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Holt Debra
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Jenny Wilson
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Associate
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            debra.holt@example.com
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Alan Islands
+          </td>
+        </tr>
+        <tr
+          className="sc-JrDLc hmYnLF"
+          data-sui={true}
+          data-testid="row"
+        >
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Roberts Nathan
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Jenny Wilson
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Associate
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            debra.holt@example.com
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Bahrain
+          </td>
+        </tr>
+        <tr
+          className="sc-JrDLc hmYnLF"
+          data-sui={true}
+          data-testid="row"
+        >
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Weaver Curtis
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Jenny Wilson
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Associate
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            debra.holt@example.com
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Saint Barthelemy
+          </td>
+        </tr>
+        <tr
+          className="sc-JrDLc hmYnLF"
+          data-sui={true}
+          data-testid="row"
+        >
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Curtis, Deanna
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Jenny Wilson
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Supervisor
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            debra.holt@example.com
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Pakistan
+          </td>
+        </tr>
+        <tr
+          className="sc-JrDLc hmYnLF"
+          data-sui={true}
+          data-testid="row"
+        >
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Lawson Alma
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Jenny Wilson
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Associate
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            debra.holt@example.com
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Vietnam
+          </td>
+        </tr>
+        <tr
+          className="sc-JrDLc hmYnLF"
+          data-sui={true}
+          data-testid="row"
+        >
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Mitc Michael
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Jenny Wilson
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Supervisor
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            debra.holt@example.com
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Iran
+          </td>
+        </tr>
+        <tr
+          className="sc-JrDLc hmYnLF"
+          data-sui={true}
+          data-testid="row"
+        >
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Law Jack
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Jenny Wilson
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Supervisor
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            debra.holt@example.com
+          </td>
+          <td
+            className="sc-hzhJZQ ihYpwD"
+            data-sui={true}
+          >
+            Ireland
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+`;

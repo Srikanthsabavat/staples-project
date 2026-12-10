@@ -1,0 +1,42 @@
+@import 'node_modules/staples-ui/dist/styles/staplesui.scss';
+
+.qsrTopSection select:focus {
+    outline: 1px solid #4D90FE;
+}
+
+.qsrContainer {
+
+    .companyName {
+        font-size: 27px;
+        margin: 0;
+        font-weight: normal;
+        @include font(motiva_light);
+
+        @include breakpoint(sm) {
+            font-size: 18px;
+        }
+    }
+
+    .qsrdroptext {
+        font-size: 16px;
+        @include font(motiva_light);
+        line-height: 20px;
+        width: 100%;
+    }
+
+    .selectDropdown {
+        width: 100%;
+        font-size: 13px;
+        height: 36px;
+        border: 1px solid #bbb;
+        padding-left: 10px;
+        border-radius: 0px;
+        margin: 10px 0px;
+
+        @include breakpoint(sm) {
+            width: 100%;
+            font-size: 12px;
+            height: 30px;
+        }
+    }
+}

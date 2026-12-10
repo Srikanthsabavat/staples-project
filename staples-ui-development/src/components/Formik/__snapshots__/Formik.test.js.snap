@@ -1,0 +1,335 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Formik FormikWrapper rendered matching snapshot 1`] = `
+<form
+  data-sui={true}
+  method="GET"
+  onSubmit={[Function]}
+>
+  <div
+    className="sc-lcIPJg bfHHWx"
+    data-sui={true}
+  >
+    <div
+      className="sc-cWSHoV ghvovW"
+    >
+      <div
+        aria-label="inputBoxWrapper"
+        className="sc-dtInlm kddSXV"
+        disabled={false}
+        multiple={false}
+        size="md"
+      >
+        <div
+          className="sc-tagGq KrhxX"
+        >
+          <input
+            aria-label="name"
+            aria-required={true}
+            autoComplete="on"
+            className="sc-kdBSHD hquazT"
+            data-sui={true}
+            data-testid="name-data-test"
+            disabled={false}
+            id="test-name"
+            maxLength={null}
+            name="name"
+            onBlur={[Function]}
+            onChange={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            placeholder=""
+            required={true}
+            step="any"
+            type="text"
+            value=""
+          />
+        </div>
+        <div
+          className="sc-eBMEME iHBdcT"
+          size="md"
+        />
+      </div>
+    </div>
+  </div>
+  <div
+    className="sc-lcIPJg bfHHWx"
+    data-sui={true}
+  >
+    <div
+      className="sc-cWSHoV ghvovW"
+    >
+      <div
+        aria-label="inputBoxWrapper"
+        className="sc-dtInlm kddSXV"
+        disabled={false}
+        multiple={false}
+        size="md"
+      >
+        <div
+          className="sc-tagGq KrhxX"
+        >
+          <input
+            aria-label="email"
+            autoComplete="on"
+            className="sc-kdBSHD hquazT"
+            data-sui={true}
+            data-testid="email-data-test"
+            disabled={false}
+            id="test-email"
+            maxLength={null}
+            name="email"
+            onBlur={[Function]}
+            onChange={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            placeholder=""
+            step="any"
+            type="email"
+            value=""
+          />
+        </div>
+        <div
+          className="sc-eBMEME iHBdcT"
+          size="md"
+        />
+      </div>
+    </div>
+  </div>
+  <div
+    className="sc-lcIPJg bfHHWx"
+    data-sui={true}
+  >
+    <div
+      className="sc-cWSHoV ghvovW"
+    >
+      <label
+        className="sc-kOPcWz ckFpXX"
+        disabled={false}
+        htmlFor="test-zip"
+        type="text"
+      >
+        ZipCode
+      </label>
+      <div
+        aria-label="inputBoxWrapper"
+        className="sc-dtInlm kddSXV"
+        disabled={false}
+        multiple={false}
+        size="md"
+      >
+        <div
+          className="sc-tagGq KrhxX"
+        >
+          <input
+            aria-label="zipCode"
+            autoComplete="on"
+            className="sc-kdBSHD hquazT"
+            data-sui={true}
+            data-testid="zip-code-data-test"
+            disabled={false}
+            id="test-zip"
+            maxLength={null}
+            name="zipCode"
+            onBlur={[Function]}
+            onChange={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            placeholder=""
+            step="any"
+            type="text"
+            value=""
+          />
+        </div>
+        <div
+          className="sc-eBMEME iHBdcT"
+          size="md"
+        />
+      </div>
+    </div>
+  </div>
+  <div
+    className="sc-lcIPJg bfHHWx"
+    data-sui={true}
+  >
+    <div
+      className="sc-cWSHoV ghvovW"
+    >
+      <div
+        aria-label="inputBoxWrapper"
+        className="sc-dtInlm kddSXV"
+        disabled={false}
+        multiple={false}
+        size="md"
+      >
+        <div
+          className="sc-tagGq KrhxX"
+        >
+          <input
+            autoComplete="on"
+            className="sc-kdBSHD hquazT"
+            data-sui={true}
+            disabled={false}
+            id="test-zip2"
+            maxLength={10}
+            name="custom"
+            onBlur={[Function]}
+            onChange={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            placeholder="Please enter a zipcode (e.g.: 01725-8767)"
+            step="any"
+            type="custom"
+            value=""
+          />
+        </div>
+        <div
+          className="sc-eBMEME iHBdcT"
+          size="md"
+        />
+      </div>
+    </div>
+  </div>
+  <div
+    className="sc-koXPp fAgmZK"
+    data-sui={true}
+    disabled={false}
+    id="test-sort"
+    onBlur={[Function]}
+    onFocus={[Function]}
+  >
+    <div
+      className="sc-bmzYkS htBcqX"
+      data-sui={true}
+      disabled={false}
+      height="40px"
+      size="md"
+      width="230px"
+    >
+      <div>
+        <label>
+          Sort By
+        </label>
+        <div
+          aria-controls="test-sort-listbox"
+          aria-expanded={false}
+          aria-haspopup="listbox"
+          aria-label="dropdown button, selected option is Case1"
+          data-dropdown-control="true"
+          disabled={false}
+          onClick={[Function]}
+          onKeyDown={[Function]}
+          role="button"
+          tabIndex="0"
+        >
+          <div
+            className="sc-iHGNWf bLVfQr"
+          >
+            Case1
+          </div>
+          <svg
+            aria-hidden={true}
+            className="sc-dcJsrY gCRdzY"
+            color="color_gray_600"
+            data-sui={true}
+            focusable={false}
+            height="32px"
+            size={32}
+            style={
+              Object {
+                "transform": "rotate(270deg)",
+              }
+            }
+            viewBox="0 0 40 40"
+            width="32px"
+          >
+            <g
+              fillRule="evenodd"
+            >
+              <path
+                d="M16 19.566c0 .5.167 1 .5 1.333l5.167 5c.5.5 1.333.5 1.833 0s.5-1.333 0-1.833l-.167-.167L19 19.566l4.5-4.334c.5-.5.5-1.333 0-1.833s-1.167-.5-1.833-.167l-5.167 5c-.333.334-.5.834-.5 1.334"
+                fill="inherit"
+              />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div
+      aria-atomic="true"
+      aria-label="dropdown"
+      aria-live="assertive"
+      className="sc-gFqAkR fjcHHt"
+      data-sui={true}
+      id="test-sort-listbox"
+      onKeyDown={[Function]}
+      role="listbox"
+      style={
+        Object {
+          "bottom": "initial",
+          "maxHeight": "20vh",
+        }
+      }
+      tabIndex="-1"
+    />
+  </div>
+  <div
+    className="sc-JrDLc kdYYAs"
+  >
+    <button
+      aria-label={null}
+      className="sc-aXZVg bnzUp"
+      data-sui={true}
+      disabled={false}
+      id="submit"
+      onClick={[Function]}
+      onKeyDown={[Function]}
+      selected={false}
+      size="md"
+      tabIndex="0"
+      title="Submit"
+      type="submit"
+      version="sparq"
+      width="auto"
+    >
+      <span
+        className="sc-gEvEer eBkLAh"
+        disabled={false}
+        selected={false}
+        size="md"
+      >
+        Submit
+      </span>
+    </button>
+    <button
+      aria-label={null}
+      className="sc-aXZVg bnzUp"
+      data-sui={true}
+      disabled={false}
+      id="cancel"
+      onClick={[Function]}
+      onKeyDown={[Function]}
+      selected={false}
+      size="md"
+      tabIndex="0"
+      title="Cancel"
+      type="button"
+      version="sparq"
+      width="auto"
+    >
+      <span
+        className="sc-gEvEer eBkLAh"
+        disabled={false}
+        selected={false}
+        size="md"
+      >
+        Cancel
+      </span>
+    </button>
+  </div>
+</form>
+`;

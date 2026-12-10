@@ -1,0 +1,84 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Linear Thermometer renders as expected, matching snapshot 1`] = `
+<div
+  aria-label="linear thermometer"
+  className="sc-eqUAAy jObCCJ"
+  data-sui={true}
+  data-testid="linear-0"
+  id="linear-0"
+  role="region"
+  tabIndex={0}
+>
+  <div
+    aria-label="Linear Thermometer"
+    className="sc-gEvEer czYZkj"
+    data-sui={true}
+  >
+    Linear Thermometer
+  </div>
+  <div
+    aria-hidden={true}
+    className="sc-fqkvVR mVyRr"
+    data-sui={true}
+    style={
+      Object {
+        "height": "8px",
+      }
+    }
+  >
+    <div
+      className="sc-jXbUNg kgniiz"
+      data-sui={true}
+      size="sm"
+    >
+      $0
+    </div>
+    <div
+      className="sc-dcJsrY kYYLaW"
+      data-testid="linear-line"
+      size="sm"
+    >
+      <div
+        className="sc-iGgWBj JpOkL"
+        size="sm"
+      >
+        <div
+          className="sc-gsFSXq fNTKdY"
+          size="sm"
+        />
+        <div
+          className="sc-kAyceB kSHqnB"
+          color="#E42A11"
+          data-testid="linear-progress-bar"
+          size="sm"
+          style={
+            Object {
+              "width": "24px",
+            }
+          }
+        />
+      </div>
+    </div>
+    <div
+      className="sc-jXbUNg gvpoeY"
+      data-sui={true}
+      size="sm"
+    >
+      $100
+    </div>
+  </div>
+  <div
+    aria-hidden={true}
+    className="sc-aXZVg kemttc"
+    data-sui={true}
+  >
+    <div>
+      0
+    </div>
+    <div>
+      99
+    </div>
+  </div>
+</div>
+`;

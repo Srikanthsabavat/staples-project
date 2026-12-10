@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FlexContainer renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-aXZVg czGyIP"
+  data-sui={true}
+  id={null}
+/>
+`;

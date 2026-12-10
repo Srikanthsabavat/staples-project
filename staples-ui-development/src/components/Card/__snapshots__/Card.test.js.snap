@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Card Renders as expected, matching snapshot 1`] = `
+<div
+  className="sc-aXZVg fSsYHB"
+  data-sui={true}
+  id={null}
+  onClick={[Function]}
+  onKeyDown={[Function]}
+  onKeyUp={[Function]}
+  role="button"
+  tabIndex="0"
+/>
+`;

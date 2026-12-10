@@ -1,0 +1,6 @@
+{
+  "source": "arrow-left",
+  "style": {
+    "transform": "rotate(270deg)"
+  }
+}

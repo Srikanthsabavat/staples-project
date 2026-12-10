@@ -1,0 +1,19 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Spinner renders as expected, matching snapshot 1`] = `
+<div
+  aria-busy="true"
+  aria-label="loading animation"
+  className="sc-aXZVg gpRItH"
+  data-sui={true}
+  id=""
+  role="alert"
+  size="sm"
+>
+  <div
+    className="sc-gEvEer jlfSXw"
+    color="brand_primary"
+    size="sm"
+  />
+</div>
+`;

@@ -1,0 +1,9 @@
+{
+  "consoleEnabled": false,
+  "messageQueueThreshold": 50,
+  "autoFlushInSeconds": 15,
+  "loggers": {
+    "root": "debug",
+    "MyCrazyLogger": "trace"
+  }
+}

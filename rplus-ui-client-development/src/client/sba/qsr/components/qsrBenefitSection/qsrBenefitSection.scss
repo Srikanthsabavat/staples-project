@@ -1,0 +1,117 @@
+@import 'node_modules/staples-ui/dist/styles/staplesui.scss';
+
+.anchorlink{
+    color: #0068df;
+    text-decoration: none;
+}
+.anchorLinkWrapper a:focus{
+    outline: 1px solid #4D90FE;
+}
+.anchorLinkWrapper{
+    @include breakpoint(sm){
+        align-self: center;
+    }
+}
+.caretRight{
+    position: relative;
+    left: 5px;
+}
+.befitUsage{
+    @include breakpoint(lg){
+        padding-left:6px;
+    }
+    @include breakpoint(sm){
+        // margin: 0;
+        padding-left: none;
+    }
+    .title{
+        @include font(motiva_medium);
+        font-size:20px;
+        line-height:20px;
+        height:63px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
+        font-weight: normal;
+        color: $white;
+    }
+    .benUsageSec{
+        height:403px;
+        display:flex;
+        justify-content: center;
+
+        .benUsed, .notBenUsed{
+            @include breakpoint(sm){
+                align-self: center;
+            }
+            .benTitle{
+                @include font(motiva_bold);
+                font-size: 15px;
+                line-height:15px;
+                margin-top: 15px;
+                margin-bottom: 20px;
+
+                @include breakpoint(sm){
+                    font-size: 13px;
+                }
+
+            }
+            .benCont{
+                display: flex;
+                margin-bottom: 10px;
+                .benImg{
+                    background: url(../../images/green-check.png);
+                    width: 22px;
+                    height: 22px;
+                    display: inline-block;
+                    margin-left:5px;
+                   
+
+                }
+                .benTxt{
+                    @include font(motiva_medium);
+                    margin-top: 3px;
+                    margin-left: 10px;
+                    font-size: 15px;
+                    line-height:15px;
+
+                    @include breakpoint(sm){
+                        font-size: 12px;
+                        margin-left: 15px;
+                    }
+
+                }
+            }
+            &.notBenUsed{
+
+                @include breakpoint(sm){
+                    align-self: center;
+                }
+                .benTitle{
+                    margin-top: 20px;
+                }
+                .benImg{
+                    background: url(../../images/qsr-notused.png);
+                    margin-left:0px;
+                }
+
+            }
+        }
+        .viewAllbenlink{
+            @include font(motiva_light);
+            font-size:15px;
+            line-height:15px;
+            display: inline-block;
+            margin-top:15px;
+            margin-bottom:15px;
+            &:hover{
+                text-decoration: underline
+            }
+        }
+        &.selectSec{
+            height:285px;
+        }
+
+    }
+}

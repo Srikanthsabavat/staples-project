@@ -1,0 +1,96 @@
+/* eslint-disable quotes */
+/* eslint-disable no-unused-vars */
+import { requestors, authors, changeTypes, components, releaseTypes, ticketTypes } from '../constants'
+
+export default {
+    version: '1.15.0',
+    releaseDate: '06/16/22',
+    description: 'Q2 Sprint 3 enhancements and fixes',
+    released: true,
+    type: releaseTypes.final,
+    changes: [
+      {
+        type: ticketTypes.bug,
+        componentId: components.card.id,
+        jira: ['ECUF-9833, ECUF-9821, ECUF-10154'],
+        summary:
+          'Card checklist and remove tabIndex when card is not clickable',
+        developer: authors.vinod,
+        requestor: [requestors.platform, requestors.ptdo],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.visualfilter.id,
+        jira: ['ECUF-9724'],
+        summary: 'Visual filters enhancements',
+        developer: authors.vinod,
+        requestor: [requestors.ux],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.rating.id,
+        jira: ['ECUF-10151'],
+        summary: 'Rating on hover popover functionality implemented',
+        developer: authors.vinod,
+        requestor: [requestors.gmp],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.grid.id,
+        jira: ['ECUF-10113'],
+        summary:
+          'The new column does not support conditional rendering and breaks the page.',
+        developer: authors.pooja,
+        requestor: [requestors.gus],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.subsearch.id,
+        jira: ['ECUF-9973'],
+        summary: 'Added new Typeahead features.',
+        developer: authors.audra,
+        requestor: [requestors.ux],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.quantity.id,
+        jira: ['ECUF-9884'],
+        summary: 'Created small version of Quantity Selector.',
+        developer: authors.audra,
+        requestor: [requestors.ux],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.quantity.id,
+        jira: ['ECUF-9924'],
+        summary: 'White label updates for typing in large quantities.',
+        developer: authors.audra,
+        requestor: [requestors.ux],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.carousel.id,
+        jira: ['ECUF-9836'],
+        summary: 'ADA updates and new optional title prop.',
+        developer: authors.audra,
+        requestor: [requestors.ux],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.formik.id,
+        jira: ['ECUF-10179'],
+        summary: 'Dropdown is not working correctly when used within formik.',
+        developer: authors.radha,
+        requestor: [requestors.gus],
+        change: changeTypes.backwards,
+      },
+    ],
+  }

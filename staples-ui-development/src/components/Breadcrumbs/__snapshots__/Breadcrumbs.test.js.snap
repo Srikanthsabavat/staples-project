@@ -1,0 +1,178 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Breadcrumbs renders as expected, matching snapshot 1`] = `
+<nav
+  aria-label="Breadcrumb"
+  className="sc-aXZVg dzRGjU"
+  data-sui={true}
+  id={null}
+  style={
+    Object {
+      "minHeight": "18px",
+    }
+  }
+>
+  <ul
+    className="sc-gEvEer idzEiE"
+    data-sui={true}
+  >
+    <li
+      data-sui={true}
+    >
+      <div
+        className="sc-eldPxv eUJzzF"
+        color="color_black"
+        data-sui={true}
+        disabled={false}
+        id={null}
+        size="sm"
+        style={
+          Object {
+            "minHeight": "18px",
+          }
+        }
+      >
+        <a
+          href="https://www.staples.com"
+          onClick={[Function]}
+          onKeyPress={[Function]}
+          rel={null}
+          role="link"
+          tabIndex="0"
+          target="_self"
+        >
+          Home
+        </a>
+      </div>
+      <span
+        aria-hidden="true"
+        className="sc-iGgWBj ixzmBD"
+      >
+        /
+      </span>
+    </li>
+    <li
+      data-sui={true}
+    >
+      <div
+        className="sc-eldPxv eUJzzF"
+        color="color_black"
+        data-sui={true}
+        disabled={false}
+        id={null}
+        size="sm"
+        style={
+          Object {
+            "minHeight": "18px",
+          }
+        }
+      >
+        <a
+          href="https://www.staples.com/Paper-Stationery/cat_SC1676"
+          onClick={[Function]}
+          onKeyPress={[Function]}
+          rel={null}
+          role="link"
+          tabIndex="0"
+          target="_self"
+        >
+          Paper & Stationery
+        </a>
+      </div>
+      <span
+        aria-hidden="true"
+        className="sc-iGgWBj ixzmBD"
+      >
+        /
+      </span>
+    </li>
+    <li
+      data-sui={true}
+    >
+      <div
+        className="sc-eldPxv eUJzzF"
+        color="color_black"
+        data-sui={true}
+        disabled={false}
+        id={null}
+        size="sm"
+        style={
+          Object {
+            "minHeight": "18px",
+          }
+        }
+      >
+        <a
+          href="https://www.staples.com/Filler-Paper/cat_CL161811"
+          onClick={[Function]}
+          onKeyPress={[Function]}
+          rel={null}
+          role="link"
+          tabIndex="0"
+          target="_self"
+        >
+          Filler Paper
+        </a>
+      </div>
+      <span
+        aria-hidden="true"
+        className="sc-iGgWBj ixzmBD"
+      >
+        /
+      </span>
+    </li>
+    <li
+      data-sui={true}
+    >
+      <div
+        className="sc-eldPxv eUJzzF"
+        color="color_black"
+        data-sui={true}
+        disabled={false}
+        id={null}
+        size="sm"
+        style={
+          Object {
+            "minHeight": "18px",
+          }
+        }
+      >
+        <a
+          href="https://www.staples.com/Filler-Paper/cat_CL161811"
+          onClick={[Function]}
+          onKeyPress={[Function]}
+          rel={null}
+          role="link"
+          tabIndex="0"
+          target="_self"
+        >
+          Card Stock
+        </a>
+      </div>
+      <span
+        aria-hidden="true"
+        className="sc-iGgWBj ixzmBD"
+      >
+        /
+      </span>
+    </li>
+    <li
+      aria-current="page"
+      data-sui={true}
+    >
+      Neenah Bright White Cardstock
+       
+      <span>
+        Item# : 
+        123456
+        ,
+      </span>
+       
+      <span>
+        Model# : 
+        891011BC
+      </span>
+    </li>
+  </ul>
+</nav>
+`;

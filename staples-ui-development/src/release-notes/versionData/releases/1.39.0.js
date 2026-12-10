@@ -1,0 +1,98 @@
+/* eslint-disable quotes */
+/* eslint-disable no-unused-vars */
+import { requestors, authors, changeTypes, components, releaseTypes, ticketTypes } from '../constants'
+
+export default {
+    version: '1.39.0',
+    releaseDate: '09/07/23',
+    type: releaseTypes.final,
+    description: 'Sprint 2 changes',
+    released: releaseTypes.final,
+    breakingBeta: '1.39.0-beta.0',
+    breakingChanges: [],
+    changes: [
+      {
+        type: ticketTypes.bug,
+        componentId: components.accordion.id,
+        jira: ['PLATTEAM-1760'],
+        summary:
+          'Fixed accordion issue that was causing C&C page to crash. Note: This is a reversion of PLATTEAM-1514',
+        developer: authors.audra,
+        requestor: [requestors.cart],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.formik.id,
+        jira: ['PLATTEAM-1455'],
+        summary: 'Formik style prop issue',
+        developer: authors.pooja,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.formik.id,
+        jira: ['PLATTEAM-1513'],
+        summary: 'Not able to update the value on formik element component.',
+        developer: authors.vinodJadhav,
+        requestor: [requestors.ars],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.offsetcarousel.id,
+        jira: ['PLATTEAM-1643'],
+        summary: 'Offset-carousel-performance-issue',
+        developer: authors.vinodJadhav,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.bug,
+        componentId: components.drawer.id,
+        jira: ['PLATTEAM-1741'],
+        summary: 'SBA- Subscription Drawer after opening is not getting focus',
+        developer: authors.vinodJadhav,
+        requestor: [requestors.ars],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.label.id,
+        jira: ['PLATTEAM-1727', 'PLATTEAM-1728'],
+        summary:
+          'Label-Component-Enhancement/ Easy Rewards, Primary Blue color added',
+        developer: authors.basu,
+        requestor: [requestors.platform],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.herocarousel.id,
+        jira: ['PLATTEAM-1630'],
+        summary: 'Hero carousel | performance issues',
+        developer: authors.basu,
+        requestor: [requestors.p2d],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.table.id,
+        jira: ['PLATTEAM-1592'],
+        summary: 'Staples UI Test Case - Table 2.0 Component',
+        developer: authors.amit,
+        requestor: [requestors.gus],
+        change: changeTypes.backwards,
+      },
+      {
+        type: ticketTypes.enhancement,
+        componentId: components.table.id,
+        jira: ['PLATTEAM-1194'],
+        summary: 'Table Component',
+        developer: authors.amit,
+        requestor: [requestors.gus],
+        change: changeTypes.breaking,
+      },
+    ],
+  }

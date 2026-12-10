@@ -1,0 +1,1 @@
+export const initialDataStateSelector = (state) => state && state.fetchInitialDataState;

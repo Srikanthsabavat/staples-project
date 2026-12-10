@@ -1,0 +1,27 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Button Renders as expected, matching snapshot 1`] = `
+<button
+  aria-label={null}
+  className="sc-jlZhew jdYjDp"
+  data-sui={true}
+  disabled={false}
+  id={null}
+  onClick={[Function]}
+  onKeyDown={[Function]}
+  selected={false}
+  size="md"
+  tabIndex="0"
+  type="button"
+  width="auto"
+>
+  <span
+    className="sc-cwHptR dksngR"
+    disabled={false}
+    selected={false}
+    size="md"
+  >
+    test button
+  </span>
+</button>
+`;
